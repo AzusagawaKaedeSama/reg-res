@@ -1,0 +1,60 @@
+{
+  "author": "Codex (GPT-6)",
+  "kind": "draft_work",
+  "family": "lab-market-summary-20261029",
+  "name": "实验室成果宣传：电力市场论文视频摘要",
+  "aliases": [
+    "实验室成果宣传",
+    "电力市场",
+    "调节责任",
+    "内生安全"
+  ],
+  "version": "v0002",
+  "parent_version": "v0001",
+  "completed_at": "2026-10-29T17:51:43+08:00",
+  "completed_time_source": "实际渲染、完整解码、抽帧及父级检查完成回执",
+  "source_manifest": "D:\\2-视频制作\\261029-实验室成果宣传\\C-MidwayMaterials\\v0002_成片清单.json",
+  "source_thread": "01a186f1-4889-7f93-a15d-1b5f1a2845d4",
+  "review_id": "review-eda79e0a27ea0ffc",
+  "review_url": "http://127.0.0.1:3955/D/2-%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9C/261029-%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%88%90%E6%9E%9C%E5%AE%A3%E4%BC%A0/E-AePrOutput/v0002_%E5%AE%A1%E9%98%85.html",
+  "summary": "7分30秒视频初稿，含临时AI旁白、同步字幕、机制动画和可操作原理演示。真人与专家素材在下一轮替换。",
+  "folder": "D:\\2-视频制作\\261029-实验室成果宣传",
+  "files": [
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_视频初稿.mp4",
+      "title": "视频初稿（7分30秒）",
+      "kind": "video",
+      "sha256": "0d046e29559fa704c167f585ff9831ec2a2a67763db2df5b89c064b8c3015ef5"
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_预览.jpg",
+      "title": "初稿预览",
+      "kind": "image",
+      "sha256": "ab9761419e596d6dd8a4e0eb20c20d720a954d259a5e71a5110601a951b03c07"
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_审阅.html",
+      "title": "视频审阅页",
+      "kind": "html",
+      "sha256": "ce29038463d770c549f1ff3c3d7d0ba4f8a6148c0d02477ce10a2f6eb7f61c8c"
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\C-MidwayMaterials\\v0002_机制演示.html",
+      "title": "可操作原理演示",
+      "kind": "html",
+      "sha256": "d5beba15f5cb868db8ee60919790383418fe3176bea84850f4c990bea9e7b4ab"
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\H-ProjectPackage\\v0002_可编辑源文件.zip",
+      "title": "可编辑源文件与媒体",
+      "kind": "archive",
+      "sha256": "572b26eeef92af2ab819bde4ddc83b06d549325368b1cd676953b2bedf8a23d3"
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\v0002_制作记录.md",
+      "title": "制作记录与下一轮事项",
+      "kind": "document",
+      "sha256": "55f7b2892958be966325aaaab62c0961771a28e0dfba5950f58b41f9cee713d2"
+    }
+  ]
+}

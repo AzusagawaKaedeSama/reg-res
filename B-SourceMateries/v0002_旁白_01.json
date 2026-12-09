@@ -1,0 +1,193 @@
+{
+  "id": 1,
+  "start": 0,
+  "end": 20,
+  "title": "电力平衡，能不能让更多人来解？",
+  "narration": "《电力系统自动化》的读者朋友们，大家好！今天分享《以调节责任促内生安全：新型电力市场范式探索》。电力平衡这道题，能不能让更多人一起来解？",
+  "audio": "../B-SourceMateries/v0002_旁白_01.mp3",
+  "duration": 15.392,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.678583,
+      "text": "电力系统"
+    },
+    {
+      "offset": 0.8,
+      "duration": 0.452375,
+      "text": "自动化"
+    },
+    {
+      "offset": 1.252375,
+      "duration": 0.083333,
+      "text": "的"
+    },
+    {
+      "offset": 1.359541,
+      "duration": 0.297625,
+      "text": "读者"
+    },
+    {
+      "offset": 1.669041,
+      "duration": 0.273791,
+      "text": "朋友"
+    },
+    {
+      "offset": 1.942875,
+      "duration": 0.202375,
+      "text": "们"
+    },
+    {
+      "offset": 2.39525,
+      "duration": 0.285708,
+      "text": "大家"
+    },
+    {
+      "offset": 2.680958,
+      "duration": 0.380958,
+      "text": "好"
+    },
+    {
+      "offset": 3.583333,
+      "duration": 0.238083,
+      "text": "今天"
+    },
+    {
+      "offset": 3.833333,
+      "duration": 0.440458,
+      "text": "分享"
+    },
+    {
+      "offset": 4.642875,
+      "duration": 0.119041,
+      "text": "以"
+    },
+    {
+      "offset": 4.773791,
+      "duration": 0.309541,
+      "text": "调节"
+    },
+    {
+      "offset": 5.09525,
+      "duration": 0.309541,
+      "text": "责任"
+    },
+    {
+      "offset": 5.428583,
+      "duration": 0.190458,
+      "text": "促"
+    },
+    {
+      "offset": 5.619041,
+      "duration": 0.273791,
+      "text": "内生"
+    },
+    {
+      "offset": 5.90475,
+      "duration": 0.488083,
+      "text": "安全"
+    },
+    {
+      "offset": 6.773791,
+      "duration": 0.488083,
+      "text": "新型"
+    },
+    {
+      "offset": 7.273791,
+      "duration": 0.214291,
+      "text": "电力"
+    },
+    {
+      "offset": 7.5,
+      "duration": 0.309541,
+      "text": "市场"
+    },
+    {
+      "offset": 7.833333,
+      "duration": 0.238083,
+      "text": "范式"
+    },
+    {
+      "offset": 8.083333,
+      "duration": 0.416666,
+      "text": "探索"
+    },
+    {
+      "offset": 9.047625,
+      "duration": 0.309541,
+      "text": "电力"
+    },
+    {
+      "offset": 9.369041,
+      "duration": 0.297625,
+      "text": "平衡"
+    },
+    {
+      "offset": 9.678583,
+      "duration": 0.119041,
+      "text": "这"
+    },
+    {
+      "offset": 9.797625,
+      "duration": 0.15475,
+      "text": "道"
+    },
+    {
+      "offset": 9.952375,
+      "duration": 0.392875,
+      "text": "题"
+    },
+    {
+      "offset": 10.619041,
+      "duration": 0.59525,
+      "text": "能"
+    },
+    {
+      "offset": 11.226208,
+      "duration": 0.178541,
+      "text": "不能"
+    },
+    {
+      "offset": 11.40475,
+      "duration": 0.119041,
+      "text": "让"
+    },
+    {
+      "offset": 11.547625,
+      "duration": 0.25,
+      "text": "更多"
+    },
+    {
+      "offset": 11.797625,
+      "duration": 0.083333,
+      "text": "人"
+    },
+    {
+      "offset": 11.90475,
+      "duration": 0.214291,
+      "text": "一起"
+    },
+    {
+      "offset": 12.130958,
+      "duration": 0.142833,
+      "text": "来"
+    },
+    {
+      "offset": 12.273791,
+      "duration": 0.297625,
+      "text": "解"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 13.392,
+  "tail_silence_seconds": 2,
+  "sha256": "d4204f6f16b9c4011819b70f64e8575b05e075d3a590e461c074123668d53c80",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

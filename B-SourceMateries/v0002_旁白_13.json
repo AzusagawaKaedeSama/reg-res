@@ -1,0 +1,278 @@
+{
+  "id": 13,
+  "start": 300,
+  "end": 325,
+  "title": "按贡献形成角色",
+  "narration": "市场主体按贡献形成电能生产者与电能调节者，角色可以由不同设备和资源组合来承担。用户有机会获得更经济的供电，有灵活性的用户还能提供服务；调节资源靠有效服务争取订单。共同利益来自真实的成本改善。",
+  "audio": "../B-SourceMateries/v0002_旁白_13.mp3",
+  "duration": 21.128,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.488083,
+      "text": "市场"
+    },
+    {
+      "offset": 0.597625,
+      "duration": 0.416666,
+      "text": "主体"
+    },
+    {
+      "offset": 1.038083,
+      "duration": 0.190458,
+      "text": "按"
+    },
+    {
+      "offset": 1.240458,
+      "duration": 0.309541,
+      "text": "贡献"
+    },
+    {
+      "offset": 1.561916,
+      "duration": 0.34525,
+      "text": "形成"
+    },
+    {
+      "offset": 1.930958,
+      "duration": 0.238083,
+      "text": "电能"
+    },
+    {
+      "offset": 2.180958,
+      "duration": 0.571416,
+      "text": "生产者"
+    },
+    {
+      "offset": 2.847625,
+      "duration": 0.142875,
+      "text": "与"
+    },
+    {
+      "offset": 3.002375,
+      "duration": 0.273791,
+      "text": "电能"
+    },
+    {
+      "offset": 3.288083,
+      "duration": 0.309541,
+      "text": "调节"
+    },
+    {
+      "offset": 3.597625,
+      "duration": 0.238083,
+      "text": "者"
+    },
+    {
+      "offset": 4.20475,
+      "duration": 0.452375,
+      "text": "角色"
+    },
+    {
+      "offset": 4.669041,
+      "duration": 0.25,
+      "text": "可以"
+    },
+    {
+      "offset": 4.919041,
+      "duration": 0.107125,
+      "text": "由"
+    },
+    {
+      "offset": 5.05,
+      "duration": 0.25,
+      "text": "不同"
+    },
+    {
+      "offset": 5.311916,
+      "duration": 0.440458,
+      "text": "设备"
+    },
+    {
+      "offset": 5.776208,
+      "duration": 0.178583,
+      "text": "和"
+    },
+    {
+      "offset": 5.966666,
+      "duration": 0.309541,
+      "text": "资源"
+    },
+    {
+      "offset": 6.288083,
+      "duration": 0.297625,
+      "text": "组合"
+    },
+    {
+      "offset": 6.609541,
+      "duration": 0.09525,
+      "text": "来"
+    },
+    {
+      "offset": 6.716666,
+      "duration": 0.40475,
+      "text": "承担"
+    },
+    {
+      "offset": 7.666666,
+      "duration": 0.309541,
+      "text": "用户"
+    },
+    {
+      "offset": 7.988083,
+      "duration": 0.142875,
+      "text": "有"
+    },
+    {
+      "offset": 8.130958,
+      "duration": 0.392875,
+      "text": "机会"
+    },
+    {
+      "offset": 8.535708,
+      "duration": 0.261916,
+      "text": "获得"
+    },
+    {
+      "offset": 8.821416,
+      "duration": 0.166666,
+      "text": "更"
+    },
+    {
+      "offset": 9.0,
+      "duration": 0.25,
+      "text": "经济"
+    },
+    {
+      "offset": 9.25,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 9.333333,
+      "duration": 0.392875,
+      "text": "供电"
+    },
+    {
+      "offset": 10.023791,
+      "duration": 0.15475,
+      "text": "有"
+    },
+    {
+      "offset": 10.190458,
+      "duration": 0.440458,
+      "text": "灵活性"
+    },
+    {
+      "offset": 10.630958,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 10.714291,
+      "duration": 0.40475,
+      "text": "用户"
+    },
+    {
+      "offset": 11.226208,
+      "duration": 0.178541,
+      "text": "还"
+    },
+    {
+      "offset": 11.40475,
+      "duration": 0.107125,
+      "text": "能"
+    },
+    {
+      "offset": 11.523791,
+      "duration": 0.273791,
+      "text": "提供"
+    },
+    {
+      "offset": 11.809541,
+      "duration": 0.40475,
+      "text": "服务"
+    },
+    {
+      "offset": 12.559541,
+      "duration": 0.333333,
+      "text": "调节"
+    },
+    {
+      "offset": 12.90475,
+      "duration": 0.380958,
+      "text": "资源"
+    },
+    {
+      "offset": 13.309541,
+      "duration": 0.178583,
+      "text": "靠"
+    },
+    {
+      "offset": 13.5,
+      "duration": 0.309541,
+      "text": "有效"
+    },
+    {
+      "offset": 13.821416,
+      "duration": 0.392875,
+      "text": "服务"
+    },
+    {
+      "offset": 14.238083,
+      "duration": 0.309541,
+      "text": "争取"
+    },
+    {
+      "offset": 14.559541,
+      "duration": 0.392875,
+      "text": "订单"
+    },
+    {
+      "offset": 15.5,
+      "duration": 0.40475,
+      "text": "共同"
+    },
+    {
+      "offset": 15.916666,
+      "duration": 0.488083,
+      "text": "利益"
+    },
+    {
+      "offset": 16.5,
+      "duration": 0.380958,
+      "text": "来自"
+    },
+    {
+      "offset": 16.90475,
+      "duration": 0.40475,
+      "text": "真实"
+    },
+    {
+      "offset": 17.309541,
+      "duration": 0.130958,
+      "text": "的"
+    },
+    {
+      "offset": 17.464291,
+      "duration": 0.357125,
+      "text": "成本"
+    },
+    {
+      "offset": 17.833333,
+      "duration": 0.440458,
+      "text": "改善"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 19.128,
+  "tail_silence_seconds": 2,
+  "sha256": "9afb30e8b3bc31e89f228dce82a713bf2cf3f9023ac474159059c2fbed4e15ab",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "author": "Codex (GPT-6)",
+  "created": "2026-10-29",
+  "version": "v0002",
+  "parent_version": "v0001_制作方案核对",
+  "user_brief": "用户要求先出一个视频初稿。沿用现有7分30秒分镜，制作可播放视频、机制演示与审阅入口。",
+  "reference": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\video-script-storyboard.md",
+  "source_pdf": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\以调节责任促内生安全：新型电力市场范式探索_何光宇.pdf",
+  "project": "D:\\2-视频制作\\261029-实验室成果宣传",
+  "work": "E:\\AgentData\\Work\\lab-market-20261029-v0002",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "duration": 450
+  },
+  "roles": {
+    "visuals": "只写 C-MidwayMaterials/v0002_场景.js 和 A-ProjectPreparation/v0002_视觉方案.json。为16镜实现可定位时间动画；不得render/install。",
+    "audio": "写 C-MidwayMaterials/v0002_旁白.json 和 v0002_生成旁白.py；音频写B-SourceMateries的v0002_旁白_01.mp3等。使用已有edge_tts，无付费。",
+    "review": "只写 E-AePrOutput/v0002_审阅.html，审阅读取同目录v0002_视频初稿.mp4；表单用3955后台自动保存。不得登记直到父级成片完成。",
+    "parent": "完成HTML装配、渲染、实帧核验、交付与登记。"
+  },
+  "worker_policy": "遵守原稿与论文，不虚构人名、专家评论、工程应用、安全校核结果或经济收益。所有程序后台无窗口；外部命令限时；TEMP TMP TMPDIR显式E:/AgentData/Work。不得启动GPU或付费调用。保持其他工程原样。每个新文件署名；每个子进程隐藏窗口。",
+  "acceptance": "实际图像、音频时长、完整解码、后台审阅存档、3900卡片与成果页读回。"
+}

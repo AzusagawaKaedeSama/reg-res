@@ -1,0 +1,238 @@
+{
+  "id": 3,
+  "start": 45,
+  "end": 70,
+  "title": "怎样让贡献获得合理回报",
+  "narration": "在现有框架中，各种约束主要汇总到中心，由中心形成运行安排。论文提出，资源进入了模型，经营者的知识和创造力，也需要进入解决问题的过程。系统需要的调节贡献，怎样才能对应经营回报？",
+  "audio": "../B-SourceMateries/v0002_旁白_03.mp3",
+  "duration": 18.776,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.190458,
+      "text": "在"
+    },
+    {
+      "offset": 0.3,
+      "duration": 0.273791,
+      "text": "现有"
+    },
+    {
+      "offset": 0.585708,
+      "duration": 0.321416,
+      "text": "框架"
+    },
+    {
+      "offset": 0.907125,
+      "duration": 0.297625,
+      "text": "中"
+    },
+    {
+      "offset": 1.561916,
+      "duration": 0.273791,
+      "text": "各种"
+    },
+    {
+      "offset": 1.847625,
+      "duration": 0.428583,
+      "text": "约束"
+    },
+    {
+      "offset": 2.3,
+      "duration": 0.190458,
+      "text": "主要"
+    },
+    {
+      "offset": 2.502375,
+      "duration": 0.261916,
+      "text": "汇总"
+    },
+    {
+      "offset": 2.764291,
+      "duration": 0.107125,
+      "text": "到"
+    },
+    {
+      "offset": 2.883333,
+      "duration": 0.440458,
+      "text": "中心"
+    },
+    {
+      "offset": 3.573791,
+      "duration": 0.166666,
+      "text": "由"
+    },
+    {
+      "offset": 3.752375,
+      "duration": 0.34525,
+      "text": "中心"
+    },
+    {
+      "offset": 4.109541,
+      "duration": 0.321416,
+      "text": "形成"
+    },
+    {
+      "offset": 4.45475,
+      "duration": 0.25,
+      "text": "运行"
+    },
+    {
+      "offset": 4.716666,
+      "duration": 0.380958,
+      "text": "安排"
+    },
+    {
+      "offset": 5.642875,
+      "duration": 0.321416,
+      "text": "论文"
+    },
+    {
+      "offset": 5.976208,
+      "duration": 0.452375,
+      "text": "提出"
+    },
+    {
+      "offset": 6.761916,
+      "duration": 0.428583,
+      "text": "资源"
+    },
+    {
+      "offset": 7.214291,
+      "duration": 0.226166,
+      "text": "进入"
+    },
+    {
+      "offset": 7.440458,
+      "duration": 0.083333,
+      "text": "了"
+    },
+    {
+      "offset": 7.535708,
+      "duration": 0.523791,
+      "text": "模型"
+    },
+    {
+      "offset": 8.261916,
+      "duration": 0.428541,
+      "text": "经营者"
+    },
+    {
+      "offset": 8.690458,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 8.773791,
+      "duration": 0.40475,
+      "text": "知识"
+    },
+    {
+      "offset": 9.202375,
+      "duration": 0.083333,
+      "text": "和"
+    },
+    {
+      "offset": 9.297625,
+      "duration": 0.488083,
+      "text": "创造力"
+    },
+    {
+      "offset": 10.047625,
+      "duration": 0.130958,
+      "text": "也"
+    },
+    {
+      "offset": 10.190458,
+      "duration": 0.214291,
+      "text": "需要"
+    },
+    {
+      "offset": 10.416666,
+      "duration": 0.273791,
+      "text": "进入"
+    },
+    {
+      "offset": 10.714291,
+      "duration": 0.238083,
+      "text": "解决"
+    },
+    {
+      "offset": 10.964291,
+      "duration": 0.285708,
+      "text": "问题"
+    },
+    {
+      "offset": 11.25,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 11.333333,
+      "duration": 0.357125,
+      "text": "过程"
+    },
+    {
+      "offset": 12.226208,
+      "duration": 0.607125,
+      "text": "系统"
+    },
+    {
+      "offset": 12.928583,
+      "duration": 0.285708,
+      "text": "需要"
+    },
+    {
+      "offset": 13.214291,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 13.309541,
+      "duration": 0.321416,
+      "text": "调节"
+    },
+    {
+      "offset": 13.642875,
+      "duration": 0.428583,
+      "text": "贡献"
+    },
+    {
+      "offset": 14.392875,
+      "duration": 0.321416,
+      "text": "怎样"
+    },
+    {
+      "offset": 14.726208,
+      "duration": 0.226208,
+      "text": "才能"
+    },
+    {
+      "offset": 14.964291,
+      "duration": 0.261916,
+      "text": "对应"
+    },
+    {
+      "offset": 15.25,
+      "duration": 0.273791,
+      "text": "经营"
+    },
+    {
+      "offset": 15.535708,
+      "duration": 0.392875,
+      "text": "回报"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 16.776,
+  "tail_silence_seconds": 2,
+  "sha256": "c90029f58380bd5eab4588aa5c4a7780cd44dc2fd93685ddbc6f9389f82f85c6",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

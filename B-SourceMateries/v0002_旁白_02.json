@@ -1,0 +1,248 @@
+{
+  "id": 2,
+  "start": 20,
+  "end": 45,
+  "title": "傍晚与分散的知识",
+  "narration": "傍晚，光伏出力下降，用电需求却还没有降下来。调度需要掌握全局，协调各方。但工厂哪道工序能调整，储能怎样运行更经济，经营者往往知道更多。怎样让这些分散的办法，成为系统可用的力量？",
+  "audio": "../B-SourceMateries/v0002_旁白_02.mp3",
+  "duration": 20.936,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.428583,
+      "text": "傍晚"
+    },
+    {
+      "offset": 0.883333,
+      "duration": 0.369041,
+      "text": "光伏"
+    },
+    {
+      "offset": 1.264291,
+      "duration": 0.226208,
+      "text": "出力"
+    },
+    {
+      "offset": 1.502375,
+      "duration": 0.428583,
+      "text": "下降"
+    },
+    {
+      "offset": 2.252375,
+      "duration": 0.321416,
+      "text": "用电"
+    },
+    {
+      "offset": 2.585708,
+      "duration": 0.5,
+      "text": "需求"
+    },
+    {
+      "offset": 3.109541,
+      "duration": 0.130916,
+      "text": "却"
+    },
+    {
+      "offset": 3.240458,
+      "duration": 0.083333,
+      "text": "还"
+    },
+    {
+      "offset": 3.335708,
+      "duration": 0.142875,
+      "text": "没有"
+    },
+    {
+      "offset": 3.490458,
+      "duration": 0.202375,
+      "text": "降"
+    },
+    {
+      "offset": 3.692875,
+      "duration": 0.321416,
+      "text": "下来"
+    },
+    {
+      "offset": 4.547625,
+      "duration": 0.476208,
+      "text": "调度"
+    },
+    {
+      "offset": 5.047625,
+      "duration": 0.369041,
+      "text": "需要"
+    },
+    {
+      "offset": 5.440458,
+      "duration": 0.273791,
+      "text": "掌握"
+    },
+    {
+      "offset": 5.726208,
+      "duration": 0.535708,
+      "text": "全局"
+    },
+    {
+      "offset": 6.428583,
+      "duration": 0.428583,
+      "text": "协调"
+    },
+    {
+      "offset": 6.869041,
+      "duration": 0.416666,
+      "text": "各方"
+    },
+    {
+      "offset": 7.833333,
+      "duration": 0.202375,
+      "text": "但"
+    },
+    {
+      "offset": 8.047625,
+      "duration": 0.34525,
+      "text": "工厂"
+    },
+    {
+      "offset": 8.416666,
+      "duration": 0.142875,
+      "text": "哪"
+    },
+    {
+      "offset": 8.559541,
+      "duration": 0.107125,
+      "text": "道"
+    },
+    {
+      "offset": 8.678583,
+      "duration": 0.452375,
+      "text": "工序"
+    },
+    {
+      "offset": 9.226208,
+      "duration": 0.202375,
+      "text": "能"
+    },
+    {
+      "offset": 9.440458,
+      "duration": 0.476208,
+      "text": "调整"
+    },
+    {
+      "offset": 10.190458,
+      "duration": 0.190458,
+      "text": "储"
+    },
+    {
+      "offset": 10.392875,
+      "duration": 0.142875,
+      "text": "能"
+    },
+    {
+      "offset": 10.547625,
+      "duration": 0.297625,
+      "text": "怎样"
+    },
+    {
+      "offset": 10.857125,
+      "duration": 0.380958,
+      "text": "运行"
+    },
+    {
+      "offset": 11.261916,
+      "duration": 0.178583,
+      "text": "更"
+    },
+    {
+      "offset": 11.452375,
+      "duration": 0.40475,
+      "text": "经济"
+    },
+    {
+      "offset": 12.190458,
+      "duration": 0.559541,
+      "text": "经营者"
+    },
+    {
+      "offset": 12.773791,
+      "duration": 0.261916,
+      "text": "往往"
+    },
+    {
+      "offset": 13.047625,
+      "duration": 0.202375,
+      "text": "知道"
+    },
+    {
+      "offset": 13.261916,
+      "duration": 0.416666,
+      "text": "更多"
+    },
+    {
+      "offset": 14.214291,
+      "duration": 0.571416,
+      "text": "怎样"
+    },
+    {
+      "offset": 14.892875,
+      "duration": 0.190458,
+      "text": "让"
+    },
+    {
+      "offset": 15.09525,
+      "duration": 0.226208,
+      "text": "这些"
+    },
+    {
+      "offset": 15.34525,
+      "duration": 0.321416,
+      "text": "分散"
+    },
+    {
+      "offset": 15.666666,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 15.738083,
+      "duration": 0.511916,
+      "text": "办法"
+    },
+    {
+      "offset": 16.59525,
+      "duration": 0.297625,
+      "text": "成为"
+    },
+    {
+      "offset": 16.90475,
+      "duration": 0.369041,
+      "text": "系统"
+    },
+    {
+      "offset": 17.297625,
+      "duration": 0.380958,
+      "text": "可用"
+    },
+    {
+      "offset": 17.678583,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 17.75,
+      "duration": 0.333333,
+      "text": "力量"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 18.936,
+  "tail_silence_seconds": 2,
+  "sha256": "0996c62f2753423b3bfb877eb0bfb7588b8a69a7f5adfddd6bcd0eaae3c3f41c",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

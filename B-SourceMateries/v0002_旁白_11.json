@@ -1,0 +1,283 @@
+{
+  "id": 11,
+  "start": 245,
+  "end": 270,
+  "title": "内生安全与调度职责",
+  "narration": "这就是内生安全所期待的变化：支撑安全的行动和能力，持续产生于各方的经营活动。调度仍然统筹全局；商业计划执行前，要经过系统运营商的安全校核，并作必要调整。主体主动履责，与调度守住安全底线，共同发挥作用。",
+  "audio": "../B-SourceMateries/v0002_旁白_11.mp3",
+  "duration": 22.088,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.190458,
+      "text": "这"
+    },
+    {
+      "offset": 0.288083,
+      "duration": 0.107125,
+      "text": "就"
+    },
+    {
+      "offset": 0.39525,
+      "duration": 0.119041,
+      "text": "是"
+    },
+    {
+      "offset": 0.538083,
+      "duration": 0.297625,
+      "text": "内生"
+    },
+    {
+      "offset": 0.847625,
+      "duration": 0.369041,
+      "text": "安全"
+    },
+    {
+      "offset": 1.240458,
+      "duration": 0.142875,
+      "text": "所"
+    },
+    {
+      "offset": 1.383333,
+      "duration": 0.261916,
+      "text": "期待"
+    },
+    {
+      "offset": 1.64525,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 1.728583,
+      "duration": 0.464291,
+      "text": "变化"
+    },
+    {
+      "offset": 2.55,
+      "duration": 0.440458,
+      "text": "支撑"
+    },
+    {
+      "offset": 3.014291,
+      "duration": 0.297625,
+      "text": "安全"
+    },
+    {
+      "offset": 3.311916,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 3.39525,
+      "duration": 0.40475,
+      "text": "行动"
+    },
+    {
+      "offset": 3.823791,
+      "duration": 0.09525,
+      "text": "和"
+    },
+    {
+      "offset": 3.930958,
+      "duration": 0.369041,
+      "text": "能力"
+    },
+    {
+      "offset": 4.466666,
+      "duration": 0.416666,
+      "text": "持续"
+    },
+    {
+      "offset": 4.89525,
+      "duration": 0.345208,
+      "text": "产生"
+    },
+    {
+      "offset": 5.240458,
+      "duration": 0.130958,
+      "text": "于"
+    },
+    {
+      "offset": 5.39525,
+      "duration": 0.333333,
+      "text": "各方"
+    },
+    {
+      "offset": 5.728583,
+      "duration": 0.119041,
+      "text": "的"
+    },
+    {
+      "offset": 5.871416,
+      "duration": 0.273791,
+      "text": "经营"
+    },
+    {
+      "offset": 6.157125,
+      "duration": 0.333333,
+      "text": "活动"
+    },
+    {
+      "offset": 7.035708,
+      "duration": 0.464291,
+      "text": "调度"
+    },
+    {
+      "offset": 7.523791,
+      "duration": 0.297625,
+      "text": "仍然"
+    },
+    {
+      "offset": 7.84525,
+      "duration": 0.297625,
+      "text": "统筹"
+    },
+    {
+      "offset": 8.15475,
+      "duration": 0.547625,
+      "text": "全局"
+    },
+    {
+      "offset": 9.047625,
+      "duration": 0.40475,
+      "text": "商业"
+    },
+    {
+      "offset": 9.464291,
+      "duration": 0.273791,
+      "text": "计划"
+    },
+    {
+      "offset": 9.75,
+      "duration": 0.297625,
+      "text": "执行"
+    },
+    {
+      "offset": 10.047625,
+      "duration": 0.357125,
+      "text": "前"
+    },
+    {
+      "offset": 10.630958,
+      "duration": 0.178583,
+      "text": "要"
+    },
+    {
+      "offset": 10.821416,
+      "duration": 0.333333,
+      "text": "经过"
+    },
+    {
+      "offset": 11.178583,
+      "duration": 0.380958,
+      "text": "系统"
+    },
+    {
+      "offset": 11.571416,
+      "duration": 0.416666,
+      "text": "运营商"
+    },
+    {
+      "offset": 11.988083,
+      "duration": 0.09525,
+      "text": "的"
+    },
+    {
+      "offset": 12.107125,
+      "duration": 0.333333,
+      "text": "安全"
+    },
+    {
+      "offset": 12.452375,
+      "duration": 0.5,
+      "text": "校核"
+    },
+    {
+      "offset": 13.142875,
+      "duration": 0.178541,
+      "text": "并"
+    },
+    {
+      "offset": 13.321416,
+      "duration": 0.226208,
+      "text": "作"
+    },
+    {
+      "offset": 13.571416,
+      "duration": 0.238083,
+      "text": "必要"
+    },
+    {
+      "offset": 13.821416,
+      "duration": 0.416666,
+      "text": "调整"
+    },
+    {
+      "offset": 14.785708,
+      "duration": 0.428583,
+      "text": "主体"
+    },
+    {
+      "offset": 15.238083,
+      "duration": 0.333333,
+      "text": "主动"
+    },
+    {
+      "offset": 15.583333,
+      "duration": 0.464291,
+      "text": "履责"
+    },
+    {
+      "offset": 16.321416,
+      "duration": 0.166666,
+      "text": "与"
+    },
+    {
+      "offset": 16.5,
+      "duration": 0.416666,
+      "text": "调度"
+    },
+    {
+      "offset": 16.940458,
+      "duration": 0.321416,
+      "text": "守住"
+    },
+    {
+      "offset": 17.285708,
+      "duration": 0.297625,
+      "text": "安全"
+    },
+    {
+      "offset": 17.59525,
+      "duration": 0.40475,
+      "text": "底线"
+    },
+    {
+      "offset": 18.226208,
+      "duration": 0.392875,
+      "text": "共同"
+    },
+    {
+      "offset": 18.630958,
+      "duration": 0.273791,
+      "text": "发挥"
+    },
+    {
+      "offset": 18.916666,
+      "duration": 0.321416,
+      "text": "作用"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 20.088,
+  "tail_silence_seconds": 2,
+  "sha256": "155f31cd261c3d1d73ab7707c866a33ff8c225e0585bf2878b9e3a6e0382f4fa",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

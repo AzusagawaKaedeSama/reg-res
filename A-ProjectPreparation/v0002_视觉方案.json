@@ -1,0 +1,75 @@
+{
+  "author": "Codex（GPT-6）",
+  "created": "2026-10-29",
+  "version": "v0002",
+  "parent_version": "v0001_制作方案核对",
+  "source": "video-script-storyboard.md v1.2 与论文原件",
+  "design_core": "同一个傍晚中，分散资源从各自行动变成共同履责；用可核算的两时段柱状对象承接机制解释。",
+  "directions_compared": [
+    {"name": "MG解释图形", "composition": "同一组资源、流向和两时段柱状图持续变形", "strength": "责任关系与功率核算直观，适合旁白逐项揭示", "use": "主体方向"},
+    {"name": "瑞士动态排版", "composition": "大字号、少量对象、严格对齐和明显停顿", "strength": "层级清楚，关键概念与数值读得出来", "use": "仅借对齐、尺度和缓动"},
+    {"name": "技术图纸", "composition": "设备线稿、复杂网络和密集标注", "strength": "精确描述工程结构", "use": "只借线型语义，不使用科技HUD或装饰网格"}
+  ],
+  "chosen_style": "MG解释图形＋瑞士动态的对齐与缓动",
+  "interpretation": "图形由需要解释的关系产生，人物与设备保持自绘纯几何白模。每镜以一项可见变化为中心。",
+  "value_structure": {"bright": "约82%，近白底与留白", "medium": "约13%，责任色块、白模轮廓与资源颜色", "dark": "约5%，文字和需求轮廓；片头片尾切暗场"},
+  "color_contrast": "深墨与近白建立阅读层级；甲蓝、乙紫、实际协作绿绑定语义，不用颜色固定设备身份。",
+  "colors": {"background": "#F3F6F8", "ink": "#142633", "producer_a": "#2563EB", "producer_b": "#7955C8", "actual_cooperation": "#008A78", "problem": "#D66C35"},
+  "reference": {
+    "local_path": "D:/2-视频制作/0-设计资产库/01-精选参考/A级/UP主收藏夹_柴知道_【柴知道】为什么加黑边_电影感？电影幕幅_BV1uv411H7cR.jpg",
+    "sha256": "3cd8501b6b40733ba98c453ee3a8c7bde24bc350f39569ba5bd2e2ad9cce5790",
+    "source_url": "https://www.bilibili.com/video/BV1uv411H7cR",
+    "author": "柴知道",
+    "library_grade": "A",
+    "formal_human_score": null,
+    "inspection": "本轮实际查看原图",
+    "observed": "大字占据主要信息区，标题与影院场景共同形成一张画面；深浅层级集中强调标题。",
+    "transfer": "片头让大问题与电力资源白模形成同一画面；采用标题与场景的主次关系。",
+    "source_boundary": "未复制角色、材质和装饰；该封面只作为标题构成参考。机制图关系依据论文与分镜。"
+  },
+  "mechanism_reference": {"source": "论文图1，第5个PDF页面；父级已核对页面文本", "transfer": "共同形状、主体份额叠加、独立组织资源完成调量塑形", "visual_basis": "按当前分镜的两时段教学算例重新绘制"},
+  "line_semantics": {"responsibility": "虚线", "actual_power": "实线", "service_fee": "细点线并标注服务费"},
+  "core_continuity": {"scenes": [5,6,7,8], "bar_x": [890,1370], "bar_width": 250, "bar_baseline_y": 765, "pixels_per_MW": 2.7, "system": [100,150], "a": [40,60], "b": [60,90], "pv": [100,0], "storage_grid_injection": [-60,60], "shared_identity": "同一甲、乙和系统需求轮廓，坐标与颜色固定，虚线责任转为实际交付实线"},
+  "typography": {"body_min_px": 32, "key_number_min_px": 60, "font": "父级统一提供中文无衬线字体", "layout": "可用画面为x100—1820，正文主要y200—860；片尾独立暗场留阅读区"},
+  "animation": {"method": "纯局部时间函数；0.8秒三次方缓出，逐项揭示后停留", "time": "render(index,t,duration)，t为镜头局部秒数", "random_or_wallclock": false, "core_math": "数值固定，按旁白阶段出现；不以变化中的不完整数值作核算"},
+  "scene_purposes": [
+    "问题与资源同框，建立电力平衡主线",
+    "同一傍晚，光伏下降而需求维持",
+    "约束汇入调度，经营者知识保留在各方",
+    "责任、自主选择、改进获益依次构成链条",
+    "需求100/150与甲乙责任40/60、60/90逐项出现",
+    "责任逐时相加，与需求轮廓吻合",
+    "光伏100/0，储能−60/+60组织履责",
+    "计划、校核调整、执行后转为实际交付",
+    "实际资源协作与服务费分层，成本和服务收益不填价格",
+    "运行改进、可调工序和资源组合汇为可用能力",
+    "日常经营与调度职责同时存在",
+    "共同责任下比较履责组合与总成本",
+    "按贡献形成生产者、调节者角色，用户提供灵活性服务",
+    "回到同一傍晚并延伸多时间尺度",
+    "专家真实发言素材占位与中性提问",
+    "论文原文信息、DOI与共同检验邀请"
+  ],
+  "checks_before_parent_preview": ["16个场景API统一", "同一责任柱对象连续使用", "甲乙数值与教学表一致", "储能不在系统加总中重复计入", "校核流程采用文字示意", "专家与团队真实素材由父级替换"],
+  "preview_status": "父级已实际检查16镜联系表，整体可读；镜03下半部分已按焦点论文引言更新",
+  "changes": [
+    {
+      "author": "Codex（GPT-6）",
+      "date": "2026-10-29",
+      "scope": "仅镜03下半部分",
+      "before": "系列论文算例的调节能力、成本与利润变化",
+      "after": "价值信号缺失 → 调节贡献难以计价 → 自主响应意愿受抑",
+      "source": "《以调节责任促内生安全：新型电力市场范式探索》引言；与父级最新镜03旁白保持一致",
+      "other_scenes": "保持原样"
+    },
+    {
+      "author": "Codex（GPT-6）",
+      "date": "2026-10-29",
+      "scope": "镜05—08共用柱状图的时段标签",
+      "before": "时段一、时段二标签位于y286，与时段二150MW总数过近",
+      "after": "两个时段标签统一移到柱状图基线下方y825；图例、需求总数和柱体位置保持原样",
+      "basis": "父级实际3秒MP4抽帧发现字形重叠",
+      "layout_check": "基线y765；标签y825；左右两柱标签各占独立区域，左侧正文止于x680"
+    }
+  ]
+}

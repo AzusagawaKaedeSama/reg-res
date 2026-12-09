@@ -1,0 +1,293 @@
+{
+  "id": 8,
+  "start": 165,
+  "end": 195,
+  "title": "实际交付共同完成平衡",
+  "narration": "方案先经过安全校核和必要调整，再实际执行。在这个简化例子中，甲交付四十、六十兆瓦，加上乙的六十、九十，两个时段都满足需求。甲组织服务，储能实际充放电，乙兑现供给，各自行动共同完成平衡。交易约定分工，实际行动形成贡献。",
+  "audio": "../B-SourceMateries/v0002_旁白_08.mp3",
+  "duration": 25.28,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.416666,
+      "text": "方案"
+    },
+    {
+      "offset": 0.538083,
+      "duration": 0.190458,
+      "text": "先"
+    },
+    {
+      "offset": 0.740458,
+      "duration": 0.297625,
+      "text": "经过"
+    },
+    {
+      "offset": 1.061916,
+      "duration": 0.321416,
+      "text": "安全"
+    },
+    {
+      "offset": 1.39525,
+      "duration": 0.488083,
+      "text": "校核"
+    },
+    {
+      "offset": 1.907125,
+      "duration": 0.15475,
+      "text": "和"
+    },
+    {
+      "offset": 2.073791,
+      "duration": 0.202375,
+      "text": "必要"
+    },
+    {
+      "offset": 2.288083,
+      "duration": 0.40475,
+      "text": "调整"
+    },
+    {
+      "offset": 2.871416,
+      "duration": 0.190458,
+      "text": "再"
+    },
+    {
+      "offset": 3.073791,
+      "duration": 0.416666,
+      "text": "实际"
+    },
+    {
+      "offset": 3.502375,
+      "duration": 0.476208,
+      "text": "执行"
+    },
+    {
+      "offset": 4.523791,
+      "duration": 0.178583,
+      "text": "在"
+    },
+    {
+      "offset": 4.714291,
+      "duration": 0.214291,
+      "text": "这个"
+    },
+    {
+      "offset": 4.952375,
+      "duration": 0.285708,
+      "text": "简化"
+    },
+    {
+      "offset": 5.25,
+      "duration": 0.214291,
+      "text": "例子"
+    },
+    {
+      "offset": 5.464291,
+      "duration": 0.309541,
+      "text": "中"
+    },
+    {
+      "offset": 6.083333,
+      "duration": 0.238083,
+      "text": "甲"
+    },
+    {
+      "offset": 6.333333,
+      "duration": 0.321416,
+      "text": "交付"
+    },
+    {
+      "offset": 6.678583,
+      "duration": 0.607125,
+      "text": "四十"
+    },
+    {
+      "offset": 7.452375,
+      "duration": 0.380958,
+      "text": "六十"
+    },
+    {
+      "offset": 7.84525,
+      "duration": 0.440458,
+      "text": "兆瓦"
+    },
+    {
+      "offset": 8.630958,
+      "duration": 0.357125,
+      "text": "加上"
+    },
+    {
+      "offset": 9.011916,
+      "duration": 0.083333,
+      "text": "乙"
+    },
+    {
+      "offset": 9.09525,
+      "duration": 0.119041,
+      "text": "的"
+    },
+    {
+      "offset": 9.238083,
+      "duration": 0.547625,
+      "text": "六十"
+    },
+    {
+      "offset": 10.011916,
+      "duration": 0.65475,
+      "text": "九十"
+    },
+    {
+      "offset": 10.880958,
+      "duration": 0.25,
+      "text": "两"
+    },
+    {
+      "offset": 11.130958,
+      "duration": 0.059541,
+      "text": "个"
+    },
+    {
+      "offset": 11.202375,
+      "duration": 0.523791,
+      "text": "时段"
+    },
+    {
+      "offset": 11.75,
+      "duration": 0.166666,
+      "text": "都"
+    },
+    {
+      "offset": 11.916666,
+      "duration": 0.285708,
+      "text": "满足"
+    },
+    {
+      "offset": 12.214291,
+      "duration": 0.488083,
+      "text": "需求"
+    },
+    {
+      "offset": 13.238083,
+      "duration": 0.261916,
+      "text": "甲"
+    },
+    {
+      "offset": 13.5,
+      "duration": 0.273791,
+      "text": "组织"
+    },
+    {
+      "offset": 13.785708,
+      "duration": 0.440458,
+      "text": "服务"
+    },
+    {
+      "offset": 14.476208,
+      "duration": 0.190458,
+      "text": "储"
+    },
+    {
+      "offset": 14.666666,
+      "duration": 0.142875,
+      "text": "能"
+    },
+    {
+      "offset": 14.821416,
+      "duration": 0.297625,
+      "text": "实际"
+    },
+    {
+      "offset": 15.142875,
+      "duration": 0.535708,
+      "text": "充放电"
+    },
+    {
+      "offset": 15.964291,
+      "duration": 0.15475,
+      "text": "乙"
+    },
+    {
+      "offset": 16.130958,
+      "duration": 0.333333,
+      "text": "兑现"
+    },
+    {
+      "offset": 16.476208,
+      "duration": 0.392875,
+      "text": "供给"
+    },
+    {
+      "offset": 17.202375,
+      "duration": 0.285708,
+      "text": "各自"
+    },
+    {
+      "offset": 17.5,
+      "duration": 0.416666,
+      "text": "行动"
+    },
+    {
+      "offset": 17.940458,
+      "duration": 0.34525,
+      "text": "共同"
+    },
+    {
+      "offset": 18.297625,
+      "duration": 0.273791,
+      "text": "完成"
+    },
+    {
+      "offset": 18.583333,
+      "duration": 0.392875,
+      "text": "平衡"
+    },
+    {
+      "offset": 19.523791,
+      "duration": 0.380958,
+      "text": "交易"
+    },
+    {
+      "offset": 19.916666,
+      "duration": 0.285708,
+      "text": "约定"
+    },
+    {
+      "offset": 20.214291,
+      "duration": 0.476208,
+      "text": "分工"
+    },
+    {
+      "offset": 20.928583,
+      "duration": 0.369041,
+      "text": "实际"
+    },
+    {
+      "offset": 21.309541,
+      "duration": 0.392875,
+      "text": "行动"
+    },
+    {
+      "offset": 21.726208,
+      "duration": 0.333333,
+      "text": "形成"
+    },
+    {
+      "offset": 22.071416,
+      "duration": 0.357125,
+      "text": "贡献"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 23.28,
+  "tail_silence_seconds": 2,
+  "sha256": "8684351c2efa88d3f49979a1c34c5f9be04e255f5d69330c76f851583970b83a",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

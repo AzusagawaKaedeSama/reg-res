@@ -1,0 +1,238 @@
+{
+  "id": 6,
+  "start": 115,
+  "end": 140,
+  "title": "尽责如何贡献平衡",
+  "narration": "四十加六十，正好是一百；六十加九十，正好是一百五十。各方责任依据系统平衡需要确定。因此，把自己的那一份做好，就是在完成整体平衡的一部分。那么，自己的设备做不到，怎么办？",
+  "audio": "../B-SourceMateries/v0002_旁白_06.mp3",
+  "duration": 19.712,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.40475,
+      "text": "四十"
+    },
+    {
+      "offset": 0.526208,
+      "duration": 0.142875,
+      "text": "加"
+    },
+    {
+      "offset": 0.680958,
+      "duration": 0.607125,
+      "text": "六十"
+    },
+    {
+      "offset": 1.466666,
+      "duration": 0.34525,
+      "text": "正好"
+    },
+    {
+      "offset": 1.811916,
+      "duration": 0.107125,
+      "text": "是"
+    },
+    {
+      "offset": 1.930958,
+      "duration": 0.428583,
+      "text": "一百"
+    },
+    {
+      "offset": 2.657125,
+      "duration": 0.369041,
+      "text": "六十"
+    },
+    {
+      "offset": 3.05,
+      "duration": 0.142875,
+      "text": "加"
+    },
+    {
+      "offset": 3.20475,
+      "duration": 0.583333,
+      "text": "九十"
+    },
+    {
+      "offset": 3.966666,
+      "duration": 0.369041,
+      "text": "正好"
+    },
+    {
+      "offset": 4.335708,
+      "duration": 0.178583,
+      "text": "是"
+    },
+    {
+      "offset": 4.538083,
+      "duration": 0.75,
+      "text": "一百五十"
+    },
+    {
+      "offset": 5.833333,
+      "duration": 0.321416,
+      "text": "各方"
+    },
+    {
+      "offset": 6.166666,
+      "duration": 0.40475,
+      "text": "责任"
+    },
+    {
+      "offset": 6.666666,
+      "duration": 0.321416,
+      "text": "依据"
+    },
+    {
+      "offset": 7.0,
+      "duration": 0.285708,
+      "text": "系统"
+    },
+    {
+      "offset": 7.297625,
+      "duration": 0.440458,
+      "text": "平衡"
+    },
+    {
+      "offset": 7.821416,
+      "duration": 0.273791,
+      "text": "需要"
+    },
+    {
+      "offset": 8.107125,
+      "duration": 0.369041,
+      "text": "确定"
+    },
+    {
+      "offset": 9.023791,
+      "duration": 0.547625,
+      "text": "因此"
+    },
+    {
+      "offset": 9.988083,
+      "duration": 0.166666,
+      "text": "把"
+    },
+    {
+      "offset": 10.166666,
+      "duration": 0.285708,
+      "text": "自己"
+    },
+    {
+      "offset": 10.452375,
+      "duration": 0.083333,
+      "text": "的"
+    },
+    {
+      "offset": 10.547625,
+      "duration": 0.09525,
+      "text": "那"
+    },
+    {
+      "offset": 10.642875,
+      "duration": 0.083333,
+      "text": "一"
+    },
+    {
+      "offset": 10.726208,
+      "duration": 0.130958,
+      "text": "份"
+    },
+    {
+      "offset": 10.869041,
+      "duration": 0.523791,
+      "text": "做好"
+    },
+    {
+      "offset": 11.642875,
+      "duration": 0.15475,
+      "text": "就"
+    },
+    {
+      "offset": 11.797625,
+      "duration": 0.09525,
+      "text": "是"
+    },
+    {
+      "offset": 11.892875,
+      "duration": 0.083333,
+      "text": "在"
+    },
+    {
+      "offset": 11.988083,
+      "duration": 0.380958,
+      "text": "完成"
+    },
+    {
+      "offset": 12.392875,
+      "duration": 0.333333,
+      "text": "整体"
+    },
+    {
+      "offset": 12.738083,
+      "duration": 0.380958,
+      "text": "平衡"
+    },
+    {
+      "offset": 13.119041,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 13.202375,
+      "duration": 0.40475,
+      "text": "一部分"
+    },
+    {
+      "offset": 14.15475,
+      "duration": 0.428583,
+      "text": "那么"
+    },
+    {
+      "offset": 14.964291,
+      "duration": 0.261916,
+      "text": "自己"
+    },
+    {
+      "offset": 15.226208,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 15.297625,
+      "duration": 0.25,
+      "text": "设备"
+    },
+    {
+      "offset": 15.571416,
+      "duration": 0.107125,
+      "text": "做"
+    },
+    {
+      "offset": 15.678583,
+      "duration": 0.083333,
+      "text": "不"
+    },
+    {
+      "offset": 15.761916,
+      "duration": 0.34525,
+      "text": "到"
+    },
+    {
+      "offset": 16.464291,
+      "duration": 0.40475,
+      "text": "怎么办"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 17.712,
+  "tail_silence_seconds": 2,
+  "sha256": "120ccd9eaad15033f4d8bfd45c8d769f4195555e9a1b2ecde8dc166189b28ae4",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

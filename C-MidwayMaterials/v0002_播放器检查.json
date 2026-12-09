@@ -1,0 +1,230 @@
+{
+  "author": "Codex（GPT-6）",
+  "date": "2026-10-29",
+  "mode": "full-3955",
+  "media": "D:/2-视频制作/261029-实验室成果宣传/E-AePrOutput/v0002_视频初稿.mp4",
+  "times": [
+    0.8,
+    100,
+    181,
+    380,
+    435
+  ],
+  "frames": [
+    {
+      "requested": 0.8,
+      "currentTime": 0.8,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "seeked": true,
+      "presented": {
+        "mediaTime": 0.8,
+        "presentedFrames": 1,
+        "width": 1920,
+        "height": 1080
+      },
+      "quality": {
+        "totalVideoFrames": 24,
+        "droppedVideoFrames": 0,
+        "corruptedVideoFrames": 0
+      }
+    },
+    {
+      "requested": 100,
+      "currentTime": 100,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "seeked": true,
+      "presented": {
+        "mediaTime": 100,
+        "presentedFrames": 2,
+        "width": 1920,
+        "height": 1080
+      },
+      "quality": {
+        "totalVideoFrames": 28,
+        "droppedVideoFrames": 0,
+        "corruptedVideoFrames": 0
+      }
+    },
+    {
+      "requested": 181,
+      "currentTime": 181,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "seeked": true,
+      "presented": {
+        "mediaTime": 181,
+        "presentedFrames": 3,
+        "width": 1920,
+        "height": 1080
+      },
+      "quality": {
+        "totalVideoFrames": 57,
+        "droppedVideoFrames": 0,
+        "corruptedVideoFrames": 0
+      }
+    },
+    {
+      "requested": 380,
+      "currentTime": 380,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "seeked": true,
+      "presented": {
+        "mediaTime": 380,
+        "presentedFrames": 4,
+        "width": 1920,
+        "height": 1080
+      },
+      "quality": {
+        "totalVideoFrames": 61,
+        "droppedVideoFrames": 0,
+        "corruptedVideoFrames": 0
+      }
+    },
+    {
+      "requested": 435,
+      "currentTime": 435,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "seeked": true,
+      "presented": {
+        "mediaTime": 435,
+        "presentedFrames": 5,
+        "width": 1920,
+        "height": 1080
+      },
+      "quality": {
+        "totalVideoFrames": 190,
+        "droppedVideoFrames": 0,
+        "corruptedVideoFrames": 0
+      }
+    }
+  ],
+  "errors": [],
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "25/1",
+        "duration": "450.000000"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "r_frame_rate": "0/0",
+        "duration": "450.000000"
+      }
+    ],
+    "format": {
+      "duration": "450.000000"
+    }
+  },
+  "loaded": {
+    "readyState": 4,
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "duration": 450,
+    "paused": true,
+    "networkState": 1,
+    "loadeddataObserved": true
+  },
+  "screenshot": "E:\\AgentData\\Work\\lab-market-20261029-v0002\\v0002_整片播放器QA.png",
+  "audio": {
+    "audioTracks": null,
+    "mediaStreamTracks": [
+      {
+        "kind": "audio",
+        "enabled": true,
+        "muted": false,
+        "readyState": "live",
+        "label": "3150175a-491e-4689-b258-784b41294786"
+      },
+      {
+        "kind": "video",
+        "enabled": true,
+        "muted": false,
+        "readyState": "live",
+        "label": "cc1e7492-2014-463b-97dc-5cb9cd893821"
+      }
+    ],
+    "captureRestriction": null,
+    "webkitAudioDecodedByteCount": 189938,
+    "webkitVideoDecodedByteCount": 636698
+  },
+  "events": [
+    {
+      "event": "loadedmetadata",
+      "time": 0,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "loadeddata",
+      "time": 0,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 0.8,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 100,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 181,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 380,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 435,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    },
+    {
+      "event": "seeked",
+      "time": 0.8,
+      "readyState": 4,
+      "videoWidth": 1920,
+      "error": null
+    }
+  ],
+  "ok": true
+}

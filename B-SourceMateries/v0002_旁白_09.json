@@ -1,0 +1,273 @@
+{
+  "id": 9,
+  "start": 195,
+  "end": 220,
+  "title": "经营激励与持续贡献",
+  "narration": "甲提前找办法，是为了履责，也为了降低成本。储能安排好充放电，是为了提供服务、获得回报。机制把可核验的贡献作为计量结算依据，让认真履约、提高效率有机会成为经营优势。改善经营，就与系统需要联系起来。",
+  "audio": "../B-SourceMateries/v0002_旁白_09.mp3",
+  "duration": 21.584,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.25,
+      "text": "甲"
+    },
+    {
+      "offset": 0.371416,
+      "duration": 0.321416,
+      "text": "提前"
+    },
+    {
+      "offset": 0.70475,
+      "duration": 0.166666,
+      "text": "找"
+    },
+    {
+      "offset": 0.871416,
+      "duration": 0.511916,
+      "text": "办法"
+    },
+    {
+      "offset": 1.657125,
+      "duration": 0.190458,
+      "text": "是"
+    },
+    {
+      "offset": 1.847625,
+      "duration": 0.15475,
+      "text": "为了"
+    },
+    {
+      "offset": 2.014291,
+      "duration": 0.511916,
+      "text": "履责"
+    },
+    {
+      "offset": 2.692875,
+      "duration": 0.130916,
+      "text": "也"
+    },
+    {
+      "offset": 2.823791,
+      "duration": 0.190458,
+      "text": "为了"
+    },
+    {
+      "offset": 3.038083,
+      "duration": 0.273791,
+      "text": "降低"
+    },
+    {
+      "offset": 3.323791,
+      "duration": 0.392875,
+      "text": "成本"
+    },
+    {
+      "offset": 4.261916,
+      "duration": 0.202375,
+      "text": "储"
+    },
+    {
+      "offset": 4.464291,
+      "duration": 0.107125,
+      "text": "能"
+    },
+    {
+      "offset": 4.583333,
+      "duration": 0.285708,
+      "text": "安排"
+    },
+    {
+      "offset": 4.869041,
+      "duration": 0.178583,
+      "text": "好"
+    },
+    {
+      "offset": 5.071416,
+      "duration": 0.535708,
+      "text": "充放电"
+    },
+    {
+      "offset": 5.84525,
+      "duration": 0.190458,
+      "text": "是"
+    },
+    {
+      "offset": 6.035708,
+      "duration": 0.178583,
+      "text": "为了"
+    },
+    {
+      "offset": 6.238083,
+      "duration": 0.285708,
+      "text": "提供"
+    },
+    {
+      "offset": 6.535708,
+      "duration": 0.392875,
+      "text": "服务"
+    },
+    {
+      "offset": 7.15475,
+      "duration": 0.238083,
+      "text": "获得"
+    },
+    {
+      "offset": 7.40475,
+      "duration": 0.40475,
+      "text": "回报"
+    },
+    {
+      "offset": 8.357125,
+      "duration": 0.357125,
+      "text": "机制"
+    },
+    {
+      "offset": 8.726208,
+      "duration": 0.130958,
+      "text": "把"
+    },
+    {
+      "offset": 8.880958,
+      "duration": 0.202375,
+      "text": "可"
+    },
+    {
+      "offset": 9.083333,
+      "duration": 0.273791,
+      "text": "核验"
+    },
+    {
+      "offset": 9.357125,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 9.440458,
+      "duration": 0.416666,
+      "text": "贡献"
+    },
+    {
+      "offset": 9.952375,
+      "duration": 0.285708,
+      "text": "作为"
+    },
+    {
+      "offset": 10.261916,
+      "duration": 0.273791,
+      "text": "计量"
+    },
+    {
+      "offset": 10.547625,
+      "duration": 0.25,
+      "text": "结算"
+    },
+    {
+      "offset": 10.809541,
+      "duration": 0.464291,
+      "text": "依据"
+    },
+    {
+      "offset": 11.535708,
+      "duration": 0.202375,
+      "text": "让"
+    },
+    {
+      "offset": 11.761916,
+      "duration": 0.297625,
+      "text": "认真"
+    },
+    {
+      "offset": 12.071416,
+      "duration": 0.440458,
+      "text": "履约"
+    },
+    {
+      "offset": 12.773791,
+      "duration": 0.285708,
+      "text": "提高"
+    },
+    {
+      "offset": 13.071416,
+      "duration": 0.476208,
+      "text": "效率"
+    },
+    {
+      "offset": 13.642875,
+      "duration": 0.21425,
+      "text": "有"
+    },
+    {
+      "offset": 13.857125,
+      "duration": 0.321416,
+      "text": "机会"
+    },
+    {
+      "offset": 14.190458,
+      "duration": 0.309541,
+      "text": "成为"
+    },
+    {
+      "offset": 14.523791,
+      "duration": 0.285708,
+      "text": "经营"
+    },
+    {
+      "offset": 14.821416,
+      "duration": 0.40475,
+      "text": "优势"
+    },
+    {
+      "offset": 15.773791,
+      "duration": 0.416666,
+      "text": "改善"
+    },
+    {
+      "offset": 16.202375,
+      "duration": 0.523791,
+      "text": "经营"
+    },
+    {
+      "offset": 16.964291,
+      "duration": 0.166666,
+      "text": "就"
+    },
+    {
+      "offset": 17.130958,
+      "duration": 0.071416,
+      "text": "与"
+    },
+    {
+      "offset": 17.214291,
+      "duration": 0.511916,
+      "text": "系统"
+    },
+    {
+      "offset": 17.809541,
+      "duration": 0.25,
+      "text": "需要"
+    },
+    {
+      "offset": 18.071416,
+      "duration": 0.333333,
+      "text": "联系"
+    },
+    {
+      "offset": 18.416666,
+      "duration": 0.333333,
+      "text": "起来"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 19.584,
+  "tail_silence_seconds": 2,
+  "sha256": "0961291976aea851276b3436c7363945e077b461bc8c6cf3f1adf8ea8ccdcde0",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

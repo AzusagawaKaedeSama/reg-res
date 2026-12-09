@@ -1,0 +1,126 @@
+{
+  "author": "Codex (GPT-6)",
+  "version": "v0002",
+  "parent_version": "v0001_制作方案核对",
+  "duration": 450,
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 20,
+      "title": "电力平衡，能不能让更多人来解？"
+    },
+    {
+      "id": 2,
+      "start": 20,
+      "end": 45,
+      "title": "傍晚与分散的知识"
+    },
+    {
+      "id": 3,
+      "start": 45,
+      "end": 70,
+      "title": "怎样让贡献获得合理回报"
+    },
+    {
+      "id": 4,
+      "start": 70,
+      "end": 90,
+      "title": "责任、自主权与收益"
+    },
+    {
+      "id": 5,
+      "start": 90,
+      "end": 115,
+      "title": "责任来自系统需要"
+    },
+    {
+      "id": 6,
+      "start": 115,
+      "end": 140,
+      "title": "尽责如何贡献平衡"
+    },
+    {
+      "id": 7,
+      "start": 140,
+      "end": 165,
+      "title": "组织资源共同履责"
+    },
+    {
+      "id": 8,
+      "start": 165,
+      "end": 195,
+      "title": "实际交付共同完成平衡"
+    },
+    {
+      "id": 9,
+      "start": 195,
+      "end": 220,
+      "title": "经营激励与持续贡献"
+    },
+    {
+      "id": 10,
+      "start": 220,
+      "end": 245,
+      "title": "从一次平衡到长期能力"
+    },
+    {
+      "id": 11,
+      "start": 245,
+      "end": 270,
+      "title": "内生安全与调度职责"
+    },
+    {
+      "id": 12,
+      "start": 270,
+      "end": 300,
+      "title": "光伏如何寻找更经济的履责办法"
+    },
+    {
+      "id": 13,
+      "start": 300,
+      "end": 325,
+      "title": "按贡献形成角色"
+    },
+    {
+      "id": 14,
+      "start": 325,
+      "end": 355,
+      "title": "共同完善这一探索"
+    },
+    {
+      "id": 15,
+      "start": 355,
+      "end": 420,
+      "title": "专家点评"
+    },
+    {
+      "id": 16,
+      "start": 420,
+      "end": 450,
+      "title": "邀请共同研究与论文入口"
+    }
+  ],
+  "voice": "zh-CN-YunxiNeural",
+  "caption_count": 81,
+  "review_key": "lab-market-v0002-human",
+  "source_script": "A-ProjectPreparation/video-script-storyboard.md",
+  "source_paper": "A-ProjectPreparation/以调节责任促内生安全：新型电力市场范式探索_何光宇.pdf",
+  "changes": [
+    "镜03改为论文概念性困境，使用焦点论文范围内的表述",
+    "主讲身份占位不口播，专家段保留真实素材位置",
+    "三维关系以可编辑SVG几何图解呈现，核心机制逐时核算"
+  ],
+  "status": "draft_render_complete",
+  "completed_at": "2026-10-29T17:51:43+08:00",
+  "completed_time_source": "实际渲染、完整解码、抽帧及父级检查完成回执",
+  "video_sha256": "0d046e29559fa704c167f585ff9831ec2a2a67763db2df5b89c064b8c3015ef5",
+  "video": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_视频初稿.mp4",
+  "review_id": "review-eda79e0a27ea0ffc",
+  "review_url": "http://127.0.0.1:3955/D/2-%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9C/261029-%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%88%90%E6%9E%9C%E5%AE%A3%E4%BC%A0/E-AePrOutput/v0002_%E5%AE%A1%E9%98%85.html",
+  "human_review": "pending",
+  "recommended_version": null
+}

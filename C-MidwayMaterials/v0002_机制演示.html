@@ -1,0 +1,29 @@
+<!-- 作者：Codex（GPT-6）· 2026-10-29 -->
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>调节责任：两时段原理演示</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#142633;font:17px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1300px;margin:auto;padding:35px}h1{font-size:36px;margin:8px 0}p{color:#506471}.eyebrow{color:#008a78;font-size:14px;letter-spacing:3px}.layout{display:grid;grid-template-columns:1fr 310px;gap:30px;margin-top:25px}.plot{background:white;border:1px solid #d9e2e8;padding:20px}svg{width:100%;height:auto}.controls{padding:22px;background:#142633;color:white}.control{padding:15px 0;border-bottom:1px solid #41515b}input[type=range]{width:100%;accent-color:#41cdb0}.value{float:right;color:#74e4cb}button{background:#008a78;border:0;color:white;font:inherit;padding:10px 18px;cursor:pointer}.result{font-size:24px;font-weight:bold;margin-top:25px;color:#008a78}.formula{background:#e5ecf0;padding:18px;font-variant-numeric:tabular-nums}.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}.legend span:before{content:'';display:inline-block;width:13px;height:13px;background:var(--color);margin-right:7px}.note{font-size:14px;line-height:1.8}.links{margin-top:30px}a{color:#007564}label{cursor:pointer}@media(max-width:800px){main{padding:20px}.layout{grid-template-columns:1fr}h1{font-size:28px}}
+</style></head><body><main>
+<div class="eyebrow">调节责任 · 原理教学演示</div><h1>同一份责任，可以怎样完成？</h1>
+<p>甲承担40／60 MW，乙交付60／90 MW。甲组织光伏与储能协作，观察两个时段的实际交付。</p>
+<div class="layout"><section class="plot"><div class="legend"><span style="--color:#142633">系统需求</span><span style="--color:#2563eb">甲拟交付</span><span style="--color:#7955c8">乙拟交付</span></div><svg id="plot" viewBox="0 0 850 560"></svg><div class="result" id="result"></div><p id="explain"></p></section>
+<aside class="controls"><h2>调整履责方案</h2><div class="control"><label><input type="checkbox" id="enabled"> 购买储能服务</label></div><div class="control"><label for="power">储能功率上限</label><span class="value" id="powerValue"></span><input id="power" type="range" min="0" max="80" step="5" value="60"></div><div class="control"><label for="energy">可用储能容量</label><span class="value" id="energyValue"></span><input id="energy" type="range" min="0" max="80" step="5" value="60"></div><p style="color:#c4d6df;font-size:14px">第一时段充电，第二时段放电。每个时段为1小时；初始与末端储能量均为0。</p><button id="restore">恢复未购服务场景</button></aside></div>
+<h2>功率与能量怎样对应</h2><div class="formula" id="formula"></div>
+<p class="note">本演示采用恒功率、储能效率100%的教学假设，忽略损耗、网络、备用和故障。图中的数值由当前参数计算。实际商业计划执行前，仍须由系统运营商完成安全校核与必要调整。</p>
+<p class="note">论文：何光宇《以调节责任促内生安全：新型电力市场范式探索》，《电力系统自动化》2026年第50卷第9期，DOI：10.7500/AEPS20250630021。</p>
+<div class="links"><a href="../E-AePrOutput/v0002_审阅.html">返回视频初稿与审阅</a>　·　<a href="http://127.0.0.1:3900/#creative">创作与审阅工作台</a></div>
+</main><script>
+const byId=id=>document.getElementById(id);const txt=(x,y,t,size=22,color='#142633',anchor='middle')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}" font-family="Microsoft YaHei,sans-serif">${t}</text>`;
+window.calc=function(enabled,power,capacity){const u=enabled?Math.max(0,Math.min(60,power,capacity)):0;return{charge:u,discharge:u,soc:[0,u,0],a:[100-u,u],b:[60,90],total:[160-u,90+u],residual:[60-u,u-60]}};
+window.update=function(){
+ const power=Number(byId('power').value),capacity=Number(byId('energy').value),enabled=byId('enabled').checked;
+ const s=calc(enabled,power,capacity);byId('powerValue').textContent=power+' MW';byId('energyValue').textContent=capacity+' MWh';
+ let svg='';const base=440,scale=2.15;
+ for(let n=0;n<=150;n+=50){let y=base-n*scale;svg+=`<line x1="80" x2="800" y1="${y}" y2="${y}" stroke="#d9e2e8"/>`+txt(62,y+7,n,17,'#506471','end');}
+ svg+=txt(30,50,'MW',18,'#506471');
+ [0,1].forEach(i=>{const x=230+i*370,a=s.a[i],b=s.b[i],d=[100,150][i],total=s.total[i];svg+=`<rect x="${x-70}" y="${base-a*scale}" width="140" height="${a*scale}" fill="#2563eb"/><rect x="${x-70}" y="${base-total*scale}" width="140" height="${b*scale}" fill="#7955c8"/><line x1="${x-125}" x2="${x-75}" y1="${base-d*scale}" y2="${base-d*scale}" stroke="#142633" stroke-width="3" stroke-dasharray="9 6"/><line x1="${x+75}" x2="${x+125}" y1="${base-d*scale}" y2="${base-d*scale}" stroke="#142633" stroke-width="3" stroke-dasharray="9 6"/>`;svg+=(a===0?txt(x,464,'甲 0',21,'#2563eb'):txt(x,base-a*scale/2+8,`甲 ${a}`,23,'white'))+txt(x,base-(a+b/2)*scale+8,`乙 ${b}`,23,'white')+txt(x,base-total*scale-17,`拟交付 ${total}`,25)+txt(x,490,`时段 ${i+1}`,23)+txt(x,526,`需求 ${d} MW`,19,'#506471');});
+ byId('plot').innerHTML=svg;const match=s.charge===60;
+ byId('result').style.color=match?'#008a78':'#b95728';byId('result').textContent=match?'两时段交付与责任匹配':`第一时段富余 ${s.residual[0]} MW，第二时段缺口 ${-s.residual[1]} MW`;
+ byId('explain').textContent=match?'储能将60 MWh从第一时段转移到第二时段；甲交付40／60 MW，与乙共同满足系统需求。':enabled?'当前储能能力限制了可转移电量，需要补足能力或组织其他履责方案。':'甲的光伏出力集中在第一时段，购买调节服务可以改变交付形状。';
+ byId('formula').innerHTML=`甲：100 − ${s.charge} = ${s.a[0]} MW；0 + ${s.discharge} = ${s.a[1]} MW<br>系统：${s.a[0]} + 60 = ${s.total[0]} MW；${s.a[1]} + 90 = ${s.total[1]} MW<br>储能：0 → ${s.charge} → 0 MWh；场景总发电量与需求总量均为250 MWh。`;
+ window.currentState=s;return s;
+};['enabled','power','energy'].forEach(id=>byId(id).addEventListener('input',update));byId('restore').onclick=()=>{byId('enabled').checked=false;byId('power').value=60;byId('energy').value=60;update()};update();
+</script></body></html>

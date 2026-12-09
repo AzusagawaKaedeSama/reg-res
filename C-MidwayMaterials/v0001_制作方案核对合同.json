@@ -1,0 +1,19 @@
+{
+  "author": "Codex (GPT-6)",
+  "created": "2026-10-29",
+  "user_brief": "核对论文视频摘要的工具与制作方案，不启动渲染、付费调用、外发或发布。",
+  "assignments": [
+    {
+      "agent": "tool_audit",
+      "task": "只读核对本机HyperFrames/Remotion制作入口及使用限制，提供合理分工。"
+    },
+    {
+      "agent": "paper_review",
+      "task": "只读论文与既有分镜，评估机制演示设计与视频叙事。"
+    }
+  ],
+  "reference": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation",
+  "reference_note": "当前阶段为方案；基工程、视频帧区间暂不适用。",
+  "worker_policy": "文件只读。所有外部命令限时，后台无窗口。不得打开GUI、下载、付费、渲染或启动本地GPU任务。不得读取凭证。只在对话返回结论。",
+  "acceptance": "父级核对文件依据、建议适配范围与实际工具状态。"
+}

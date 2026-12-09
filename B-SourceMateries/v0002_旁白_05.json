@@ -1,0 +1,238 @@
+{
+  "id": 5,
+  "start": 90,
+  "end": 115,
+  "title": "责任来自系统需要",
+  "narration": "看一个简化例子。两个时段，系统需要一百、一百五十兆瓦。假设甲成交四成，乙成交六成。各自份额不同，供给的共同形状和总量，都与系统需要对应。共同标准，让不同主体的供给可以比较、交易。",
+  "audio": "../B-SourceMateries/v0002_旁白_05.mp3",
+  "duration": 20.456,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.238083,
+      "text": "看"
+    },
+    {
+      "offset": 0.335708,
+      "duration": 0.142875,
+      "text": "一个"
+    },
+    {
+      "offset": 0.502375,
+      "duration": 0.297625,
+      "text": "简化"
+    },
+    {
+      "offset": 0.811916,
+      "duration": 0.333333,
+      "text": "例子"
+    },
+    {
+      "offset": 1.690458,
+      "duration": 0.297625,
+      "text": "两个"
+    },
+    {
+      "offset": 2.0,
+      "duration": 0.440458,
+      "text": "时段"
+    },
+    {
+      "offset": 2.84525,
+      "duration": 0.40475,
+      "text": "系统"
+    },
+    {
+      "offset": 3.261916,
+      "duration": 0.202375,
+      "text": "需要"
+    },
+    {
+      "offset": 3.488083,
+      "duration": 0.357125,
+      "text": "一百"
+    },
+    {
+      "offset": 4.119041,
+      "duration": 0.464291,
+      "text": "一百五十"
+    },
+    {
+      "offset": 4.59525,
+      "duration": 0.34525,
+      "text": "兆瓦"
+    },
+    {
+      "offset": 5.488083,
+      "duration": 0.392875,
+      "text": "假设"
+    },
+    {
+      "offset": 5.880958,
+      "duration": 0.15475,
+      "text": "甲"
+    },
+    {
+      "offset": 6.047625,
+      "duration": 0.333333,
+      "text": "成交"
+    },
+    {
+      "offset": 6.380958,
+      "duration": 0.523791,
+      "text": "四成"
+    },
+    {
+      "offset": 7.178583,
+      "duration": 0.119041,
+      "text": "乙"
+    },
+    {
+      "offset": 7.309541,
+      "duration": 0.357125,
+      "text": "成交"
+    },
+    {
+      "offset": 7.678583,
+      "duration": 0.178541,
+      "text": "六"
+    },
+    {
+      "offset": 7.857125,
+      "duration": 0.321416,
+      "text": "成"
+    },
+    {
+      "offset": 8.714291,
+      "duration": 0.333333,
+      "text": "各自"
+    },
+    {
+      "offset": 9.059541,
+      "duration": 0.25,
+      "text": "份额"
+    },
+    {
+      "offset": 9.321416,
+      "duration": 0.476208,
+      "text": "不同"
+    },
+    {
+      "offset": 10.047625,
+      "duration": 0.297625,
+      "text": "供给"
+    },
+    {
+      "offset": 10.34525,
+      "duration": 0.119041,
+      "text": "的"
+    },
+    {
+      "offset": 10.488083,
+      "duration": 0.321416,
+      "text": "共同"
+    },
+    {
+      "offset": 10.821416,
+      "duration": 0.34525,
+      "text": "形状"
+    },
+    {
+      "offset": 11.190458,
+      "duration": 0.083333,
+      "text": "和"
+    },
+    {
+      "offset": 11.285708,
+      "duration": 0.416666,
+      "text": "总量"
+    },
+    {
+      "offset": 11.916666,
+      "duration": 0.15475,
+      "text": "都"
+    },
+    {
+      "offset": 12.071416,
+      "duration": 0.071416,
+      "text": "与"
+    },
+    {
+      "offset": 12.15475,
+      "duration": 0.428583,
+      "text": "系统"
+    },
+    {
+      "offset": 12.607125,
+      "duration": 0.226208,
+      "text": "需要"
+    },
+    {
+      "offset": 12.84525,
+      "duration": 0.333333,
+      "text": "对应"
+    },
+    {
+      "offset": 13.726208,
+      "duration": 0.357125,
+      "text": "共同"
+    },
+    {
+      "offset": 14.09525,
+      "duration": 0.488083,
+      "text": "标准"
+    },
+    {
+      "offset": 14.880958,
+      "duration": 0.166666,
+      "text": "让"
+    },
+    {
+      "offset": 15.059541,
+      "duration": 0.309541,
+      "text": "不同"
+    },
+    {
+      "offset": 15.380958,
+      "duration": 0.261916,
+      "text": "主体"
+    },
+    {
+      "offset": 15.642875,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 15.726208,
+      "duration": 0.476208,
+      "text": "供给"
+    },
+    {
+      "offset": 16.309541,
+      "duration": 0.238083,
+      "text": "可以"
+    },
+    {
+      "offset": 16.559541,
+      "duration": 0.392875,
+      "text": "比较"
+    },
+    {
+      "offset": 17.226208,
+      "duration": 0.40475,
+      "text": "交易"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 18.456,
+  "tail_silence_seconds": 2,
+  "sha256": "6327394a411011fb4af431305802691ffd55c8c4e71534090aac2bf99a502564",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

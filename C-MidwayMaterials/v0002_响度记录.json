@@ -1,0 +1,33 @@
+{
+  "author": "Codex (GPT-6)",
+  "measured_input": {
+    "input_i": "-21.30",
+    "input_tp": "-2.71",
+    "input_lra": "6.00",
+    "input_thresh": "-31.92",
+    "output_i": "-18.07",
+    "output_tp": "-1.50",
+    "output_lra": "5.80",
+    "output_thresh": "-28.70",
+    "normalization_type": "dynamic",
+    "target_offset": "0.07"
+  },
+  "target_lufs": -18,
+  "target_true_peak": -1.5,
+  "applied": true,
+  "video_packet_sha256": "SHA256=4c132851a136c28bb5e82efcdaf8fc414eb4fc3c22d7da8e107d79590f7f7d82",
+  "raw_render": "E:\\AgentData\\Work\\lab-market-20261029-v0002\\raw-hyperframes.mp4",
+  "final_sha256": "0d046e29559fa704c167f585ff9831ec2a2a67763db2df5b89c064b8c3015ef5",
+  "second_pass": {
+    "input_i": "-21.30",
+    "input_tp": "-2.71",
+    "input_lra": "6.00",
+    "input_thresh": "-31.92",
+    "output_i": "-18.01",
+    "output_tp": "-1.50",
+    "output_lra": "5.80",
+    "output_thresh": "-28.64",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  }
+}

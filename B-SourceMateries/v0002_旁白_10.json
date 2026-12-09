@@ -1,0 +1,278 @@
+{
+  "id": 10,
+  "start": 220,
+  "end": 245,
+  "title": "从一次平衡到长期能力",
+  "narration": "今天，这些行动完成一次平衡。今后，为了降低成本、争取订单，储能会改进运行，工厂会寻找可调整的工序，经营者会组织新的资源组合。明确的需求和获益机会，让原来没被发现的灵活性，有机会变成系统可用的能力。",
+  "audio": "../B-SourceMateries/v0002_旁白_10.mp3",
+  "duration": 21.152,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.547625,
+      "text": "今天"
+    },
+    {
+      "offset": 0.942875,
+      "duration": 0.25,
+      "text": "这些"
+    },
+    {
+      "offset": 1.20475,
+      "duration": 0.440458,
+      "text": "行动"
+    },
+    {
+      "offset": 1.669041,
+      "duration": 0.238083,
+      "text": "完成"
+    },
+    {
+      "offset": 1.919041,
+      "duration": 0.15475,
+      "text": "一次"
+    },
+    {
+      "offset": 2.085708,
+      "duration": 0.452375,
+      "text": "平衡"
+    },
+    {
+      "offset": 3.083333,
+      "duration": 0.488083,
+      "text": "今后"
+    },
+    {
+      "offset": 4.0,
+      "duration": 0.214291,
+      "text": "为了"
+    },
+    {
+      "offset": 4.226208,
+      "duration": 0.261916,
+      "text": "降低"
+    },
+    {
+      "offset": 4.5,
+      "duration": 0.464291,
+      "text": "成本"
+    },
+    {
+      "offset": 5.09525,
+      "duration": 0.333333,
+      "text": "争取"
+    },
+    {
+      "offset": 5.440458,
+      "duration": 0.440458,
+      "text": "订单"
+    },
+    {
+      "offset": 6.15475,
+      "duration": 0.202375,
+      "text": "储"
+    },
+    {
+      "offset": 6.369041,
+      "duration": 0.130958,
+      "text": "能"
+    },
+    {
+      "offset": 6.5,
+      "duration": 0.130958,
+      "text": "会"
+    },
+    {
+      "offset": 6.65475,
+      "duration": 0.261916,
+      "text": "改进"
+    },
+    {
+      "offset": 6.928583,
+      "duration": 0.488083,
+      "text": "运行"
+    },
+    {
+      "offset": 7.630958,
+      "duration": 0.380958,
+      "text": "工厂"
+    },
+    {
+      "offset": 8.023791,
+      "duration": 0.119041,
+      "text": "会"
+    },
+    {
+      "offset": 8.15475,
+      "duration": 0.309541,
+      "text": "寻找"
+    },
+    {
+      "offset": 8.488083,
+      "duration": 0.130958,
+      "text": "可"
+    },
+    {
+      "offset": 8.630958,
+      "duration": 0.333333,
+      "text": "调整"
+    },
+    {
+      "offset": 8.964291,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 9.047625,
+      "duration": 0.392875,
+      "text": "工序"
+    },
+    {
+      "offset": 9.726208,
+      "duration": 0.559541,
+      "text": "经营者"
+    },
+    {
+      "offset": 10.309541,
+      "duration": 0.142875,
+      "text": "会"
+    },
+    {
+      "offset": 10.464291,
+      "duration": 0.238083,
+      "text": "组织"
+    },
+    {
+      "offset": 10.726208,
+      "duration": 0.226166,
+      "text": "新"
+    },
+    {
+      "offset": 10.952375,
+      "duration": 0.083333,
+      "text": "的"
+    },
+    {
+      "offset": 11.047625,
+      "duration": 0.273791,
+      "text": "资源"
+    },
+    {
+      "offset": 11.333333,
+      "duration": 0.392875,
+      "text": "组合"
+    },
+    {
+      "offset": 12.273791,
+      "duration": 0.357125,
+      "text": "明确"
+    },
+    {
+      "offset": 12.630958,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 12.714291,
+      "duration": 0.523791,
+      "text": "需求"
+    },
+    {
+      "offset": 13.261916,
+      "duration": 0.107125,
+      "text": "和"
+    },
+    {
+      "offset": 13.380958,
+      "duration": 0.261916,
+      "text": "获益"
+    },
+    {
+      "offset": 13.65475,
+      "duration": 0.452375,
+      "text": "机会"
+    },
+    {
+      "offset": 14.416666,
+      "duration": 0.15475,
+      "text": "让"
+    },
+    {
+      "offset": 14.583333,
+      "duration": 0.226208,
+      "text": "原来"
+    },
+    {
+      "offset": 14.833333,
+      "duration": 0.15475,
+      "text": "没"
+    },
+    {
+      "offset": 14.988083,
+      "duration": 0.119041,
+      "text": "被"
+    },
+    {
+      "offset": 15.119041,
+      "duration": 0.321416,
+      "text": "发现"
+    },
+    {
+      "offset": 15.440458,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 15.523791,
+      "duration": 0.59525,
+      "text": "灵活性"
+    },
+    {
+      "offset": 16.428583,
+      "duration": 0.190458,
+      "text": "有"
+    },
+    {
+      "offset": 16.619041,
+      "duration": 0.261916,
+      "text": "机会"
+    },
+    {
+      "offset": 16.892875,
+      "duration": 0.273791,
+      "text": "变成"
+    },
+    {
+      "offset": 17.190458,
+      "duration": 0.357125,
+      "text": "系统"
+    },
+    {
+      "offset": 17.571416,
+      "duration": 0.357125,
+      "text": "可用"
+    },
+    {
+      "offset": 17.928583,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 18.0,
+      "duration": 0.309541,
+      "text": "能力"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 19.152,
+  "tail_silence_seconds": 2,
+  "sha256": "dcf2284469e6459ffeb9070505e6476b61eba6c2e06efd04fb5cbd8fae58de3a",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

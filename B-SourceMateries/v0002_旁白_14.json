@@ -1,0 +1,288 @@
+{
+  "id": 14,
+  "start": 325,
+  "end": 355,
+  "title": "共同完善这一探索",
+  "narration": "回到那个傍晚。调度掌握全局，各方提前组织资源，为自己的责任寻找更好的办法，也就在为系统平衡作贡献。今天有人愿意做，今后还有人愿意做得更好，安全就有了持续支撑。同样的逻辑还可用于年度、月度、日前等市场。",
+  "audio": "../B-SourceMateries/v0002_旁白_14.mp3",
+  "duration": 21.992,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.34525,
+      "text": "回到"
+    },
+    {
+      "offset": 0.45475,
+      "duration": 0.142875,
+      "text": "那个"
+    },
+    {
+      "offset": 0.609541,
+      "duration": 0.476208,
+      "text": "傍晚"
+    },
+    {
+      "offset": 1.630958,
+      "duration": 0.40475,
+      "text": "调度"
+    },
+    {
+      "offset": 2.059541,
+      "duration": 0.261916,
+      "text": "掌握"
+    },
+    {
+      "offset": 2.333333,
+      "duration": 0.547625,
+      "text": "全局"
+    },
+    {
+      "offset": 3.214291,
+      "duration": 0.392875,
+      "text": "各方"
+    },
+    {
+      "offset": 3.630958,
+      "duration": 0.309541,
+      "text": "提前"
+    },
+    {
+      "offset": 3.952375,
+      "duration": 0.226208,
+      "text": "组织"
+    },
+    {
+      "offset": 4.190458,
+      "duration": 0.476208,
+      "text": "资源"
+    },
+    {
+      "offset": 4.976208,
+      "duration": 0.202375,
+      "text": "为"
+    },
+    {
+      "offset": 5.190458,
+      "duration": 0.214291,
+      "text": "自己"
+    },
+    {
+      "offset": 5.40475,
+      "duration": 0.083333,
+      "text": "的"
+    },
+    {
+      "offset": 5.5,
+      "duration": 0.440458,
+      "text": "责任"
+    },
+    {
+      "offset": 6.035708,
+      "duration": 0.357125,
+      "text": "寻找"
+    },
+    {
+      "offset": 6.416666,
+      "duration": 0.15475,
+      "text": "更"
+    },
+    {
+      "offset": 6.571416,
+      "duration": 0.15475,
+      "text": "好"
+    },
+    {
+      "offset": 6.726208,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 6.797625,
+      "duration": 0.416666,
+      "text": "办法"
+    },
+    {
+      "offset": 7.440458,
+      "duration": 0.130958,
+      "text": "也"
+    },
+    {
+      "offset": 7.571416,
+      "duration": 0.09525,
+      "text": "就"
+    },
+    {
+      "offset": 7.678583,
+      "duration": 0.130958,
+      "text": "在"
+    },
+    {
+      "offset": 7.809541,
+      "duration": 0.119041,
+      "text": "为"
+    },
+    {
+      "offset": 7.952375,
+      "duration": 0.34525,
+      "text": "系统"
+    },
+    {
+      "offset": 8.309541,
+      "duration": 0.357125,
+      "text": "平衡"
+    },
+    {
+      "offset": 8.666666,
+      "duration": 0.09525,
+      "text": "作"
+    },
+    {
+      "offset": 8.773791,
+      "duration": 0.369041,
+      "text": "贡献"
+    },
+    {
+      "offset": 9.690458,
+      "duration": 0.261916,
+      "text": "今天"
+    },
+    {
+      "offset": 9.976208,
+      "duration": 0.202375,
+      "text": "有人"
+    },
+    {
+      "offset": 10.190458,
+      "duration": 0.226208,
+      "text": "愿意"
+    },
+    {
+      "offset": 10.416666,
+      "duration": 0.309541,
+      "text": "做"
+    },
+    {
+      "offset": 11.130958,
+      "duration": 0.464291,
+      "text": "今后"
+    },
+    {
+      "offset": 11.619041,
+      "duration": 0.226208,
+      "text": "还有"
+    },
+    {
+      "offset": 11.84525,
+      "duration": 0.107125,
+      "text": "人"
+    },
+    {
+      "offset": 11.964291,
+      "duration": 0.202375,
+      "text": "愿意"
+    },
+    {
+      "offset": 12.190458,
+      "duration": 0.607125,
+      "text": "做得更好"
+    },
+    {
+      "offset": 13.083333,
+      "duration": 0.476208,
+      "text": "安全"
+    },
+    {
+      "offset": 13.583333,
+      "duration": 0.107125,
+      "text": "就"
+    },
+    {
+      "offset": 13.702375,
+      "duration": 0.083333,
+      "text": "有"
+    },
+    {
+      "offset": 13.785708,
+      "duration": 0.059541,
+      "text": "了"
+    },
+    {
+      "offset": 13.869041,
+      "duration": 0.321416,
+      "text": "持续"
+    },
+    {
+      "offset": 14.202375,
+      "duration": 0.380958,
+      "text": "支撑"
+    },
+    {
+      "offset": 15.130958,
+      "duration": 0.321416,
+      "text": "同样"
+    },
+    {
+      "offset": 15.452375,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 15.535708,
+      "duration": 0.547625,
+      "text": "逻辑"
+    },
+    {
+      "offset": 16.190458,
+      "duration": 0.202375,
+      "text": "还"
+    },
+    {
+      "offset": 16.392875,
+      "duration": 0.071416,
+      "text": "可"
+    },
+    {
+      "offset": 16.476208,
+      "duration": 0.285708,
+      "text": "用于"
+    },
+    {
+      "offset": 16.785708,
+      "duration": 0.392875,
+      "text": "年度"
+    },
+    {
+      "offset": 17.464291,
+      "duration": 0.452375,
+      "text": "月度"
+    },
+    {
+      "offset": 18.190458,
+      "duration": 0.40475,
+      "text": "日前"
+    },
+    {
+      "offset": 18.59525,
+      "duration": 0.130958,
+      "text": "等"
+    },
+    {
+      "offset": 18.738083,
+      "duration": 0.416666,
+      "text": "市场"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 19.992,
+  "tail_silence_seconds": 2,
+  "sha256": "1aad10b405bd4cffadc3c019ca24d079bc0e13d0405be8cefb7870531f54ad29",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

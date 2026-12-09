@@ -1,0 +1,113 @@
+<!-- 作者：Codex（GPT-6）· 2026-10-29 -->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>电力平衡，能不能让更多人来解？｜v0002 视频初稿</title>
+<style>
+:root{--bg:#0c1220;--panel:#121d2c;--panel2:#192739;--line:#2c3e51;--ink:#edf3f9;--muted:#9db0c4;--blue:#72c7f2;--green:#a9e1c3;--gold:#efc884;--red:#ffadad;--radius:18px;font-family:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg)}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#18334780,transparent 47%),var(--bg);line-height:1.6}button,textarea{font:inherit}button,a,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--blue);text-underline-offset:4px}header,main,footer{max-width:1450px;margin:auto;padding-left:36px;padding-right:36px}.topline{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:25px;font-size:13px}.eyebrow{letter-spacing:2px;color:var(--blue);font-weight:700}.hub{color:var(--muted);text-decoration:none}.hero{padding-top:36px;padding-bottom:24px}.hero h1{font-size:clamp(24px,2.6vw,40px);line-height:1.35;margin:8px 0 12px;letter-spacing:.2px}.intro{margin:0;color:var(--muted);max-width:980px;font-size:15px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:19px}.pill{font-size:12px;line-height:1.4;padding:6px 10px;border:1px solid var(--line);border-radius:50px;color:#c7d8e7}.pill.amber{color:var(--gold);border-color:#725937;background:#392d1f55}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:22px;align-items:start;padding-bottom:35px}.viewer,.review,.chapters,.comments{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.viewer video{display:block;width:100%;aspect-ratio:16/9;background:#060b13}.video-bottom{padding:16px 20px;display:flex;justify-content:space-between;gap:20px;align-items:center}.video-bottom strong{font-size:14px}.video-bottom span{font-size:12px;color:var(--muted)}.current{color:var(--blue)!important;font-variant-numeric:tabular-nums;font-size:16px!important}.media-error{margin:0;padding:13px 20px;background:#572e2d;color:#ffe1dd;font-size:14px}.chapters{margin-top:18px;padding:20px}.section-title{font-size:16px;margin:0 0 14px;display:flex;align-items:center;justify-content:space-between}.section-title small{font-size:12px;font-weight:400;color:var(--muted)}.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.chapter{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid transparent;background:transparent;color:var(--muted);padding:9px 11px;border-radius:9px;font-size:13px;transition:background .15s,border-color .15s}.chapter:hover{background:var(--panel2);color:var(--ink)}.chapter.active{background:#223e50;border-color:#4b7d99;color:#fff}.chapter .time{color:var(--blue);font-size:12px;min-width:38px;font-variant-numeric:tabular-nums}.review{position:sticky;top:18px;padding:22px}.review h2{font-size:18px;margin:0}.review-intro{font-size:12px;color:var(--muted);margin:7px 0 18px}.savebox{border:1px solid #466252;background:#193327;color:#c7f2da;border-radius:11px;padding:11px 12px;margin-bottom:20px;font-size:12px}.savebox[data-mode="pending"]{background:#283244;border-color:#536783;color:#d3e6fa}.savebox[data-mode="error"]{background:#4a292d;border-color:#99545b;color:#ffced2}.savebox[data-mode="loading"]{background:#322e21;border-color:#70613c;color:var(--gold)}#retry{margin-top:8px;border:1px solid currentColor;background:transparent;border-radius:6px;padding:4px 10px;color:inherit;font-size:12px}.question{padding:0;border:0;margin:0 0 21px}.question legend{padding:0;font-size:14px;font-weight:700;margin-bottom:9px}.ratings{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.rate{border:1px solid var(--line);background:#0e1825;color:var(--muted);border-radius:8px;min-height:51px;padding:5px 0;display:flex;flex-direction:column;align-items:center;font-size:10px;line-height:1.5}.rate b{font-size:16px;color:#cfdeeb;font-weight:500}.rate:hover{border-color:var(--blue)}.rate[aria-pressed="true"]{border-color:var(--blue);background:#25475e;color:#d4f1ff}.rate[aria-pressed="true"] b{color:#fff}.clear{font-size:11px;border:0;background:transparent;color:var(--muted);padding:5px 0 0;text-decoration:underline;text-underline-offset:3px}.helper{font-size:11px;line-height:1.7;color:var(--muted);margin:7px 0 0}textarea{display:block;width:100%;resize:vertical;min-height:91px;border-radius:9px;border:1px solid var(--line);background:#0d1724;color:var(--ink);padding:11px 12px;font-size:13px;line-height:1.6}textarea::placeholder{color:#7e94a9}label.field-label{display:block;font-size:14px;font-weight:700;margin:17px 0 9px}.primary{width:100%;border:1px solid #6fb7dc;border-radius:9px;background:#8ed3f4;color:#102132;padding:10px 13px;font-weight:700;font-size:13px;margin-top:9px}.primary:hover{background:#ace0f8}.primary:disabled,button:disabled{cursor:wait;opacity:.45}.comments{padding:21px;margin-top:18px}.empty{color:var(--muted);font-size:13px;margin:8px 0}.comment{border-top:1px solid var(--line);padding:13px 0 10px;display:grid;grid-template-columns:60px 1fr 32px;gap:11px;align-items:start}.comment:first-child{border-top:0}.comment p{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}.jump{color:var(--blue);border:1px solid #36576b;border-radius:6px;background:#162e3c;padding:3px 5px;font-size:12px;font-variant-numeric:tabular-nums}.delete{border:0;background:transparent;color:var(--muted);padding:0;font-size:18px;line-height:1.7}.delete:hover{color:var(--red)}footer{padding-top:0;padding-bottom:28px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}.qa-banner{background:#5a3f19;color:#ffe0a8;padding:9px 36px;text-align:center;font-size:13px}.notice{font-size:12px;color:var(--muted);margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}[hidden]{display:none!important}@media(min-width:1200px){.viewer video{min-height:380px}}@media(max-width:1000px){header,main,footer{padding-left:22px;padding-right:22px}.workspace{grid-template-columns:1fr}.review{position:static}.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review-intro{margin-bottom:14px}}@media(max-width:640px){header,main,footer{padding-left:15px;padding-right:15px}.hero{padding-top:26px}.hero h1{font-size:25px}.topline{font-size:11px}.chapter-grid,.form-grid{grid-template-columns:1fr}.chapters,.comments,.review{padding:17px}.chapter{padding:8px 5px}.video-bottom{padding:12px 14px;gap:12px}.video-bottom strong{font-size:12px}.video-bottom .caption{max-width:70%}footer{display:block}.intro{font-size:13px}}
+</style>
+<!-- REVIEW_HUB_ICON_20261026_BEGIN --><link rel="icon" type="image/x-icon" href="http://127.0.0.1:3900/favicon.ico?v=20261026-1"><link rel="icon" type="image/svg+xml" href="http://127.0.0.1:3900/favicon.svg?v=20261026-1"><link rel="apple-touch-icon" sizes="180x180" href="http://127.0.0.1:3900/apple-touch-icon.png?v=20261026-1"><meta name="theme-color" content="#31232e"><!-- REVIEW_HUB_ICON_20261026_END --></head>
+<body>
+<div class="qa-banner" id="qaBanner" hidden>页面测试模式 · 使用独立测试存档，正式人工评分保持独立</div>
+<header>
+  <div class="topline"><span class="eyebrow">新型电力市场 · 视频摘要</span><a class="hub" href="http://127.0.0.1:3900/#creative">← 创作与审阅</a></div>
+  <div class="hero">
+    <h1>电力平衡，能不能让更多人来解？</h1>
+    <p class="intro">让系统需要成为各方能够主动承担的责任，再通过资源协作完成履约。沿着一个傍晚，看这套机制怎样展开。</p>
+    <div class="pills"><a class="pill" href="../C-MidwayMaterials/v0002_机制演示.html" target="_blank">打开可操作原理演示 ↗</a><span class="pill">v0002 视频初稿</span><span class="pill">16:9 · 7分30秒</span><span class="pill amber">临时 AI 旁白</span><span class="pill amber">真人讲解与专家段待替换</span></div>
+  </div>
+</header>
+<main class="workspace">
+  <div class="left">
+    <section class="viewer" aria-label="视频播放器">
+      <video id="video" controls preload="metadata" playsinline poster="v0002_预览.jpg"><source src="v0002_视频初稿.mp4" type="video/mp4">请使用支持 MP4 的浏览器播放视频。</video>
+      <p id="mediaError" class="media-error" role="alert" hidden>视频尚未载入。请检查同目录“v0002_视频初稿.mp4”，然后刷新页面。</p>
+      <div class="video-bottom"><div class="caption"><strong id="sceneTitle">01 · 真人提出问题</strong><br><span id="sceneHint">开场以动画占位，后续替换实拍讲解。</span></div><span id="currentTime" class="current">00:00 / 07:30</span></div>
+    </section>
+    <section class="chapters" aria-label="章节跳转">
+      <h2 class="section-title">按章节观看 <small>点击定位，保持当前播放状态</small></h2>
+      <div class="chapter-grid" id="chapters"></div>
+    </section>
+    <section class="comments" aria-label="已保存的时间批注">
+      <h2 class="section-title">时间批注 <small id="commentCount">0 条</small></h2>
+      <div id="commentList"><p class="empty">看到需要调整的地方，暂停后在右侧记一条。</p></div>
+    </section>
+  </div>
+  <aside class="review" aria-label="人工审阅">
+    <h2>这版看下来，感觉怎样？</h2>
+    <p class="review-intro">三项分别评分，修改后自动保存。未选择时保留空白。</p>
+    <div id="savebox" class="savebox" data-mode="loading" role="status" aria-live="polite"><span id="saveStatus">正在读取审阅后台…</span><button id="retry" type="button" hidden>重新连接并保存</button></div>
+    <div id="reviewFields" aria-busy="true">
+      <div class="form-grid" id="ratingGroups"></div>
+      <label class="field-label" for="timedNote">记录当前画面 <span id="noteTime" class="current">00:00</span></label>
+      <textarea id="timedNote" maxlength="3000" placeholder="例如：这里的甲、乙份额出现太快；旁白可以停半秒。" disabled></textarea>
+      <button class="primary" id="addNote" type="button" disabled>添加当前时刻批注</button>
+      <label class="field-label" for="overallNote">整体意见</label>
+      <textarea id="overallNote" maxlength="10000" placeholder="最希望保留什么？下一版先改哪里？" disabled></textarea>
+      <p class="helper">五档量表：1 弃用 · 2 需重做 · 3 需明显修改 · 4 少量修改 · 5 可采用。</p>
+    </div>
+    <div class="notice">当前为机制与节奏初稿。旁白使用临时 AI 声音；主讲、专家点评与团队素材在后续版本替换。教学算例的假设随画面标示。</div>
+  </aside>
+</main>
+<footer><span>《以调节责任促内生安全：新型电力市场范式探索》</span><span>v0002 · 人工审阅 · 2026-10-29</span></footer>
+<script>
+'use strict';
+const CHAPTERS=[
+ [0,'真人提出问题','开场以动画占位，后续替换实拍讲解。'],
+ [20,'傍晚与分散的知识','系统需要平衡，办法也在各方手中。'],
+ [45,'困境不只是算得慢','系统需要的贡献，与经营回报怎样联系？'],
+ [70,'责任、自主权与收益','责任明确，办法自主，改进有益。'],
+ [90,'责任如何来自系统需要','教学算例：两个时段，各 1 小时。'],
+ [115,'尽责为何贡献平衡','甲、乙的责任份额与系统需要对应。'],
+ [140,'责任由资源协作完成','甲组织储能服务，形成履责方案。'],
+ [165,'实际交付才完成平衡','商业计划经过安全校核与必要调整后执行。'],
+ [195,'经营为什么推动持续贡献','履责可以降本，服务可以获益。'],
+ [220,'长期能力如何产生','完成今天的平衡，发现明天的能力。'],
+ [245,'内生安全与调度职责','主动履责与调度统筹共同发挥作用。'],
+ [270,'光伏：承担成本为何仍可能有利','发电成本与调节成本共同进入选择。'],
+ [300,'利益有来源，角色按贡献','按贡献形成角色，靠服务与效率竞争。'],
+ [325,'首尾呼应与论文入口','各方主动尽责，共同支撑安全。'],
+ [355,'专家点评预留','65 秒时间槽，待替换专家真实发言。'],
+ [420,'团队介绍与片尾','团队素材、核实后的成果与论文入口。']
+];
+const QUESTIONS=[['narrative_clarity','叙事清晰','故事是否顺畅，重点是否容易抓住'],['mechanism_clarity','机制清楚','责任、交易与履约的关系是否讲明白'],['voice_naturalness','配音自然','语气、节奏与断句是否适合讲解']];
+const SHORT_LABELS=['弃用','重做','明显改','少量改','可采用'];
+const QA=new URLSearchParams(location.search).get('qa')==='1';
+const KEY=QA?'lab-market-v0002-qa':'lab-market-v0002-human';
+// 视频落盘后由制作方将已核验的 SHA256 填入此处，评分随具体视频版本保存。
+const MEDIA_SHA256 = '0d046e29559fa704c167f585ff9831ec2a2a67763db2df5b89c064b8c3015ef5';
+const PAGE=location.pathname;
+const REVIEW_URL='http://127.0.0.1:3955/D/2-视频制作/261029-实验室成果宣传/E-AePrOutput/v0002_审阅.html';
+const $=id=>document.getElementById(id);
+const video=$('video');
+const fmt=t=>{t=Math.max(0,Math.floor(Number(t)||0));return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');};
+let state={schema:1,author:'Codex（GPT-6）',dataset_key:KEY,source:QA?'qa':'human',version:'v0002',media:{path:'v0002_视频初稿.mp4',sha256:MEDIA_SHA256},scale:'five-level',max_score:5,questions:QUESTIONS.map(([question_id,question,description])=>({question_id,question,description})),ratings:Object.fromEntries(QUESTIONS.map(q=>[q[0],null])),comments:[],overall_note:'',updated_at:null,revision:null};
+let loaded=false,dirty=false,saving=false,saveTimer=null,changeCount=0,lastSavedAt='';
+let stagedTime=0;
+function status(mode,message){$('savebox').dataset.mode=mode;$('saveStatus').textContent=message;$('retry').hidden=mode!=='error';}
+function fieldsEnabled(enabled){$('reviewFields').setAttribute('aria-busy',String(!enabled));$('reviewFields').querySelectorAll('button,textarea').forEach(el=>el.disabled=!enabled);}
+function syncRatings(){for(const [id] of QUESTIONS){document.querySelectorAll('[data-question="'+id+'"]').forEach(button=>button.setAttribute('aria-pressed',String(state.ratings[id]===Number(button.dataset.score))));}}
+function renderComments(){const list=$('commentList');list.replaceChildren();$('commentCount').textContent=state.comments.length+' 条';if(!state.comments.length){const p=document.createElement('p');p.className='empty';p.textContent='看到需要调整的地方，暂停后在右侧记一条。';list.append(p);return;}for(const comment of [...state.comments].sort((a,b)=>a.at_seconds-b.at_seconds)){const row=document.createElement('div');row.className='comment';const jump=document.createElement('button');jump.className='jump';jump.textContent=fmt(comment.at_seconds);jump.title='定位到 '+fmt(comment.at_seconds);jump.addEventListener('click',()=>{video.currentTime=comment.at_seconds;video.focus();});const text=document.createElement('p');text.textContent=comment.text;const del=document.createElement('button');del.className='delete';del.textContent='×';del.setAttribute('aria-label','删除 '+fmt(comment.at_seconds)+' 的批注');del.disabled=!loaded;del.addEventListener('click',()=>{state.comments=state.comments.filter(x=>x.id!==comment.id);renderComments();changed();});row.append(jump,text,del);list.append(row);}}
+function render(){syncRatings();renderComments();$('overallNote').value=state.overall_note||'';}
+function build(){if(QA)$('qaBanner').hidden=false;CHAPTERS.forEach(([time,title],i)=>{const button=document.createElement('button');button.type='button';button.className='chapter';button.dataset.index=i;const t=document.createElement('span');t.className='time';t.textContent=fmt(time);const name=document.createElement('span');name.textContent=String(i+1).padStart(2,'0')+' · '+title;button.append(t,name);button.addEventListener('click',()=>{video.currentTime=time;updateTime();});$('chapters').append(button);});QUESTIONS.forEach(([id,title,description])=>{const field=document.createElement('fieldset');field.className='question';const legend=document.createElement('legend');legend.textContent=title;const row=document.createElement('div');row.className='ratings';for(let n=1;n<=5;n++){const button=document.createElement('button');button.type='button';button.className='rate';button.dataset.question=id;button.dataset.score=n;button.setAttribute('aria-pressed','false');button.setAttribute('aria-label',title+'，'+n+' 分，'+['弃用','需重做','需明显修改','少量修改','可采用'][n-1]);const b=document.createElement('b');b.textContent=n;const label=document.createElement('span');label.textContent=SHORT_LABELS[n-1];button.append(b,label);button.addEventListener('click',()=>{state.ratings[id]=n;syncRatings();changed();});row.append(button);}const clear=document.createElement('button');clear.type='button';clear.className='clear';clear.textContent='清除此项';clear.addEventListener('click',()=>{state.ratings[id]=null;syncRatings();changed();});const helper=document.createElement('p');helper.className='helper';helper.textContent=description;field.append(legend,row,clear,helper);$('ratingGroups').append(field);});fieldsEnabled(false);updateTime();}
+function updateTime(){const time=video.currentTime||0;let index=0;for(let i=0;i<CHAPTERS.length;i++)if(time>=CHAPTERS[i][0])index=i;$('currentTime').textContent=fmt(time)+' / '+fmt(Number.isFinite(video.duration)?video.duration:450);$('sceneTitle').textContent=String(index+1).padStart(2,'0')+' · '+CHAPTERS[index][1];$('sceneHint').textContent=CHAPTERS[index][2];document.querySelectorAll('.chapter').forEach(el=>{const active=Number(el.dataset.index)===index;el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});if(document.activeElement!==$('timedNote')&&!$('timedNote').value.trim()){stagedTime=time;$('noteTime').textContent=fmt(stagedTime);}}
+async function api(url,options={}){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),8000);try{const response=await fetch(url,{cache:'no-store',...options,signal:controller.signal});if(!response.ok)throw new Error('HTTP '+response.status);return await response.json();}finally{clearTimeout(timer);}}
+async function readBack(){return await api('/__load?page='+encodeURIComponent(PAGE));}
+function validState(d){return d&&d.dataset_key===KEY&&d.version==='v0002'&&d.source===(QA?'qa':'human')&&Array.isArray(d.comments)&&d.ratings&&typeof d.ratings==='object';}
+async function load(){if(location.port!=='3955'||!['127.0.0.1','localhost'].includes(location.hostname)){status('error','请从 3955 审阅服务打开本页，才能读取并保存标注。');$('retry').textContent='打开自动保存页面';$('retry').onclick=()=>{location.href=REVIEW_URL+(QA?'?qa=1':'');};return;}try{status('loading','正在读取审阅后台…');const stored=await readBack();if(stored[KEY]){const prior=JSON.parse(stored[KEY]);if(!validState(prior))throw new Error('存档格式需要核对');if(MEDIA_SHA256&&prior.media?.sha256&&prior.media.sha256!==MEDIA_SHA256)throw new Error('该存档关联了另一份视频，请先核对版本');state={...state,...prior,ratings:{...state.ratings,...prior.ratings},media:{path:'v0002_视频初稿.mp4',sha256:MEDIA_SHA256||prior.media?.sha256||null}};lastSavedAt=prior.updated_at?new Date(prior.updated_at).toLocaleTimeString('zh-CN',{hour12:false}):'';}loaded=true;render();fieldsEnabled(true);status('saved',stored[KEY]?'已从审阅后台读回'+(lastSavedAt?' · '+lastSavedAt:''):'后台已连接 · 等待你的第一条意见');}catch(error){loaded=false;fieldsEnabled(false);status('error','读取失败：'+(error.name==='AbortError'?'后台请求超时':error.message)+'。重新连接后再开始评分。');}}
+function changed(){if(!loaded)return;dirty=true;changeCount++;status('pending','意见已修改，正在保存…');clearTimeout(saveTimer);saveTimer=setTimeout(save,450);}
+async function save(){if(!loaded||!dirty||saving)return;saving=true;const revision=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);const count=changeCount;const payload={...state,updated_at:new Date().toISOString(),revision};try{status('pending','正在保存到审阅后台…');const result=await api('/__save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:PAGE,key:KEY,value:JSON.stringify(payload)})});if(!result.ok)throw new Error('后台未确认写入');const stored=await readBack();const verified=JSON.parse(stored[KEY]||'null');if(!verified||verified.revision!==revision)throw new Error('存档读回与本次修改不一致');state.updated_at=payload.updated_at;state.revision=revision;if(count===changeCount){dirty=false;lastSavedAt=new Date().toLocaleTimeString('zh-CN',{hour12:false});status('saved','已保存并从后台核对 · '+lastSavedAt);}else status('pending','正在保存后续修改…');}catch(error){status('error','保存失败：'+(error.name==='AbortError'?'后台请求超时':error.message)+'。当前意见仍在本页，请保持页面打开并重试。');}finally{saving=false;if(dirty&&count!==changeCount)saveTimer=setTimeout(save,100);}}
+$('retry').addEventListener('click',()=>{if(loaded)save();else load();});
+$('overallNote').addEventListener('input',()=>{state.overall_note=$('overallNote').value;changed();});
+$('timedNote').addEventListener('focus',()=>{if(!$('timedNote').value.trim()){stagedTime=video.currentTime||0;$('noteTime').textContent=fmt(stagedTime);}});
+$('addNote').addEventListener('click',()=>{const text=$('timedNote').value.trim();if(!text){$('timedNote').focus();return;}state.comments.push({id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),at_seconds:Math.round(stagedTime*10)/10,text,source:QA?'qa':'human',created_at:new Date().toISOString()});$('timedNote').value='';renderComments();changed();updateTime();});
+video.addEventListener('timeupdate',updateTime);video.addEventListener('loadedmetadata',updateTime);video.addEventListener('seeked',updateTime);video.addEventListener('error',()=>{$('mediaError').hidden=false;});
+window.addEventListener('beforeunload',event=>{if(dirty||saving||$('timedNote').value.trim()){event.preventDefault();event.returnValue='';}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&dirty)save();});
+build();load();
+</script>
+</body>
+</html>

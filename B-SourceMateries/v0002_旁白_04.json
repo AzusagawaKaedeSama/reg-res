@@ -1,0 +1,228 @@
+{
+  "id": 4,
+  "start": 70,
+  "end": 90,
+  "title": "责任、自主权与收益",
+  "narration": "生产承包责任制给我们一个启发：知道该完成什么，能够自己想办法，又能从改进中获益，各方的积极性才有发挥空间。调节责任制，也要把系统需要，变成各方能够主动承担的任务。",
+  "audio": "../B-SourceMateries/v0002_旁白_04.mp3",
+  "duration": 17.456,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.452375,
+      "text": "生产"
+    },
+    {
+      "offset": 0.561916,
+      "duration": 0.321416,
+      "text": "承包"
+    },
+    {
+      "offset": 0.89525,
+      "duration": 0.571416,
+      "text": "责任制"
+    },
+    {
+      "offset": 1.561916,
+      "duration": 0.107125,
+      "text": "给"
+    },
+    {
+      "offset": 1.680958,
+      "duration": 0.15475,
+      "text": "我们"
+    },
+    {
+      "offset": 1.847625,
+      "duration": 0.142875,
+      "text": "一个"
+    },
+    {
+      "offset": 2.002375,
+      "duration": 0.464291,
+      "text": "启发"
+    },
+    {
+      "offset": 2.764291,
+      "duration": 0.321416,
+      "text": "知道"
+    },
+    {
+      "offset": 3.109541,
+      "duration": 0.107125,
+      "text": "该"
+    },
+    {
+      "offset": 3.216666,
+      "duration": 0.285708,
+      "text": "完成"
+    },
+    {
+      "offset": 3.514291,
+      "duration": 0.333333,
+      "text": "什么"
+    },
+    {
+      "offset": 4.20475,
+      "duration": 0.261916,
+      "text": "能够"
+    },
+    {
+      "offset": 4.478583,
+      "duration": 0.238083,
+      "text": "自己"
+    },
+    {
+      "offset": 4.728583,
+      "duration": 0.190458,
+      "text": "想"
+    },
+    {
+      "offset": 4.919041,
+      "duration": 0.476208,
+      "text": "办法"
+    },
+    {
+      "offset": 5.597625,
+      "duration": 0.142833,
+      "text": "又"
+    },
+    {
+      "offset": 5.740458,
+      "duration": 0.130958,
+      "text": "能"
+    },
+    {
+      "offset": 5.871416,
+      "duration": 0.166666,
+      "text": "从"
+    },
+    {
+      "offset": 6.061916,
+      "duration": 0.3095,
+      "text": "改进"
+    },
+    {
+      "offset": 6.371416,
+      "duration": 0.142875,
+      "text": "中"
+    },
+    {
+      "offset": 6.526208,
+      "duration": 0.40475,
+      "text": "获益"
+    },
+    {
+      "offset": 7.276208,
+      "duration": 0.333333,
+      "text": "各方"
+    },
+    {
+      "offset": 7.609541,
+      "duration": 0.083333,
+      "text": "的"
+    },
+    {
+      "offset": 7.70475,
+      "duration": 0.547625,
+      "text": "积极性"
+    },
+    {
+      "offset": 8.347625,
+      "duration": 0.273791,
+      "text": "才有"
+    },
+    {
+      "offset": 8.64525,
+      "duration": 0.273791,
+      "text": "发挥"
+    },
+    {
+      "offset": 8.930958,
+      "duration": 0.440458,
+      "text": "空间"
+    },
+    {
+      "offset": 9.916666,
+      "duration": 0.357125,
+      "text": "调节"
+    },
+    {
+      "offset": 10.285708,
+      "duration": 0.59525,
+      "text": "责任制"
+    },
+    {
+      "offset": 11.178583,
+      "duration": 0.119041,
+      "text": "也"
+    },
+    {
+      "offset": 11.297625,
+      "duration": 0.083333,
+      "text": "要"
+    },
+    {
+      "offset": 11.392875,
+      "duration": 0.09525,
+      "text": "把"
+    },
+    {
+      "offset": 11.511916,
+      "duration": 0.34525,
+      "text": "系统"
+    },
+    {
+      "offset": 11.869041,
+      "duration": 0.392875,
+      "text": "需要"
+    },
+    {
+      "offset": 12.559541,
+      "duration": 0.321416,
+      "text": "变成"
+    },
+    {
+      "offset": 12.90475,
+      "duration": 0.40475,
+      "text": "各方"
+    },
+    {
+      "offset": 13.321416,
+      "duration": 0.25,
+      "text": "能够"
+    },
+    {
+      "offset": 13.59525,
+      "duration": 0.333333,
+      "text": "主动"
+    },
+    {
+      "offset": 13.940458,
+      "duration": 0.285708,
+      "text": "承担"
+    },
+    {
+      "offset": 14.226208,
+      "duration": 0.071416,
+      "text": "的"
+    },
+    {
+      "offset": 14.309541,
+      "duration": 0.297625,
+      "text": "任务"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 15.456,
+  "tail_silence_seconds": 2,
+  "sha256": "53e33063687f980c512a9ab749033551a0f772715999037a020676eb435350a8",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}

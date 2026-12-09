@@ -1,0 +1,100 @@
+{
+  "author": "Codex (GPT-6)",
+  "completed_at": "2026-10-29T17:51:43+08:00",
+  "review": {
+    "author": "Codex (GPT-6)",
+    "registered": true,
+    "changed": true,
+    "entry": "http://127.0.0.1:3900/#creative",
+    "card": {
+      "id": "review-eda79e0a27ea0ffc",
+      "name": "电力平衡，能不能让更多人来解？｜v0002 视频初稿",
+      "page_path": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_审阅.html",
+      "folder_path": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput",
+      "resource_url": "/open/review-eda79e0a27ea0ffc",
+      "desc": "逐张查看与标注，结果自动保存。",
+      "url": "http://127.0.0.1:3955/D/2-%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9C/261029-%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%88%90%E6%9E%9C%E5%AE%A3%E4%BC%A0/E-AePrOutput/v0002_%E5%AE%A1%E9%98%85.html",
+      "available": true,
+      "featured": false,
+      "tag": null,
+      "updated_at": "2026-10-29T09:51:42.583Z",
+      "review_status": "active",
+      "status_revision": 0,
+      "completed_at": null,
+      "archive_due_at": null,
+      "archived_at": null,
+      "catalog_kind": null
+    }
+  },
+  "delivery": {
+    "family": "lab-market-summary-20261029",
+    "version": "v0002",
+    "latest_version": "v0002",
+    "files_verified": 6,
+    "url": "http://127.0.0.1:3900/results/lab-market-summary-20261029",
+    "folder": "D:\\2-视频制作\\261029-实验室成果宣传"
+  },
+  "package_members": 57,
+  "video": {
+    "author": "Codex (GPT-6)",
+    "version": "v0002",
+    "video": "D:\\2-视频制作\\261029-实验室成果宣传\\E-AePrOutput\\v0002_视频初稿.mp4",
+    "sha256": "0d046e29559fa704c167f585ff9831ec2a2a67763db2df5b89c064b8c3015ef5",
+    "bytes": 15337006,
+    "duration": 450.0,
+    "video_stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "25/1",
+      "nb_frames": "11250",
+      "pix_fmt": "yuv420p"
+    },
+    "audio_stream": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "450.000000"
+    },
+    "full_decode": "passed",
+    "sample_times": [
+      5,
+      30,
+      60,
+      80,
+      100,
+      128,
+      152,
+      181,
+      208,
+      233,
+      257,
+      285,
+      313,
+      340,
+      380,
+      435
+    ],
+    "contact_sheet": "E:\\AgentData\\Work\\lab-market-20261029-v0002\\actual-contact.jpg",
+    "visual_review": "parent_checked_actual_frames",
+    "human_review": "pending",
+    "temporary_voice": true,
+    "visual_observations": [
+      "实际成片16镜内容与旁白结构一致",
+      "镜05—08标签位于柱体下方，数值与单位清楚",
+      "镜03已采用本论文概念性困境表述",
+      "专家时间位置与片尾论文信息清楚"
+    ],
+    "player_check": "passed_5_seek_positions",
+    "player_report": "D:\\2-视频制作\\261029-实验室成果宣传\\C-MidwayMaterials\\v0002_播放器检查.json"
+  },
+  "readback": {
+    "creative_card_id": "review-eda79e0a27ea0ffc",
+    "creative_card_available": true,
+    "catalog_kind": "draft_work",
+    "results_page_http": 200,
+    "results_page_version": "v0002",
+    "zip_integrity": "passed_57_members",
+    "formal_human_ratings": "pending"
+  }
+}

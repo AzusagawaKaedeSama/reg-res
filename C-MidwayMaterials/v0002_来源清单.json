@@ -1,0 +1,39 @@
+{
+  "author": "Codex (GPT-6)",
+  "version": "v0002",
+  "sources": [
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\video-script-storyboard.md",
+      "sha256": "098b1cda4fbb1c77e7ebd70118f1649fd4fd0dc711ef3d50f11d91261a1b44d2",
+      "bytes": 18705
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\以调节责任促内生安全：新型电力市场范式探索_何光宇.pdf",
+      "sha256": "ce213760e3194eacc670f1195ebfc4a1ff8a131e24a8d657e6f9946c74bee360",
+      "bytes": 1463638
+    },
+    {
+      "path": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\视频摘要求(1).doc",
+      "sha256": "d192736eff8c21117417216e24e500c2ecfe89d839c9b3017076fa0888cd0523",
+      "bytes": 32256
+    }
+  ],
+  "voice": {
+    "model": "Microsoft Edge Neural TTS",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+5%",
+    "purpose": "临时旁白"
+  },
+  "libraries": [
+    {
+      "name": "hyperframes",
+      "version": "0.8.171"
+    },
+    {
+      "name": "gsap",
+      "version": "3.14.2",
+      "source": "本机已安装发行文件，保留源文件头部许可说明"
+    }
+  ],
+  "visuals": "原创SVG图形；本机已审参考仅用于构成研究，未复制参考图片"
+}

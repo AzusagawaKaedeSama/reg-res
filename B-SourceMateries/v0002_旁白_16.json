@@ -1,0 +1,248 @@
+{
+  "id": 16,
+  "start": 420,
+  "end": 450,
+  "title": "邀请共同研究与论文入口",
+  "narration": "欢迎学术界和业界同仁，共同讨论、检验和完善这一探索。论文《以调节责任促内生安全：新型电力市场范式探索》，作者何光宇，发表于《电力系统自动化》二零二六年第五十卷第九期。论文原文与研究信息，见画面中的入口。",
+  "audio": "../B-SourceMateries/v0002_旁白_16.mp3",
+  "duration": 22.184,
+  "boundaries": [
+    {
+      "offset": 0.097625,
+      "duration": 0.380958,
+      "text": "欢迎"
+    },
+    {
+      "offset": 0.502375,
+      "duration": 0.547625,
+      "text": "学术界"
+    },
+    {
+      "offset": 1.073791,
+      "duration": 0.107125,
+      "text": "和"
+    },
+    {
+      "offset": 1.192875,
+      "duration": 0.273791,
+      "text": "业界"
+    },
+    {
+      "offset": 1.478583,
+      "duration": 0.5,
+      "text": "同仁"
+    },
+    {
+      "offset": 2.169041,
+      "duration": 0.369041,
+      "text": "共同"
+    },
+    {
+      "offset": 2.55,
+      "duration": 0.440458,
+      "text": "讨论"
+    },
+    {
+      "offset": 3.240458,
+      "duration": 0.5,
+      "text": "检验"
+    },
+    {
+      "offset": 3.764291,
+      "duration": 0.119041,
+      "text": "和"
+    },
+    {
+      "offset": 3.89525,
+      "duration": 0.40475,
+      "text": "完善"
+    },
+    {
+      "offset": 4.323791,
+      "duration": 0.083333,
+      "text": "这"
+    },
+    {
+      "offset": 4.407125,
+      "duration": 0.09525,
+      "text": "一"
+    },
+    {
+      "offset": 4.514291,
+      "duration": 0.440458,
+      "text": "探索"
+    },
+    {
+      "offset": 5.5,
+      "duration": 0.523791,
+      "text": "论文"
+    },
+    {
+      "offset": 6.416666,
+      "duration": 0.130958,
+      "text": "以"
+    },
+    {
+      "offset": 6.559541,
+      "duration": 0.321416,
+      "text": "调节"
+    },
+    {
+      "offset": 6.892875,
+      "duration": 0.285708,
+      "text": "责任"
+    },
+    {
+      "offset": 7.202375,
+      "duration": 0.178583,
+      "text": "促"
+    },
+    {
+      "offset": 7.380958,
+      "duration": 0.261916,
+      "text": "内生"
+    },
+    {
+      "offset": 7.65475,
+      "duration": 0.488083,
+      "text": "安全"
+    },
+    {
+      "offset": 8.452375,
+      "duration": 0.5,
+      "text": "新型"
+    },
+    {
+      "offset": 8.964291,
+      "duration": 0.238083,
+      "text": "电力"
+    },
+    {
+      "offset": 9.214291,
+      "duration": 0.333333,
+      "text": "市场"
+    },
+    {
+      "offset": 9.571416,
+      "duration": 0.25,
+      "text": "范式"
+    },
+    {
+      "offset": 9.833333,
+      "duration": 0.452375,
+      "text": "探索"
+    },
+    {
+      "offset": 10.59525,
+      "duration": 0.34525,
+      "text": "作者"
+    },
+    {
+      "offset": 10.964291,
+      "duration": 0.571416,
+      "text": "何光宇"
+    },
+    {
+      "offset": 11.726208,
+      "duration": 0.321416,
+      "text": "发表"
+    },
+    {
+      "offset": 12.047625,
+      "duration": 0.321416,
+      "text": "于"
+    },
+    {
+      "offset": 12.392875,
+      "duration": 0.607125,
+      "text": "电力系统"
+    },
+    {
+      "offset": 13.023791,
+      "duration": 0.511916,
+      "text": "自动化"
+    },
+    {
+      "offset": 13.90475,
+      "duration": 0.869041,
+      "text": "二零二六年"
+    },
+    {
+      "offset": 14.797625,
+      "duration": 0.392833,
+      "text": "第五十"
+    },
+    {
+      "offset": 15.190458,
+      "duration": 0.190458,
+      "text": "卷"
+    },
+    {
+      "offset": 15.40475,
+      "duration": 0.583374,
+      "text": "第九期"
+    },
+    {
+      "offset": 16.523791,
+      "duration": 0.309541,
+      "text": "论文"
+    },
+    {
+      "offset": 16.84525,
+      "duration": 0.333333,
+      "text": "原文"
+    },
+    {
+      "offset": 17.202375,
+      "duration": 0.083333,
+      "text": "与"
+    },
+    {
+      "offset": 17.297625,
+      "duration": 0.226208,
+      "text": "研究"
+    },
+    {
+      "offset": 17.535708,
+      "duration": 0.452375,
+      "text": "信息"
+    },
+    {
+      "offset": 18.238083,
+      "duration": 0.190458,
+      "text": "见"
+    },
+    {
+      "offset": 18.440458,
+      "duration": 0.321416,
+      "text": "画面"
+    },
+    {
+      "offset": 18.761916,
+      "duration": 0.107125,
+      "text": "中"
+    },
+    {
+      "offset": 18.869041,
+      "duration": 0.059541,
+      "text": "的"
+    },
+    {
+      "offset": 18.940458,
+      "duration": 0.392875,
+      "text": "入口"
+    }
+  ],
+  "status": "complete",
+  "author": "Codex (GPT-6)",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "speech_duration": 20.184,
+  "tail_silence_seconds": 2,
+  "sha256": "0c851c8897945b6540547a9961b335d33f39be238b1e1281e027759bab7d81f3",
+  "checks": {
+    "ffprobe": "passed",
+    "full_decode": "passed",
+    "slot_with_tail": "passed"
+  }
+}
