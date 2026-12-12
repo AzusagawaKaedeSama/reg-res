@@ -1,7 +1,7 @@
 {
   "version": 2,
   "compositionId": "full_film_v12",
-  "revision": 57,
+  "revision": 65,
   "rootInstanceId": "9ead7a7e-9509-4ec9-9d8a-e8cb3e726c9b",
   "settings": {
     "width": 1080,
@@ -1461,9 +1461,193 @@
       },
       "requestVersion": 57,
       "number": 52
+    },
+    "01987410-56f5-4a4f-9063-e0f6c242f99b": {
+      "id": "01987410-56f5-4a4f-9063-e0f6c242f99b",
+      "timeSpace": "project",
+      "start": 235.72990997457896,
+      "label": "AI 标记",
+      "notes": "这个地方的起始状态，不能有线段，得是空白的。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 47.03906249999995,
+        "y": 678.3707275390625,
+        "width": 147.6246185302734,
+        "height": 151.13970947265636
+      },
+      "screenshot": {
+        "$asset": "cd7c01a7d64b71920179e92e24ded91f00b6fd9abcd3bf9d9056f7885150ac6c",
+        "kind": "image",
+        "name": "marked-frame-235.73s.jpg"
+      },
+      "requestVersion": 58,
+      "number": 53
+    },
+    "adb9ecd4-0428-46fd-b4e4-9be670369b82": {
+      "id": "adb9ecd4-0428-46fd-b4e4-9be670369b82",
+      "timeSpace": "project",
+      "start": 276.77554002328293,
+      "label": "AI 标记",
+      "notes": "这里的箭头，应该是指向正下方？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 456.1791992187501,
+        "y": 601.791015625,
+        "width": 77.373046875,
+        "height": 65.91046142578125
+      },
+      "screenshot": {
+        "$asset": "9bf09ea51ca153d3534d863abc56fd9d5f84737d42184e7e0bf06aaa0b733d21",
+        "kind": "image",
+        "name": "marked-frame-276.776s.jpg"
+      },
+      "requestVersion": 59,
+      "number": 54
+    },
+    "d4690f49-bc2d-4be2-be8b-e247ea3fc523": {
+      "id": "d4690f49-bc2d-4be2-be8b-e247ea3fc523",
+      "timeSpace": "project",
+      "start": 276.77554002328293,
+      "label": "AI 标记",
+      "notes": "这里的箭头应该是指向正上方？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 696.895446777344,
+        "y": 618.9850463867188,
+        "width": 48.71636962890602,
+        "height": 57.313476562500114
+      },
+      "screenshot": {
+        "$asset": "03ffe0f9dd8cd94c88075d1665ee58095a8d2a4fd44da6725f149b3e5e117a42",
+        "kind": "image",
+        "name": "marked-frame-276.776s.jpg"
+      },
+      "requestVersion": 60,
+      "number": 55
+    },
+    "d36c300a-85be-49b7-9065-409848d8c595": {
+      "id": "d36c300a-85be-49b7-9065-409848d8c595",
+      "timeSpace": "project",
+      "start": 405.9374701926777,
+      "label": "AI 标记",
+      "notes": "这里的左侧是没覆盖住吗？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 0,
+        "y": 11.462707519531232,
+        "width": 60.716407775878956,
+        "height": 1908.5372924804688
+      },
+      "screenshot": {
+        "$asset": "c34879334e802d7be40c65622f87a9a388a3be45f1ad17003e27929141e9fe10",
+        "kind": "image",
+        "name": "marked-frame-405.937s.jpg"
+      },
+      "requestVersion": 61,
+      "number": 56
+    },
+    "a4273a6d-e8ba-422b-af80-bd42adb0f5e7": {
+      "id": "a4273a6d-e8ba-422b-af80-bd42adb0f5e7",
+      "timeSpace": "project",
+      "start": 518.5304900211447,
+      "label": "AI 标记",
+      "notes": "可以放到上面的星空那里",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 153.60013994644027,
+        "y": 857.2968907396789,
+        "width": 784.3510593344458,
+        "height": 311.34570909862805
+      },
+      "screenshot": {
+        "$asset": "d3cab80615bbe2788f8fcc8155cd299bbeeee00979728fa60a584935332c356e",
+        "kind": "image",
+        "name": "marked-frame-518.53s.jpg"
+      },
+      "requestVersion": 62,
+      "number": 57
+    },
+    "8ac51320-d090-491b-af0d-648f4182bb89": {
+      "id": "8ac51320-d090-491b-af0d-648f4182bb89",
+      "timeSpace": "project",
+      "start": 184.8935862968331,
+      "label": "AI 标记",
+      "notes": "这里的动态运镜减缓并减少一点，因为这里的重点是下面的计算过程。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 105.70082224769564,
+        "y": 87.91449072403367,
+        "width": 859.1937379935254,
+        "height": 505.9362890040108
+      },
+      "screenshot": {
+        "$asset": "828bc59a05239c25105b8f0062d876a2d10d032ab1d74c7f12acc8fdb5451acd",
+        "kind": "image",
+        "name": "marked-frame-184.894s.jpg"
+      },
+      "requestVersion": 63,
+      "number": 58
+    },
+    "ee53a8f3-4cc8-41fe-acb1-c399d114615b": {
+      "id": "ee53a8f3-4cc8-41fe-acb1-c399d114615b",
+      "timeSpace": "project",
+      "start": 267.73796562353004,
+      "label": "AI 标记",
+      "notes": "这个起始状态也应该是空白的",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 42.83304358520574,
+        "y": 662.7060666936663,
+        "width": 152.6790098380543,
+        "height": 137.71045186092863
+      },
+      "screenshot": {
+        "$asset": "3680c3c7b6b917558f8ba26fdcf4b87dd873b6f8d7f7fa94acb37a6b69ac62d4",
+        "kind": "image",
+        "name": "marked-frame-267.738s.jpg"
+      },
+      "requestVersion": 64,
+      "number": 59
+    },
+    "eac075bb-ab17-4407-929c-73f524ea176e": {
+      "id": "eac075bb-ab17-4407-929c-73f524ea176e",
+      "timeSpace": "project",
+      "start": 340.41512043619764,
+      "label": "AI 标记",
+      "notes": "这个内容的出场没有过渡，比较突兀。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 45.826696105100886,
+        "y": 563.9137674349087,
+        "width": 978.9418300614207,
+        "height": 796.3257599075936
+      },
+      "screenshot": {
+        "$asset": "08c115add0ddd524158aca872df7f6ed7ed05c5750dc6130a4171459a0b92d1d",
+        "kind": "image",
+        "name": "marked-frame-340.415s.jpg"
+      },
+      "requestVersion": 65,
+      "number": 60
     }
   },
-  "markerSequence": 52,
+  "markerSequence": 60,
   "markerTypes": {
     "#169cff": ""
   }

@@ -1,0 +1,531 @@
+{
+  "release": "v2.0",
+  "version": "v0015",
+  "base": "a15e92f417d4c5afca33938e2ed120963c9096a1",
+  "markers": {
+    "before": 52,
+    "after": 60,
+    "hash": "fb8c4d1fa6010ae8940bb2a21250bbd45e02550f7ec401f6c2a556932f0bc21e",
+    "changes": [
+      [
+        58,
+        184.894,
+        "核算成本",
+        "俯视机位从连续环绕改成一次缓慢推进，把视觉重心让给下方成本与电费。"
+      ],
+      [
+        53,
+        235.73,
+        "全网用户曲线",
+        "零进度不绘制标准负荷线，细线叠加后才开始描画。"
+      ],
+      [
+        59,
+        267.738,
+        "替量起笔",
+        "轮廓和面积都从空白开始，二者共用精确到当帧的终点。"
+      ],
+      [
+        54,
+        276.776,
+        "午间削减",
+        "橙色箭头从较高的出力曲线向正下方指向标准曲线。"
+      ],
+      [
+        55,
+        276.776,
+        "傍晚补入",
+        "蓝色箭头从较低的出力曲线向正上方指向标准曲线。"
+      ],
+      [
+        60,
+        340.415,
+        "市场角色转场",
+        "旧三列先淡出上移，再显示新标题，避免叠化末端旧字回闪。"
+      ],
+      [
+        56,
+        405.937,
+        "工厂左沿",
+        "无标注原帧未见明确白边。对这一镜增加满幅裁切余量并轻调水平取景。"
+      ],
+      [
+        57,
+        518.53,
+        "结尾两行",
+        "将两行结语上移到星空区域，保留前一幕大标题的退场时机。"
+      ]
+    ]
+  },
+  "source": "FullFilmV15",
+  "sourceHash": "0bfef44a20367f28c1aa482704870a5c5ad7775e7a07daa77650671694c089ef",
+  "build": "df3401fa147708195c8a76af6fe84c6836093e615282a5677ebd2cb76f6a296e",
+  "outputs": [
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/Z-FinalOutput/v2.0_冻结交付包_20261212/v2.0_调节责任制_可交付成片.mp4",
+      "sha256": "6f8aeebce9630cb725abbb5586a9d66b2d285b87cda11fa5b30e8a774e0f5740",
+      "bytes": 331369009
+    },
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/Z-FinalOutput/v2.0_冻结交付包_20261212/v2.0_全片母带.wav",
+      "sha256": "323b760a1bf014c929d1870b8445e83e831acb4073a37e50f1c366d56a568854",
+      "bytes": 155952390
+    },
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/Z-FinalOutput/v2.0_冻结交付包_20261212/v2.0_旁白文案.md",
+      "sha256": "ad070b932d6a304ad58815ddc4dfec5aa599fb1d5ddc040701b6511f61f7016c",
+      "bytes": 10084
+    },
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/Z-FinalOutput/v2.0_冻结交付包_20261212/v2.0_Studio批注导出.json",
+      "sha256": "fb8c4d1fa6010ae8940bb2a21250bbd45e02550f7ec401f6c2a556932f0bc21e",
+      "bytes": 57495
+    }
+  ],
+  "fullProject": [
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/H-ProjectPackage/v2.0_v0015_可编辑工程冻结包_20261212.zip",
+      "entries": 107,
+      "bytes": 13750261,
+      "sha256": "7b37e4bfec3dc82675385bf6fba64a9ffcca71512cf28b3f0f694761934c8102"
+    },
+    {
+      "path": "D:/2-视频制作/261029-实验室成果宣传/H-ProjectPackage/v2.0_v0015_全素材与工程冻结包_20261212.zip",
+      "entries": 299,
+      "bytes": 1277807219,
+      "sha256": "ff3b1bd68cab17ee725d2942f146a3f139f810155d2009851b1e8a5a8224735b"
+    }
+  ],
+  "timing": {
+    "source": {
+      "sha256": "506bf85ed4d3838f6243ea3698c5f2748f21df7169c80c8577ebeff481fde080",
+      "aac_sha256": "6eae94ae3b61e0a9d5ae03c840e84832191adb1ee677d03db54995aaaddea15c",
+      "frames": 32490,
+      "aac_packets": 25384
+    },
+    "destination": {
+      "sha256": "6f8aeebce9630cb725abbb5586a9d66b2d285b87cda11fa5b30e8a774e0f5740",
+      "aac_sha256": "6eae94ae3b61e0a9d5ae03c840e84832191adb1ee677d03db54995aaaddea15c",
+      "frames": 32490,
+      "aac_packets": 25384
+    },
+    "span": [
+      [
+        10850,
+        12350
+      ],
+      [
+        13950,
+        14450
+      ],
+      [
+        15913,
+        16324
+      ],
+      [
+        16324,
+        16824
+      ],
+      [
+        20290,
+        20540
+      ],
+      [
+        24076,
+        24576
+      ],
+      [
+        30720,
+        31470
+      ]
+    ],
+    "unchanged_frames": 28079,
+    "identical_frames": 28079,
+    "all_pts": true,
+    "audio_timing": true,
+    "audio_payload": true
+  },
+  "visual": {
+    "source": "D:/2-视频制作/261029-实验室成果宣传/Z-FinalOutput/v2.0_冻结交付包_20261212/v2.0_调节责任制_可交付成片.mp4",
+    "sha256": "6f8aeebce9630cb725abbb5586a9d66b2d285b87cda11fa5b30e8a774e0f5740",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "541.500000",
+        "nb_frames": "32490"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "541.500000",
+        "nb_frames": "25384"
+      }
+    ],
+    "fps_scan": 60,
+    "checked": 32490,
+    "black": [],
+    "blank_white": [],
+    "flashes": [],
+    "static_1p5s": [],
+    "low_motion_0p45s": []
+  },
+  "cuts": [
+    {
+      "a": 0,
+      "b": 10850,
+      "file": "orig_0_10850.mp4",
+      "sha": "3cfa0de5545ca524b91d55691a0a606a91cd4c62ed6ff4e08cc1179f2b9be97b"
+    },
+    {
+      "a": 10850,
+      "b": 12350,
+      "file": "s0.mp4",
+      "sha": "bf01ef1482ada6227d77a2fa303d283f919564fc1b71cd67cb3e498dec61f639"
+    },
+    {
+      "a": 12350,
+      "b": 13950,
+      "file": "orig_12350_13950.mp4",
+      "sha": "0d40c23394e179cb01933938999ba254af65f038a9e98981c14f421e9caf3b77"
+    },
+    {
+      "a": 13950,
+      "b": 14450,
+      "file": "s1.mp4",
+      "sha": "9b37420f2ce7e27de862a78502a3ca17e1f8163ae6478251ed2dd25e9ecbea44"
+    },
+    {
+      "a": 14450,
+      "b": 15913,
+      "file": "orig_14450_15913.mp4",
+      "sha": "6f0a9ca285d60ea65e3d8bd16b65a09a7c9cbcd3f2f69b846e66330593035658"
+    },
+    {
+      "a": 15913,
+      "b": 16324,
+      "file": "s2.mp4",
+      "sha": "1b4b2957572fc06966c12061c5051e32a0690db2a7e13b9c54a283d3bc676055"
+    },
+    {
+      "a": 16324,
+      "b": 16824,
+      "file": "s3.mp4",
+      "sha": "70f39f11bbbbef6a404ecd167eacd9a91a3ef1bf9dcb29979ffb7d52c49dcfc8"
+    },
+    {
+      "a": 16824,
+      "b": 20290,
+      "file": "orig_16824_20290.mp4",
+      "sha": "1906a455800ae357017f5c1e7d803896e914bd33fc375cc151f34149aebda54d"
+    },
+    {
+      "a": 20290,
+      "b": 20540,
+      "file": "s4.mp4",
+      "sha": "4ce0539d4f94ac6cc28703a559227c890ca0a959571429ceb557dff398c0b9c7"
+    },
+    {
+      "a": 20540,
+      "b": 24076,
+      "file": "orig_20540_24076.mp4",
+      "sha": "8ea1baec0088cb0ea64525bc5d54a0dbf61eccb67044dcc122aab81b1645ae67"
+    },
+    {
+      "a": 24076,
+      "b": 24576,
+      "file": "s5.mp4",
+      "sha": "6da7a4fa85d06cc2ee18f5f96e3d332e2cb4f4abc109b4e45d9fbcda27340a13"
+    },
+    {
+      "a": 24576,
+      "b": 30720,
+      "file": "orig_24576_30720.mp4",
+      "sha": "2c4c6369a31b3576881681e2b59e6074c0c040b686063e36aedd78c2a30841cc"
+    },
+    {
+      "a": 30720,
+      "b": 31470,
+      "file": "s6.mp4",
+      "sha": "8d6ea8eabc2e3e463791f0419a3b58efb70511767bf746942b979dc6758c1955"
+    },
+    {
+      "a": 31470,
+      "b": 32490,
+      "file": "orig_31470_32490.mp4",
+      "sha": "5a57379776609fd852cce23919845608c33bdb87d219a0d2a60e410f06bc9256"
+    }
+  ],
+  "numeric": {
+    "reel": {
+      "totalDur": 541.501,
+      "actGap": 0.72,
+      "act1Start": 0,
+      "act1Dur": 46.319,
+      "act2Start": 47.039,
+      "act2Dur": 108.981,
+      "act3Start": 156.74,
+      "act3Dur": 63.951,
+      "act4Start": 221.411,
+      "act4Dur": 62.372,
+      "act5Start": 284.503,
+      "act5Dur": 73.808,
+      "act6Start": 359.031,
+      "act6Dur": 127.86,
+      "act7Start": 487.611,
+      "act7Dur": 32.45,
+      "profStart": 520.781,
+      "profDur": 13.5,
+      "outroStart": 535.001,
+      "outroDur": 6.5
+    },
+    "segments": {
+      "act1": {
+        "count": 24,
+        "longest": 16
+      },
+      "act2": {
+        "count": 54,
+        "longest": 16
+      },
+      "act3": {
+        "count": 36,
+        "longest": 16
+      },
+      "act4": {
+        "count": 31,
+        "longest": 16
+      },
+      "act5": {
+        "count": 41,
+        "longest": 16
+      },
+      "act6": {
+        "count": 61,
+        "longest": 16
+      },
+      "act7": {
+        "count": 16,
+        "longest": 16
+      },
+      "prof": {
+        "count": 3,
+        "longest": 14
+      }
+    },
+    "total_cues": 266,
+    "markers": 60,
+    "revision": 65,
+    "fujian": {
+      "min": 0.8069,
+      "max": 1.1344,
+      "peak_hour": 18.25,
+      "increment_illustrative_peak": 0.025160000000000002
+    },
+    "pv": {
+      "raw": 0.17729169007578224,
+      "target": 0.17729169007578208
+    },
+    "congestion": {
+      "before": 950,
+      "after": 950,
+      "max": 94,
+      "shift": 68
+    },
+    "settlement": {
+      "before": {
+        "p1": [
+          100,
+          50
+        ],
+        "p2": [
+          100,
+          50
+        ],
+        "load": [
+          200,
+          100
+        ],
+        "price": [
+          30,
+          25
+        ],
+        "totalCost": 7450,
+        "bill": 8500,
+        "profit": 1050,
+        "costs": [
+          3725,
+          3725
+        ],
+        "gains": [
+          525,
+          525
+        ]
+      },
+      "after": {
+        "p1": [
+          110,
+          40
+        ],
+        "p2": [
+          90,
+          60
+        ],
+        "load": [
+          200,
+          100
+        ],
+        "price": [
+          31,
+          24
+        ],
+        "totalCost": 7470,
+        "bill": 8600,
+        "profit": 1130,
+        "costs": [
+          3785,
+          3685
+        ],
+        "gains": [
+          585,
+          545
+        ]
+      },
+      "deltaPay": 100,
+      "deltaCost": 20,
+      "gains": [
+        60,
+        20
+      ]
+    },
+    "purchase": {
+      "transfer_mwh": 19,
+      "cost_yuan": 66.5
+    },
+    "assets": 61,
+    "studio": true
+  },
+  "layout": [
+    [
+      "retest15_0_1280",
+      0,
+      1,
+      13
+    ],
+    [
+      "retest15_0_950",
+      0,
+      1,
+      13
+    ],
+    [
+      "retest15_1_1280",
+      0,
+      0,
+      3
+    ],
+    [
+      "retest15_1_950",
+      0,
+      0,
+      3
+    ],
+    [
+      "retest15_2_1280",
+      0,
+      2,
+      4
+    ],
+    [
+      "retest15_2_950",
+      0,
+      2,
+      4
+    ],
+    [
+      "retest15_3_1280",
+      0,
+      2,
+      4
+    ],
+    [
+      "retest15_3_950",
+      0,
+      2,
+      4
+    ],
+    [
+      "retest15_4_1280",
+      0,
+      1,
+      7
+    ],
+    [
+      "retest15_4_950",
+      0,
+      1,
+      7
+    ],
+    [
+      "retest15_5_1280",
+      0,
+      0,
+      3
+    ],
+    [
+      "retest15_5_950",
+      0,
+      0,
+      3
+    ],
+    [
+      "retest15_6_1280",
+      0,
+      0,
+      2
+    ],
+    [
+      "retest15_6_950",
+      0,
+      0,
+      2
+    ],
+    [
+      "cardV2_0_1280",
+      0,
+      0,
+      0
+    ],
+    [
+      "cardV2_0_950",
+      0,
+      0,
+      1
+    ]
+  ],
+  "review": "http://127.0.0.1:3900/r/review-c0c9e6bf74953084",
+  "reviewedFrames": [
+    184.894,
+    235.73,
+    267.738,
+    276.776,
+    340.415,
+    405.937,
+    518.53
+  ],
+  "recordingSlot": [
+    520.781,
+    534.281
+  ],
+  "engine": "Motion Harness 60fps",
+  "notes": [
+    "保留何老师出镜位置与临时声音，待实拍替换。",
+    "原视频未见确定露白，产线镜头做预防性过扫描。",
+    "版面检测未报高风险。中低级提示为单行 SVG 行高及数字与汉字基线，抽查实际输出未见文字碰撞。"
+  ]
+}

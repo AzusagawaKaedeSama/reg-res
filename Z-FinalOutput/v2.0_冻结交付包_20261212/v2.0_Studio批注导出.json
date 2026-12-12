@@ -1,0 +1,1943 @@
+{
+  "revision": 65,
+  "buildId": "df3401fa147708195c8a76af6fe84c6836093e615282a5677ebd2cb76f6a296e",
+  "markers": [
+    {
+      "id": "bb5ff97c-1123-4bd7-bdfa-8b05a694a758",
+      "timeSpace": "project",
+      "start": 20.830567363799798,
+      "label": "AI 标记",
+      "notes": "D:\\2-视频制作\\261029-实验室成果宣传\\A-ProjectPreparation\\figS1_分省分季节归一化形状与四分位带.png\n这里的负荷已经是包含了分布式光伏的了。所以示意的净负荷应该以png参考图的形状为准，叠加回光伏后才是原始负荷。另外即使是净负荷也不可能是被截断（全社会的用电还没有到完全被光伏吃掉的程度）。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 285.7684463711296,
+        "y": 679.6698692691592,
+        "width": 518.2883337356801,
+        "height": 616.541938373747
+      },
+      "screenshot": {
+        "$asset": "c6a64175d475645e790f2ec5a873eea6a3b8299acab26a750387047708dea5f3",
+        "kind": "image",
+        "name": "marked-frame-20.831s.jpg"
+      },
+      "requestVersion": 2,
+      "number": 1,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 20.830567363799798,
+          "end": 20.830567363799798,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "325bb7b3-f691-41d9-ad0f-14bf2e1a9616",
+      "timeSpace": "project",
+      "start": 9.914986939793524,
+      "label": "AI 标记",
+      "notes": "这里渐显的下面的城市素材一开始是静止的，不可以这样，任何渐入渐出的素材都得是有运镜的。不要搞冻结帧。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "requestVersion": 3,
+      "number": 2,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 9.914986939793524,
+          "end": 9.914986939793524,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "723ef197-b236-4b99-822e-561eb7a801ac",
+      "timeSpace": "project",
+      "start": 23.195608401013327,
+      "label": "AI 标记",
+      "notes": "这里字幕断句就是错的。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 322.613602609236,
+        "y": 1428.8543873215162,
+        "width": 437.22900221887795,
+        "height": 132.64245760829544
+      },
+      "screenshot": {
+        "$asset": "224cb38c7807faf1c8f5fe9c5967dbc30b6a70ffaad286e97123d6b41c21b043",
+        "kind": "image",
+        "name": "marked-frame-23.196s.jpg"
+      },
+      "requestVersion": 4,
+      "number": 3,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 23.195608401013327,
+          "end": 23.195608401013327,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2b1933a2-7cec-4aab-97c8-2234d52e7af0",
+      "timeSpace": "project",
+      "start": 23.377538905376912,
+      "label": "AI 标记",
+      "notes": "深绿洼地，珊瑚高脊这种无用的说明不用体现出来。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 214.53455495532677,
+        "y": 131.9055043328229,
+        "width": 655.8433965167862,
+        "height": 78.60296722925088
+      },
+      "screenshot": {
+        "$asset": "3329f334828798d1b1e17e4946611f335ba5b76bd0411264f82bc5a88b142d3e",
+        "kind": "image",
+        "name": "marked-frame-23.378s.jpg"
+      },
+      "requestVersion": 5,
+      "number": 4,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 23.377538905376912,
+          "end": 23.377538905376912,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "27f72773-312d-478f-b6bd-c3389b20d9a7",
+      "timeSpace": "project",
+      "start": 28.471475048592012,
+      "label": "AI 标记",
+      "notes": "这里的渐显叠加的调度素材也是，过渡过程是静止的，这就是错的。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "screenshot": {
+        "$asset": "a3c1241132111c58ddcde8ddaf736f49cde50c37958a58a50eb06518b5180453",
+        "kind": "image",
+        "name": "marked-frame-28.471s.jpg"
+      },
+      "requestVersion": 6,
+      "number": 5,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 28.471475048592012,
+          "end": 28.471475048592012,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "43994c26-2e61-49bc-a70c-1a41ee4dfab0",
+      "timeSpace": "project",
+      "start": 36.65816036659672,
+      "label": "AI 标记",
+      "notes": "这里一长段都是只有一个调度，有点无聊，其实可以画一下电力系统的示意图，展示一下全网的接线情况。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "screenshot": {
+        "$asset": "977ad69c5f62264e1f99b422ef493da9304158016f79ac4058eb1189b2202de2",
+        "kind": "image",
+        "name": "marked-frame-36.658s.jpg"
+      },
+      "requestVersion": 7,
+      "number": 6,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 36.65816036659672,
+          "end": 36.65816036659672,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "307e0a9f-9d1b-4aec-ace8-9406fe165953",
+      "timeSpace": "project",
+      "start": 45.572546882238356,
+      "label": "AI 标记",
+      "notes": "这里的这个都连接到调度，看上去像是在暗示还是由调度来解，但是配文是让更多人来解电力平衡，其实这里可以体现我们的主张，让发电、用电、配电都来解，这里的示意图可以画的更好",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "screenshot": {
+        "$asset": "aaba650ffa8ccdb718e0c41d7c117019a0e8cf3dda2db8867c904ce1d6cb169f",
+        "kind": "image",
+        "name": "marked-frame-45.573s.jpg"
+      },
+      "requestVersion": 8,
+      "number": 7,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 45.572546882238356,
+          "end": 45.572546882238356,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "e27588db-5793-4ec7-bb05-b4cec074b371",
+      "timeSpace": "project",
+      "start": 60.308584618610304,
+      "label": "AI 标记",
+      "notes": "这里也是一样的问题，一开始是静止的，后面相同的问题我就不重复了。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "requestVersion": 9,
+      "number": 8,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 60.308584618610304,
+          "end": 60.308584618610304,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "83120d4c-e63b-45f8-b703-11f30ec5a591",
+      "timeSpace": "project",
+      "start": 65.40252770176454,
+      "label": "AI 标记",
+      "notes": "确认一下这个素材是不是煤电和气电，我感觉就是一个普通工厂，要重新画一张图！",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "screenshot": {
+        "$asset": "61d186fd64659e2b92c9f5e2eaeaff5ac8a245b0b573123900afb88de353a762",
+        "kind": "image",
+        "name": "marked-frame-65.403s.jpg"
+      },
+      "requestVersion": 10,
+      "number": 9,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 65.40252770176454,
+          "end": 65.40252770176454,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d177cba1-0dd1-42ce-9613-69bcd28903cf",
+      "timeSpace": "project",
+      "start": 71.95187318019265,
+      "label": "AI 标记",
+      "notes": "毫无意义的静止放大镜，应该带着大家读，并且圈出、高亮关键语句，保留或者用动效拿出来",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 148.21330729607308,
+        "y": 414.3849235349892,
+        "width": 776.2041985205747,
+        "height": 540.3953615541267
+      },
+      "screenshot": {
+        "$asset": "24ae5428781c65f0d9a8a80a94370f81fd4765ef80fcf24805877c06613d4ead",
+        "kind": "image",
+        "name": "marked-frame-71.952s.jpg"
+      },
+      "requestVersion": 11,
+      "number": 10,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 71.95187318019265,
+          "end": 71.95187318019265,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "cfccd04c-168b-4d4e-b963-2acc77d9471a",
+      "timeSpace": "project",
+      "start": 71.95187318019265,
+      "label": "AI 标记",
+      "notes": "不要一开始就展示内容。要从政策依据里面总结出来，渐进式披露！",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 135.93156820498413,
+        "y": 940.042125736804,
+        "width": 736.9027432923785,
+        "height": 130.1862808217146
+      },
+      "screenshot": {
+        "$asset": "0cf613d3db94e876617b4d1181c05643b87a6a1a93101be7efaaa0b04e2c157f",
+        "kind": "image",
+        "name": "marked-frame-71.952s.jpg"
+      },
+      "requestVersion": 12,
+      "number": 11,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 71.95187318019265,
+          "end": 71.95187318019265,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "a2ecae07-db2b-4c86-8167-c635366063fe",
+      "timeSpace": "project",
+      "start": 77.04580238346861,
+      "label": "AI 标记",
+      "notes": "一样的，要带着大家读",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 285.7684463711296,
+        "y": 451.2300472575626,
+        "width": 535.4826708069481,
+        "height": 508.46283554534335
+      },
+      "screenshot": {
+        "$asset": "3142378faf804c7e219cb31a9ec9addaf4d69384d045f0b0d7c84c5615bcaa09",
+        "kind": "image",
+        "name": "marked-frame-77.046s.jpg"
+      },
+      "requestVersion": 13,
+      "number": 12,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 77.04580238346861,
+          "end": 77.04580238346861,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "6d1e5e7b-276d-49d5-b2b7-22c2e6469ec8",
+      "timeSpace": "project",
+      "start": 80.68432919147071,
+      "label": "AI 标记",
+      "notes": "一样的，要带着大家读",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 273.486768315201,
+        "y": 436.49191842282914,
+        "width": 555.133367903466,
+        "height": 501.0939694922366
+      },
+      "screenshot": {
+        "$asset": "cdbbd1a4fc05a1bdee611931cc69918f5dd274003139b13b3aa84bf33df71326",
+        "kind": "image",
+        "name": "marked-frame-80.684s.jpg"
+      },
+      "requestVersion": 14,
+      "number": 13,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 80.68432919147071,
+          "end": 80.68432919147071,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d1444199-5fac-4c5c-abab-da50b257df77",
+      "timeSpace": "project",
+      "start": 83.41322429747227,
+      "label": "AI 标记",
+      "notes": "字幕和配音都还没讲到光伏风电装机，动画都播完了，没对好轴。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 121.19353012380563,
+        "y": 758.2728975335672,
+        "width": 889.1959662249837,
+        "height": 977.6242179936394
+      },
+      "screenshot": {
+        "$asset": "388750b3d3cbc2388d60368859a48e2917539d176cb4740fef292a6dc3d6ef86",
+        "kind": "image",
+        "name": "marked-frame-83.413s.jpg"
+      },
+      "requestVersion": 15,
+      "number": 14,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 83.41322429747227,
+          "end": 83.41322429747227,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "aa92edf7-ca02-49fe-b8c4-7976ca7bc52c",
+      "timeSpace": "project",
+      "start": 83.41322429747227,
+      "label": "AI 标记",
+      "notes": "标题要有动画，人的注意力才会放到上面来，不然一开始就只会看柱状图，都不懂是啥在增长。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 170.32044071179124,
+        "y": 183.4886958549728,
+        "width": 746.7280460642672,
+        "height": 225.98350789591242
+      },
+      "screenshot": {
+        "$asset": "0bb85a9de78c682b421dc1b6fd5dd2af634134fb3a95b294acc4f81f3c1719b3",
+        "kind": "image",
+        "name": "marked-frame-83.413s.jpg"
+      },
+      "requestVersion": 16,
+      "number": 15,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 83.41322429747227,
+          "end": 83.41322429747227,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "c50ecf79-c5dd-4d69-a3b3-4366aa654ac0",
+      "timeSpace": "project",
+      "start": 96.6938526986312,
+      "label": "AI 标记",
+      "notes": "渐进式披露，观点不要一开始就出现，一开始出现，无法吸引注意力会觉得突兀。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 116.28083296149113,
+        "y": 144.18721224034735,
+        "width": 884.2832843214593,
+        "height": 147.38063221939703
+      },
+      "screenshot": {
+        "$asset": "1c1cbfc26d276c0774e1a4d85341fa14fbf91f6285653598b003f89f24e4e1c5",
+        "kind": "image",
+        "name": "marked-frame-96.694s.jpg"
+      },
+      "requestVersion": 17,
+      "number": 16,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 96.6938526986312,
+          "end": 96.6938526986312,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "c470ef37-234d-4898-a379-33b810e96b3d",
+      "timeSpace": "project",
+      "start": 108.33714126021356,
+      "label": "AI 标记",
+      "notes": "这里的动画一直在动，但是没有配合我们要讲的观点，我只看出来有一个一直波动的东西，但是不知道是什么？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 84.34835862690915,
+        "y": 367.71436024420785,
+        "width": 921.1284176713802,
+        "height": 356.1696208709455
+      },
+      "screenshot": {
+        "$asset": "e8dadb71db7a22be44cda0038c6896d5a2c7aedb395334f8fb0e5cb74647d4d9",
+        "kind": "image",
+        "name": "marked-frame-108.337s.jpg"
+      },
+      "requestVersion": 18,
+      "number": 17,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 108.33714126021356,
+          "end": 108.33714126021356,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "bd2ba812-f4ad-4dde-b585-6ebcb2ddf9af",
+      "timeSpace": "project",
+      "start": 119.25272168421984,
+      "label": "AI 标记",
+      "notes": "不要截断",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 445.4307493794842,
+        "y": 1193.0454245986066,
+        "width": 228.43986491648803,
+        "height": 181.76941130870773
+      },
+      "screenshot": {
+        "$asset": "d272c25f806dfb32b010fab54cce17d29dbcaac8326e7d97db2a540f1723cf91",
+        "kind": "image",
+        "name": "marked-frame-119.253s.jpg"
+      },
+      "requestVersion": 19,
+      "number": 18,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 119.25272168421984,
+          "end": 119.25272168421984,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "8be418ba-d2fe-4f2f-b2d5-4148363bd448",
+      "timeSpace": "project",
+      "start": 142.90314593623341,
+      "label": "AI 标记",
+      "notes": "小字删掉",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 128.84661855079443,
+        "y": 765.1274009832631,
+        "width": 830.6736576200125,
+        "height": 41.45080675644431
+      },
+      "screenshot": {
+        "$asset": "d727965da6520cb80d2a80a5f31f956811f496a6ba07529ddfcc833519faf2c9",
+        "kind": "image",
+        "name": "marked-frame-142.903s.jpg"
+      },
+      "requestVersion": 20,
+      "number": 19,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 142.90314593623341,
+          "end": 142.90314593623341,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "705707f8-24bb-4be1-bc4e-d1b67219b507",
+      "timeSpace": "project",
+      "start": 142.90314593623341,
+      "label": "AI 标记",
+      "notes": "小字删掉",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 140.45286631468323,
+        "y": 229.58342685183936,
+        "width": 797.5129649819775,
+        "height": 48.0828564917702
+      },
+      "screenshot": {
+        "$asset": "f149655c480d14040ee5ea9130fc1970edea230e800a6644c77e9fb2d666b100",
+        "kind": "image",
+        "name": "marked-frame-142.903s.jpg"
+      },
+      "requestVersion": 21,
+      "number": 20,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 142.90314593623341,
+          "end": 142.90314593623341,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "531989cc-b752-46e1-9433-5fd7bde5efee",
+      "timeSpace": "project",
+      "start": 162.76483833818844,
+      "label": "AI 标记",
+      "notes": "差不多在这个时候，从下面的图里面长出这个示意图。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 22.716081989057265,
+        "y": 151.2979721366219,
+        "width": 1015.9454228716853,
+        "height": 305.62684356287343
+      },
+      "screenshot": {
+        "$asset": "9cfafa090d13b492f23165969dd77a474b20d8e62b8a0b88bdc7525dc4d7958c",
+        "kind": "image",
+        "name": "marked-frame-162.765s.jpg"
+      },
+      "requestVersion": 22,
+      "number": 21,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 162.76483833818844,
+          "end": 162.76483833818844,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "ce1a9ba3-bd0b-475a-bf05-5d015cbb2cba",
+      "timeSpace": "project",
+      "start": 172.40692605146705,
+      "label": "AI 标记",
+      "notes": "其实我期待看到的是两机组的分时出力曲线图和负荷需求出力图。这个接线示意图先出现，后面再接线图下面展示曲线图，这样更清楚。然后可以不要白底，就透明的背景。对应的示意模型和曲线图做一个联系跟踪。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 79.62587137280264,
+        "y": 185.02232517615093,
+        "width": 916.8801774303917,
+        "height": 236.07033394758943
+      },
+      "screenshot": {
+        "$asset": "f0573b811c89f38a3abf8314e1595a85ede376c8e80514066c65d295d0824553",
+        "kind": "image",
+        "name": "marked-frame-172.589s.jpg"
+      },
+      "requestVersion": 26,
+      "number": 22,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 172.40692605146705,
+          "end": 172.40692605146705,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "83c329e6-e077-4010-bf0c-b430297ce4d3",
+      "timeSpace": "project",
+      "start": 189.50800482505252,
+      "label": "AI 标记",
+      "notes": "这里和左图的尺度对不上，会引起误解，我感觉这俩图可以上下排列。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 577.0597645706249,
+        "y": 813.1380133455722,
+        "width": 404.69188987121674,
+        "height": 206.56148116897873
+      },
+      "screenshot": {
+        "$asset": "b8d6de3af2752b79605b906cdd0f932cef8f32fb18fb7768b8d8e6b3d11c3662",
+        "kind": "image",
+        "name": "marked-frame-189.508s.jpg"
+      },
+      "requestVersion": 27,
+      "number": 23,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 189.50800482505252,
+          "end": 189.50800482505252,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "beb61790-02a4-4219-9cb3-7a3ec5e646cb",
+      "timeSpace": "project",
+      "start": 216.97887944949264,
+      "label": "AI 标记",
+      "notes": "断句很奇怪。然后小字可以不要。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 214.52319342785626,
+        "y": 1247.3387363875606,
+        "width": 680.8098218723785,
+        "height": 99.06519454719933
+      },
+      "screenshot": {
+        "$asset": "b0b563a84a34a23524b6ea288fa2ddf43f5260ee1b8b6e130d5db46c3756c370",
+        "kind": "image",
+        "name": "marked-frame-216.979s.jpg"
+      },
+      "requestVersion": 28,
+      "number": 24,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 216.97887944949264,
+          "end": 216.97887944949264,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "10657625-f9ff-4bb6-89f7-31e8168b461f",
+      "timeSpace": "project",
+      "start": 216.97887944949264,
+      "label": "AI 标记",
+      "notes": "这里，上面的出清情况和分析可以退场，然后这里的成本核算，用户付款核算可以再做详细分析，这样就比较清晰。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 77.51808331113637,
+        "y": 1070.2861079971922,
+        "width": 916.8801774303918,
+        "height": 149.65162492435502
+      },
+      "screenshot": {
+        "$asset": "b45e5ba579df0550d95cb41da9618eac0a7ef6dbf726a008dadffe086d1b466b",
+        "kind": "image",
+        "name": "marked-frame-216.979s.jpg"
+      },
+      "requestVersion": 29,
+      "number": 25,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 216.97887944949264,
+          "end": 216.97887944949264,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "6b036f71-28bc-441d-ae4f-145d0a32f2ad",
+      "timeSpace": "project",
+      "start": 204.42595918590976,
+      "label": "AI 标记",
+      "notes": "入场时，这里的文字要跟随下面的生长变形。然后生长变形要优化一下，稍微错开一点时间。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 125.99681963034435,
+        "y": 1144.0580873558138,
+        "width": 826.2460460887913,
+        "height": 71.6640690108627
+      },
+      "screenshot": {
+        "$asset": "68d0f92d9d1737b879888f8288cc602adc676bb8d98855a6e61712e70af0f087",
+        "kind": "image",
+        "name": "marked-frame-204.426s.jpg"
+      },
+      "requestVersion": 30,
+      "number": 26,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 204.42595918590976,
+          "end": 204.42595918590976,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "436d5386-ac13-411d-83cc-9e1b77ce736b",
+      "timeSpace": "project",
+      "start": 229.53179971307551,
+      "label": "AI 标记",
+      "notes": "这里下面的话，对应的是各个主体应该做的事情吗？如果是就没问题，如果不是，那就要想过一个排版方案。另外这里的白底描边加文字排版，特别ai味和人机感。不好看。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 75.41034865523113,
+        "y": 562.3133445614202,
+        "width": 914.7724580332756,
+        "height": 404.69180922821613
+      },
+      "screenshot": {
+        "$asset": "218294e7889b83d5d96d534e63d975825f24e5d9b949308c38ab7f8c6b4bc409",
+        "kind": "image",
+        "name": "marked-frame-229.532s.jpg"
+      },
+      "requestVersion": 31,
+      "number": 27,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 229.53179971307551,
+          "end": 229.53179971307551,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "fc2eb470-f200-47a1-9386-f838fa7ffe6f",
+      "timeSpace": "project",
+      "start": 236.99077689350415,
+      "label": "AI 标记",
+      "notes": "被截断了",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 140.75122162109167,
+        "y": 1017.5918283074392,
+        "width": 231.8547183995253,
+        "height": 105.38862041466757
+      },
+      "screenshot": {
+        "$asset": "d589595f1744b55b51b79be016a2b1575484c102ef9dd25abf0ec2c2edb3dd87",
+        "kind": "image",
+        "name": "marked-frame-236.991s.jpg"
+      },
+      "requestVersion": 32,
+      "number": 28,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 236.99077689350415,
+          "end": 236.99077689350415,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "98fe1022-18cc-49e7-8fdc-445d888b5654",
+      "timeSpace": "project",
+      "start": 264.78829597427745,
+      "label": "AI 标记",
+      "notes": "穿模？可以让他们的轨迹错开。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 345.2050309123107,
+        "y": 113.35814172435991,
+        "width": 423.6617993207467,
+        "height": 244.50141839277407
+      },
+      "screenshot": {
+        "$asset": "d7b87c057c3089c751ee21bb4fa80e4be1c5a8346a17fccaa705696e3f2c48e4",
+        "kind": "image",
+        "name": "marked-frame-264.788s.jpg"
+      },
+      "requestVersion": 33,
+      "number": 29,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 264.78829597427745,
+          "end": 264.78829597427745,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "5eb1cda6-2c09-4249-94db-5b976c931c4f",
+      "timeSpace": "project",
+      "start": 256.2377565874847,
+      "label": "AI 标记",
+      "notes": "这里连接线怪怪的。我感觉还是要让曲线进入三棱镜，类似光线，然后再让三棱镜折射出三条线，三条线慢慢波动长成最终的三个不同幅度但同形状的线，会好一点？整体要更有一种丁达尔效应，打光，温暖的感觉，现在比较清冷，然后这里的材质有点塑料？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 440.0547002302715,
+        "y": 874.2633851099048,
+        "width": 174.94482220425783,
+        "height": 174.94508425358015
+      },
+      "screenshot": {
+        "$asset": "2cd6e36b118aa3ad88cc3f11b39ebccf2bbb64a2d6d6b86d44fe34d752502fdb",
+        "kind": "image",
+        "name": "marked-frame-256.238s.jpg"
+      },
+      "requestVersion": 34,
+      "number": 30,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 256.2377565874847,
+          "end": 256.2377565874847,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "f31575ae-462c-41ad-8908-d0b4a2c6cd5b",
+      "timeSpace": "project",
+      "start": 272.6111272234941,
+      "label": "AI 标记",
+      "notes": "上边缘被截平了",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 435.83909358936114,
+        "y": 682.4562387774884,
+        "width": 120.14297347006755,
+        "height": 50.58649141231763
+      },
+      "screenshot": {
+        "$asset": "6de0e3ec317d50d12875e30b2e31c3bf5b5a16d0a253dd9a359635d52f56dfde",
+        "kind": "image",
+        "name": "marked-frame-272.611s.jpg"
+      },
+      "requestVersion": 35,
+      "number": 31,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 272.6111272234941,
+          "end": 272.6111272234941,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "f8f2eeac-b304-4e39-a6e9-f2434c91565f",
+      "timeSpace": "project",
+      "start": 293.3507397450208,
+      "label": "AI 标记",
+      "notes": "这里的纵轴和横轴是什么？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 92.27247767248923,
+        "y": 290.4108845556567,
+        "width": 347.7822225577823,
+        "height": 413.1230538907006
+      },
+      "screenshot": {
+        "$asset": "b37b3a4b21a9f091a647ef6a67b7c140c46c0e5935befeda15d039c526a95b00",
+        "kind": "image",
+        "name": "marked-frame-293.351s.jpg"
+      },
+      "requestVersion": 36,
+      "number": 32,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 293.3507397450208,
+          "end": 293.3507397450208,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "fde1a83d-34b3-4342-a006-5b3ce05e5bbc",
+      "timeSpace": "project",
+      "start": 300.4458559167223,
+      "label": "AI 标记",
+      "notes": "我不太理解这里的小标题和大标题。灰色小字可以不要了。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 185.01425597630023,
+        "y": 157.62133905594982,
+        "width": 722.9652168947711,
+        "height": 111.71190895302158
+      },
+      "screenshot": {
+        "$asset": "1c9dc0a3bda37db840adda2d548925191d04caf3d34cdaf6bd7f9b9e0419b9c5",
+        "kind": "image",
+        "name": "marked-frame-300.446s.jpg"
+      },
+      "requestVersion": 37,
+      "number": 33,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 300.4458559167223,
+          "end": 300.4458559167223,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "f1ef4cd4-55d3-4778-b552-acc57f87a209",
+      "timeSpace": "project",
+      "start": 314.63611601988174,
+      "label": "AI 标记",
+      "notes": "这里的素材帧率有点低，可以重新生成，不要复用",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 3.7459873326348405,
+        "y": 3.7540874032002787,
+        "width": 1074.9632199006057,
+        "height": 619.6846876475839
+      },
+      "screenshot": {
+        "$asset": "5edeac106e989a2b2f3d8da8a69008204d5eb9e84f21594b8fa6c963b9060d10",
+        "kind": "image",
+        "name": "marked-frame-314.636s.jpg"
+      },
+      "requestVersion": 38,
+      "number": 34,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 314.63611601988174,
+          "end": 314.63611601988174,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "c916adeb-c7ac-4cae-a0c7-e1753b6bf261",
+      "timeSpace": "project",
+      "start": 332.2829654867405,
+      "label": "AI 标记",
+      "notes": "这个素材有问题，要重新生成",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 3.7459873326348405,
+        "y": 3.7540874032002787,
+        "width": 1068.6397336452956,
+        "height": 598.6069879787151
+      },
+      "screenshot": {
+        "$asset": "4c63329f5920b230a6cc616e839772f5bbb9dda64107c170e27d964f8d5728ba",
+        "kind": "image",
+        "name": "marked-frame-332.283s.jpg"
+      },
+      "requestVersion": 39,
+      "number": 35,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 332.2829654867405,
+          "end": 332.2829654867405,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "eb5b62ef-1418-4f44-9c6e-6365d2554d55",
+      "timeSpace": "project",
+      "start": 364.66585962991047,
+      "label": "AI 标记",
+      "notes": "这个图可以缩小一点放上面，不要挡住下面的画面",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 135.69474235828193,
+        "y": 912.5360305902954,
+        "width": 798.4915397565318,
+        "height": 479.6307745712912
+      },
+      "screenshot": {
+        "$asset": "669a5a2a2156c82fb59997edcbcfcf01336465115d943aae165681ecf655b92f",
+        "kind": "image",
+        "name": "marked-frame-364.666s.jpg"
+      },
+      "requestVersion": 40,
+      "number": 36,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 364.66585962991047,
+          "end": 364.66585962991047,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "3a4e1b29-4284-4e78-a514-fc1ce3972b99",
+      "timeSpace": "project",
+      "start": 367.07577285838113,
+      "label": "AI 标记",
+      "notes": "这里的主体是下面的这个火电厂烟囱，所以这里的图可以退场了，白色蒙版也不要了",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 133.01525345042276,
+        "y": 920.5744823403797,
+        "width": 809.2094801291806,
+        "height": 471.59232282120684
+      },
+      "screenshot": {
+        "$asset": "928b70107c63a0b8790f8bd339f73dd23e9e3491160616c2007a1525daeca49b",
+        "kind": "image",
+        "name": "marked-frame-367.076s.jpg"
+      },
+      "requestVersion": 41,
+      "number": 37,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 367.07577285838113,
+          "end": 367.07577285838113,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "b2773f48-4be4-45d8-8d6b-69ba57d58ed3",
+      "timeSpace": "project",
+      "start": 372.3516395059598,
+      "label": "AI 标记",
+      "notes": "这里有点看不出是两充两放，因为纵轴没有标注",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 66.02770269000804,
+        "y": 724.9708543383883,
+        "width": 924.4281058892389,
+        "height": 369.77140501547524
+      },
+      "screenshot": {
+        "$asset": "26359fb39ad2609198dd16cf151102002a040a594fff7aa2697cabfd5e678595",
+        "kind": "image",
+        "name": "marked-frame-372.352s.jpg"
+      },
+      "requestVersion": 42,
+      "number": 38,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 372.3516395059598,
+          "end": 372.3516395059598,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d57d069c-c195-4145-a267-08f6d7f95248",
+      "timeSpace": "project",
+      "start": 376.3540134428108,
+      "label": "AI 标记",
+      "notes": "这里变化的太快了，没有对轴。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 36.55319118916486,
+        "y": 714.252898326558,
+        "width": 988.7360494861894,
+        "height": 409.96372480105094
+      },
+      "screenshot": {
+        "$asset": "6e2b8efa6cc14d5789a94222133f2df13475119f11396dc5dbb3fa93098407d0",
+        "kind": "image",
+        "name": "marked-frame-376.354s.jpg"
+      },
+      "requestVersion": 43,
+      "number": 39,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 376.3540134428108,
+          "end": 376.3540134428108,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "46a94169-b1ad-4c38-a305-f52e45105452",
+      "timeSpace": "project",
+      "start": 379.65406099991924,
+      "label": "AI 标记",
+      "notes": "这里的演示你没明白我的意思。照理来说，储能动作需要依赖现货市场的电价或者售电公司传递下来的分时电价，我们就简化为只看现货市场的电价预测吧，你可以上面放一个某日的电价预测曲线，下面放储能的充放soc情况。上面的电价在变，下面的soc也在变，中间有一个传导的联系线和问号，代表很难做出好的决策。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 66.02770269000804,
+        "y": 154.23701116167783,
+        "width": 975.3386850555296,
+        "height": 991.4156460598983
+      },
+      "screenshot": {
+        "$asset": "acb9339fdb262bb3f57441736128b09f6296e53b9cab7904059a87f63c3d8f5e",
+        "kind": "image",
+        "name": "marked-frame-379.654s.jpg"
+      },
+      "requestVersion": 44,
+      "number": 40,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 379.65406099991924,
+          "end": 379.65406099991924,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "649e419b-ae13-4fd5-88fb-b1c5deeef549",
+      "timeSpace": "project",
+      "start": 399.6659653838699,
+      "label": "AI 标记",
+      "notes": "素材剪辑时，重新生成，确保和字幕对轴，比如这里在说储能，就放储能",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 1.7196988923715617,
+        "y": 52.415994173822334,
+        "width": 1077.159503045618,
+        "height": 1843.4970018444621
+      },
+      "screenshot": {
+        "$asset": "8722468ba7c41bb8db0b513a3d8a39c8e798668a6e3fbe9b93d423279c435e13",
+        "kind": "image",
+        "name": "marked-frame-399.666s.jpg"
+      },
+      "requestVersion": 46,
+      "number": 41,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 399.6659653838699,
+          "end": 399.6659653838699,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "b073cab2-a1a8-452a-8275-0298dee1c7ff",
+      "timeSpace": "project",
+      "start": 404.9418181515703,
+      "label": "AI 标记",
+      "notes": "这里明显就过早过渡到单独的分析页面了。其实可以把这个示意图叠加在ai视频上面去分析，这样可以兼顾说事和不无聊。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 44.59166935683307,
+        "y": 41.697938979867956,
+        "width": 983.3770144500172,
+        "height": 1629.137187332986
+      },
+      "screenshot": {
+        "$asset": "719bc70160a51940105ad356ed36cbef028ecde59b1cae1f15f732be43c37aa2",
+        "kind": "image",
+        "name": "marked-frame-404.942s.jpg"
+      },
+      "requestVersion": 47,
+      "number": 42,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 404.9418181515703,
+          "end": 404.9418181515703,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "1030f364-1e19-4182-b304-1947cdea97bb",
+      "timeSpace": "project",
+      "start": 410.03576123472453,
+      "label": "AI 标记",
+      "notes": "icon丑，统一调度模型不好看。没有体现很难塞这个问题。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 68.70719159786714,
+        "y": 333.7636288519821,
+        "width": 961.9410574107809,
+        "height": 849.4020880340368
+      },
+      "screenshot": {
+        "$asset": "c6dc564d986f5fea51257737a528ed7d3e897e38dee358ea62f980a60305c754",
+        "kind": "image",
+        "name": "marked-frame-410.036s.jpg"
+      },
+      "requestVersion": 48,
+      "number": 43,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 410.03576123472453,
+          "end": 410.03576123472453,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "9175d0c4-3653-4b17-a45c-1aea3a2f2602",
+      "timeSpace": "project",
+      "start": 406.5791579911469,
+      "label": "AI 标记",
+      "notes": "比如这里在说工厂，要放一些不同的制造业的示意视频。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 79.42520826445467,
+        "y": 111.36498875010827,
+        "width": 932.4665115776654,
+        "height": 1508.5594955544204
+      },
+      "screenshot": {
+        "$asset": "899c35ae08b080a583c00b4d17394a93473ae1fd04ae1f6ca6762af90b016ff6",
+        "kind": "image",
+        "name": "marked-frame-406.579s.jpg"
+      },
+      "requestVersion": 49,
+      "number": 44,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 406.5791579911469,
+          "end": 406.5791579911469,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "efcb8c8f-6ce8-4a36-b0ad-4796782747ac",
+      "timeSpace": "project",
+      "start": 417.6766619795776,
+      "label": "AI 标记",
+      "notes": "这里的展示要做一些差异，也可以用ai生图来示意。曲线压腰有点区别。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 71.38668813512015,
+        "y": 301.6096997813377,
+        "width": 953.9025525402341,
+        "height": 1039.64658544223
+      },
+      "screenshot": {
+        "$asset": "10164794a0e4eb9de15daa7e1ffbc19254091c860a93c47a8ad5da09d1ebccbd",
+        "kind": "image",
+        "name": "marked-frame-417.677s.jpg"
+      },
+      "requestVersion": 50,
+      "number": 45,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 417.6766619795776,
+          "end": 417.6766619795776,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d11137e4-5a4a-4fba-98a1-27940d039707",
+      "timeSpace": "project",
+      "start": 432.230769211586,
+      "label": "AI 标记",
+      "notes": "这里可以用ai人物、ai生图代替icon。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 100.86119582126642,
+        "y": 414.1486346340528,
+        "width": 852.0815544249242,
+        "height": 278.66822959853783
+      },
+      "screenshot": {
+        "$asset": "532ddea51c1e8184d3d1e7b3e9ad21881ad76f64e04cb76526ad56f58101f280",
+        "kind": "image",
+        "name": "marked-frame-432.231s.jpg"
+      },
+      "requestVersion": 51,
+      "number": 46,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 432.230769211586,
+          "end": 432.230769211586,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "8d7dabe1-888b-4880-b85f-8a4218c355dd",
+      "timeSpace": "project",
+      "start": 459.7016577159044,
+      "label": "AI 标记",
+      "notes": "这里的线的位置要牵着矩形边缘，现在不连着，显得很粗糙",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 368.8113607159559,
+        "y": 909.8565263285494,
+        "width": 436.75878243495885,
+        "height": 101.82110091119125
+      },
+      "screenshot": {
+        "$asset": "87b100e5e254f50fbe3a995dec8f05ca9161d99c0502fa1bdf621993c2f48a62",
+        "kind": "image",
+        "name": "marked-frame-459.702s.jpg"
+      },
+      "requestVersion": 52,
+      "number": 47,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 459.7016577159044,
+          "end": 459.7016577159044,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "ea66288d-c430-471d-8a25-c3c4d4ac23d4",
+      "timeSpace": "project",
+      "start": 490.41159489403566,
+      "label": "AI 标记",
+      "notes": "别截断了",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 481.3504136448224,
+        "y": 1118.857614604117,
+        "width": 171.4881751126735,
+        "height": 83.06469314927631
+      },
+      "screenshot": {
+        "$asset": "22b2d318137167b26f42cb99602ae8c3c8f0d00f1786f128c8fa2890bc8cd202",
+        "kind": "image",
+        "name": "marked-frame-490.412s.jpg"
+      },
+      "requestVersion": 53,
+      "number": 48,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 490.41159489403566,
+          "end": 490.41159489403566,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "8044b064-0afa-4901-9113-b818cd6bbe62",
+      "timeSpace": "project",
+      "start": 506.9449085396775,
+      "label": "AI 标记",
+      "notes": "这个素材不好",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 55.30968602342051,
+        "y": 20.26192968143169,
+        "width": 1024.6903139765795,
+        "height": 1312.955781721745
+      },
+      "screenshot": {
+        "$asset": "e1df1d0973b0eda16127d7aec82fa834749da3d561d067df74e9293b3a1951e4",
+        "kind": "image",
+        "name": "marked-frame-506.945s.jpg"
+      },
+      "requestVersion": 54,
+      "number": 49,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 506.9449085396775,
+          "end": 506.9449085396775,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "2b8e0302-213e-4225-a488-26ef370c35c9",
+      "timeSpace": "project",
+      "start": 514.0944388260116,
+      "label": "AI 标记",
+      "notes": "逐字上浮显现",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 151.77173684058766,
+        "y": 430.22566020452825,
+        "width": 744.9014869411698,
+        "height": 321.54023675131907
+      },
+      "screenshot": {
+        "$asset": "d53759e34bad1322384d88008e39d6d812cd4c263dab6210251cfa162886a248",
+        "kind": "image",
+        "name": "marked-frame-514.094s.jpg"
+      },
+      "requestVersion": 55,
+      "number": 50,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 514.0944388260116,
+          "end": 514.0944388260116,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "67caa24f-5ed0-4d61-a66d-d11c6931a70d",
+      "timeSpace": "project",
+      "start": 518.4139530995227,
+      "label": "AI 标记",
+      "notes": "这个图饱和度太高了，可以换一张。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 23.15568370736978,
+        "y": 100.64697170312468,
+        "width": 1023.5697123714618,
+        "height": 1722.9195923534803
+      },
+      "screenshot": {
+        "$asset": "77f683adf3ff48e88faca817517c932c2c3d19b7aafd9a6e81b7c1f292f7e713",
+        "kind": "image",
+        "name": "marked-frame-518.414s.jpg"
+      },
+      "requestVersion": 56,
+      "number": 51,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 518.4139530995227,
+          "end": 518.4139530995227,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "daa1f583-d1f6-4671-aea1-443a7429c4bd",
+      "timeSpace": "project",
+      "start": 521.6908197269404,
+      "label": "AI 标记",
+      "notes": "何老师大概占这么大，不要下面的小字，保留字幕就行。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 133.01525345042276,
+        "y": 183.7115275233062,
+        "width": 846.7224163919345,
+        "height": 1162.9037662237533
+      },
+      "screenshot": {
+        "$asset": "97a571bfaea9a78594f2cf415009fe3eace1ceed66125b95810f470b031ef620",
+        "kind": "image",
+        "name": "marked-frame-521.691s.jpg"
+      },
+      "requestVersion": 57,
+      "number": 52,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 521.6908197269404,
+          "end": 521.6908197269404,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "01987410-56f5-4a4f-9063-e0f6c242f99b",
+      "timeSpace": "project",
+      "start": 235.72990997457896,
+      "label": "AI 标记",
+      "notes": "这个地方的起始状态，不能有线段，得是空白的。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 47.03906249999995,
+        "y": 678.3707275390625,
+        "width": 147.6246185302734,
+        "height": 151.13970947265636
+      },
+      "screenshot": {
+        "$asset": "cd7c01a7d64b71920179e92e24ded91f00b6fd9abcd3bf9d9056f7885150ac6c",
+        "kind": "image",
+        "name": "marked-frame-235.73s.jpg"
+      },
+      "requestVersion": 58,
+      "number": 53,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 235.72990997457896,
+          "end": 235.72990997457896,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "adb9ecd4-0428-46fd-b4e4-9be670369b82",
+      "timeSpace": "project",
+      "start": 276.77554002328293,
+      "label": "AI 标记",
+      "notes": "这里的箭头，应该是指向正下方？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 456.1791992187501,
+        "y": 601.791015625,
+        "width": 77.373046875,
+        "height": 65.91046142578125
+      },
+      "screenshot": {
+        "$asset": "9bf09ea51ca153d3534d863abc56fd9d5f84737d42184e7e0bf06aaa0b733d21",
+        "kind": "image",
+        "name": "marked-frame-276.776s.jpg"
+      },
+      "requestVersion": 59,
+      "number": 54,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 276.77554002328293,
+          "end": 276.77554002328293,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d4690f49-bc2d-4be2-be8b-e247ea3fc523",
+      "timeSpace": "project",
+      "start": 276.77554002328293,
+      "label": "AI 标记",
+      "notes": "这里的箭头应该是指向正上方？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 696.895446777344,
+        "y": 618.9850463867188,
+        "width": 48.71636962890602,
+        "height": 57.313476562500114
+      },
+      "screenshot": {
+        "$asset": "03ffe0f9dd8cd94c88075d1665ee58095a8d2a4fd44da6725f149b3e5e117a42",
+        "kind": "image",
+        "name": "marked-frame-276.776s.jpg"
+      },
+      "requestVersion": 60,
+      "number": 55,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 276.77554002328293,
+          "end": 276.77554002328293,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "d36c300a-85be-49b7-9065-409848d8c595",
+      "timeSpace": "project",
+      "start": 405.9374701926777,
+      "label": "AI 标记",
+      "notes": "这里的左侧是没覆盖住吗？",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 0,
+        "y": 11.462707519531232,
+        "width": 60.716407775878956,
+        "height": 1908.5372924804688
+      },
+      "screenshot": {
+        "$asset": "c34879334e802d7be40c65622f87a9a388a3be45f1ad17003e27929141e9fe10",
+        "kind": "image",
+        "name": "marked-frame-405.937s.jpg"
+      },
+      "requestVersion": 61,
+      "number": 56,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 405.9374701926777,
+          "end": 405.9374701926777,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "a4273a6d-e8ba-422b-af80-bd42adb0f5e7",
+      "timeSpace": "project",
+      "start": 518.5304900211447,
+      "label": "AI 标记",
+      "notes": "可以放到上面的星空那里",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 153.60013994644027,
+        "y": 857.2968907396789,
+        "width": 784.3510593344458,
+        "height": 311.34570909862805
+      },
+      "screenshot": {
+        "$asset": "d3cab80615bbe2788f8fcc8155cd299bbeeee00979728fa60a584935332c356e",
+        "kind": "image",
+        "name": "marked-frame-518.53s.jpg"
+      },
+      "requestVersion": 62,
+      "number": 57,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 518.5304900211447,
+          "end": 518.5304900211447,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "8ac51320-d090-491b-af0d-648f4182bb89",
+      "timeSpace": "project",
+      "start": 184.8935862968331,
+      "label": "AI 标记",
+      "notes": "这里的动态运镜减缓并减少一点，因为这里的重点是下面的计算过程。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 105.70082224769564,
+        "y": 87.91449072403367,
+        "width": 859.1937379935254,
+        "height": 505.9362890040108
+      },
+      "screenshot": {
+        "$asset": "828bc59a05239c25105b8f0062d876a2d10d032ab1d74c7f12acc8fdb5451acd",
+        "kind": "image",
+        "name": "marked-frame-184.894s.jpg"
+      },
+      "requestVersion": 63,
+      "number": 58,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 184.8935862968331,
+          "end": 184.8935862968331,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "ee53a8f3-4cc8-41fe-acb1-c399d114615b",
+      "timeSpace": "project",
+      "start": 267.73796562353004,
+      "label": "AI 标记",
+      "notes": "这个起始状态也应该是空白的",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 42.83304358520574,
+        "y": 662.7060666936663,
+        "width": 152.6790098380543,
+        "height": 137.71045186092863
+      },
+      "screenshot": {
+        "$asset": "3680c3c7b6b917558f8ba26fdcf4b87dd873b6f8d7f7fa94acb37a6b69ac62d4",
+        "kind": "image",
+        "name": "marked-frame-267.738s.jpg"
+      },
+      "requestVersion": 64,
+      "number": 59,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 267.73796562353004,
+          "end": 267.73796562353004,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "eac075bb-ab17-4407-929c-73f524ea176e",
+      "timeSpace": "project",
+      "start": 340.41512043619764,
+      "label": "AI 标记",
+      "notes": "这个内容的出场没有过渡，比较突兀。",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 45.826696105100886,
+        "y": 563.9137674349087,
+        "width": 978.9418300614207,
+        "height": 796.3257599075936
+      },
+      "screenshot": {
+        "$asset": "08c115add0ddd524158aca872df7f6ed7ed05c5750dc6130a4171459a0b92d1d",
+        "kind": "image",
+        "name": "marked-frame-340.415s.jpg"
+      },
+      "requestVersion": 65,
+      "number": 60,
+      "kind": "",
+      "stale": false,
+      "occurrences": [
+        {
+          "start": 340.41512043619764,
+          "end": 340.41512043619764,
+          "startInclusive": true,
+          "endInclusive": true
+        }
+      ]
+    }
+  ],
+  "types": {
+    "#169cff": ""
+  }
+}
