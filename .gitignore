@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+.mh/
+*.mp4
+*.wav
+*.mov
+*.mkv
+*.blend
+*.blend1
+B-SourceMateries/
+G-3DRenderOutput/
+C-MidwayMaterials/mh_v004/
+C-MidwayMaterials/mh_v007/assets/media/*.mp4
+C-MidwayMaterials/mh_v007/assets/audio/*.mp3
+F-3DProject/**/renders*/
+F-3DProject/**/preview*/

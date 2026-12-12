@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三版文案设计对照｜以调节责任促内生安全</title>
+<style>
+  :root {
+    --bg: #F7F5F0;
+    --card: #FFFFFF;
+    --ink: #1C1E21;
+    --muted: #646B73;
+    --border: #E5E0D5;
+    --border-strong: #D3CCC0;
+    --mine: #D97757;
+    --mine-soft: #FDF3EF;
+    --zhou: #2D5BFF;
+    --zhou-soft: #EEF3FF;
+    --chi: #C78A00;
+    --chi-soft: #FFF8E6;
+    --shadow: 0 2px 10px rgba(28, 30, 33, 0.05);
+    --radius: 14px;
+    --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Source Han Sans CN", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.65; }
+
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 28px 24px 72px; }
+
+  /* Header */
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 26px 30px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+  }
+  .hero-eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--mine);
+    margin-bottom: 8px;
+  }
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+  .hero-sub {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+  .legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 700;
+    border: 1px solid transparent;
+  }
+  .badge.zhou { background: var(--zhou-soft); color: var(--zhou); border-color: rgba(45, 91, 255, 0.22); }
+  .badge.chi { background: var(--chi-soft); color: var(--chi); border-color: rgba(199, 138, 0, 0.25); }
+  .badge.mine { background: var(--mine-soft); color: var(--mine); border-color: rgba(217, 119, 87, 0.28); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+
+  /* Section Nav */
+  .top-nav {
+    position: sticky;
+    top: 10px;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(247, 245, 240, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 24px;
+  }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .nav-links a {
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+  }
+  .nav-links a:hover { border-color: var(--ink); }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 14px;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+  }
+  .section-head span {
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  /* Matrix Table */
+  .table-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 920px;
+    font-size: 14px;
+  }
+  thead th {
+    text-align: left;
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--border);
+    font-weight: 800;
+    font-size: 14px;
+    background: #FAF8F4;
+  }
+  thead th.col-dim { width: 150px; color: var(--muted); }
+  thead th.col-zhou { width: 28%; color: var(--zhou); background: var(--zhou-soft); }
+  thead th.col-chi { width: 28%; color: var(--chi); background: var(--chi-soft); }
+  thead th.col-mine { width: 29%; color: var(--mine); background: var(--mine-soft); }
+  tbody td {
+    vertical-align: top;
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody td.dim {
+    font-weight: 700;
+    color: var(--ink);
+    background: #FCFBF8;
+  }
+  tbody td.mine-cell { background: rgba(253, 243, 239, 0.38); }
+
+  /* Controls for Stage Comparison */
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    cursor: pointer;
+    border: 1px solid var(--border-strong);
+    background: #FAF8F4;
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: inherit;
+    transition: all 0.15s ease;
+  }
+  .pill:hover { border-color: var(--ink); }
+  .pill.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+  .toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+    user-select: none;
+  }
+  .toggle-btn input { accent-color: var(--mine); width: 16px; height: 16px; cursor: pointer; }
+
+  /* Stage Cards */
+  .stage-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .stage-card.hidden { display: none; }
+  .stage-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    background: #FAF8F4;
+    border-bottom: 1px solid var(--border);
+  }
+  .stage-title { font-size: 16px; font-weight: 800; }
+  .stage-goal { font-size: 13px; color: var(--muted); font-weight: 600; }
+
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .stage-col {
+    padding: 16px 18px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .stage-col:last-child { border-right: none; }
+  .stage-col.mine { background: rgba(253, 243, 239, 0.35); }
+  .col-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+    width: fit-content;
+  }
+  .col-tag.zhou { background: var(--zhou-soft); color: var(--zhou); }
+  .col-tag.chi { background: var(--chi-soft); color: var(--chi); }
+  .col-tag.mine { background: var(--mine-soft); color: var(--mine); }
+
+  .excerpt {
+    font-size: 14px;
+    line-height: 1.72;
+    white-space: pre-wrap;
+    color: var(--ink);
+  }
+  .excerpt.empty {
+    color: var(--muted);
+    font-style: italic;
+    background: #FAF8F4;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px dashed var(--border-strong);
+  }
+
+  .critique-box {
+    margin-top: auto;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.55;
+    background: #FAF8F4;
+    border-left: 3px solid var(--border-strong);
+    color: #3A3F45;
+  }
+  .stage-col.mine .critique-box { border-left-color: var(--mine); background: #FFF7F4; }
+  .stage-col.zhou .critique-box { border-left-color: var(--zhou); background: #F4F7FF; }
+  .stage-col.chi .critique-box { border-left-color: var(--chi); background: #FFFBF0; }
+  body.hide-critiques .critique-box { display: none; }
+
+  /* Full Script Tabs */
+  .tabs-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .tabs-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px;
+    background: #FAF8F4;
+    border-bottom: 1px solid var(--border);
+  }
+  .tab-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tab-btn {
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 9px;
+    border: 1px solid var(--border-strong);
+    background: var(--card);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .tab-btn.active[data-tab="mine"] { background: var(--mine); color: #FFF; border-color: var(--mine); }
+  .tab-btn.active[data-tab="zhou"] { background: var(--zhou); color: #FFF; border-color: var(--zhou); }
+  .tab-btn.active[data-tab="chi"] { background: var(--chi); color: #FFF; border-color: var(--chi); }
+
+  .tab-actions { display: flex; align-items: center; gap: 12px; }
+  .char-count { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .copy-btn {
+    cursor: pointer;
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: #FFF;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .copy-btn:hover { opacity: 0.88; }
+
+  .script-body {
+    padding: 24px 28px;
+    font-size: 15px;
+    line-height: 1.85;
+    white-space: pre-wrap;
+    max-width: 920px;
+  }
+
+  @media (max-width: 980px) {
+    .stage-grid { grid-template-columns: 1fr; }
+    .stage-col { border-right: none; border-bottom: 1px solid var(--border); }
+    .stage-col:last-child { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-eyebrow">261029-实验室成果宣传 · 下午讨论会文案对照板</div>
+    <h1>三版文案设计对照：《以调节责任促内生安全》</h1>
+    <p class="hero-sub">
+      横向对照周文婧（学术机制演示 v3.0）、池佳泽（情景短剧 v3）与最新自媒体口播定稿（v4）的结构、表达重心与去人机味设计，方便下午直接对齐口径与分工。
+    </p>
+    <div class="legend-row">
+      <span class="badge zhou"><span class="dot"></span>周文婧 v3.0｜16:9 学术机制版（约 837 字 / 4分55秒）</span>
+      <span class="badge chi"><span class="dot"></span>池佳泽 v3｜9:16 情景短剧版（约 830 字 / 3分02秒）</span>
+      <span class="badge mine"><span class="dot"></span>我的方案 v4｜自媒体口播主稿（约 1180 字 / 约 4 分钟）</span>
+    </div>
+  </header>
+
+  <nav class="top-nav">
+    <div class="nav-links">
+      <a href="#matrix">1. 核心维度总览表</a>
+      <a href="#stages">2. 六阶段逐段并排对照</a>
+      <a href="#fulltext">3. 三版完整全文切换器</a>
+    </div>
+    <span style="font-size: 12.5px; color: var(--muted); font-weight: 600;">离线单页 · 可直接复制全文进配音/提词器</span>
+  </nav>
+
+  <!-- SECTION 1 -->
+  <div id="matrix" class="section-head">
+    <h2>一、核心维度总览对照表</h2>
+    <span>一眼看清三版在受众、算例严谨度、核心概念讲法与定位上的取舍</span>
+  </div>
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th class="col-dim">对比维度</th>
+          <th class="col-zhou">周文婧 v3.0（视频摘要 v3.0.md）</th>
+          <th class="col-chi">池佳泽 v3（drama_v3_script.txt）</th>
+          <th class="col-mine">我的方案 v4（自媒体口播定稿）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="dim">定位与受众</td>
+          <td>严格贴合《电力系统自动化》视频摘要体例，偏严肃学术科普与机制演示，面向期刊审稿与专业读者。</td>
+          <td>面向微信视频号/抖音大众与行业传播，5 角色情景短剧 + 讲述人定格点题，重故事反差。</td>
+          <td class="mine-cell">面向电气大同行及聪明大众，兼具一堂式商业账逻辑与 Vibe Sci / 3b1b 流畅观感，重“看懂且不无聊”。</td>
+        </tr>
+        <tr>
+          <td class="dim">时长与字数</td>
+          <td>总长 <strong>4 分 55 秒</strong>（主讲与演示 4:15 + 专家点评 25s + 团队片尾 15s）；主讲约 <strong>837 字</strong>（不含待填）。</td>
+          <td>总长 <strong>3 分 02 秒</strong>（9:16 竖屏）；共 15 段台词，全片约 <strong>830 字</strong>（讲述人占 8 段约 1 分 20 秒）。</td>
+          <td class="mine-cell">单人口播约 <strong>1180 字</strong>（正常起伏口播约 <strong>4 分钟</strong>），保留 15–20 秒课题组老师实拍收尾即可成片。</td>
+        </tr>
+        <tr>
+          <td class="dim">开场钩子</td>
+          <td>传统期刊开场：“《电力系统自动化》的读者朋友们大家好…今天分享论文…”（前 20 秒留存偏弱）。</td>
+          <td>18:00 调度员老周打电话告急的戏剧冲突开场，紧接讲述人定格抛问。</td>
+          <td class="mine-cell">用 2022 年一季度弃风弃光 80 多亿度 vs 尖峰有序用电的反差切入，直接引出“只管发、不管调”的电厂痛点。</td>
+        </tr>
+        <tr>
+          <td class="dim">两机组算例讲法</td>
+          <td>镜03 讲了 2 号机爬坡 80→30、系统+20、用户+100、机组+60/+20，但<strong>未解释为什么成本只多 20 用户却多掏 100</strong>，且直接沿用“美元”。</td>
+          <td>仅在第三场用一句话带过（“调节能力变差，用户多掏了钱，机组利润反倒上涨”），<strong>未展开数值与出清机制，也无表 6 重算反转</strong>。</td>
+          <td class="mine-cell">去掉“美元”；用高峰 200 / 低谷 100 <strong>按小时统一出清</strong>的涨跌算账，一句讲透 20 vs 100 从何而来，并在后段用表 6 重算完成首尾呼应。</td>
+        </tr>
+        <tr>
+          <td class="dim">「电力互替品」讲法</td>
+          <td>用“午后 100 / 傍晚 150、甲 40/60、乙 60/90、50/50 反例”解释形状统一后像标准集装箱，称为“互替电量”。</td>
+          <td>v3 剧本台词里<strong>几乎未正面解释“电力互替品”</strong>（仅提到定清责任、按比例分到每家），偏重交易订单感。</td>
+          <td class="mine-cell">从“菜场面粉可互替 vs 中午一度电救不了傍晚”切入，讲清传统一度电为何不能互替，再引出统一曲线形状＋集装箱类比，全片三次回扣。</td>
+        </tr>
+        <tr>
+          <td class="dim">光伏与灵活资源演示</td>
+          <td>数字驱动的论文教学算例：甲光伏 100/0 + 独立储能 -60/+60，外加三大落地情景（消纳明账、不拆黑箱、多周期与阻塞错峰）。</td>
+          <td>情景剧接单：小林挂单 40 MW → 阿杰储能接 25 MW → 陈厂长工厂移峰 15 MW → 老周 N-1 校核 → 王阿姨电费没涨。</td>
+          <td class="mine-cell">弃用 40/60/90 算术题：用“光伏中午冲顶、日落归零”的单峰曲线对不上全网傍晚走势，买储能/工厂调班给自己“整形”成合格互替品，不拆黑箱。</td>
+        </tr>
+        <tr>
+          <td class="dim">对现有机制的立场分寸</td>
+          <td>克制严谨、贴合论文，但大量“可能”“暂不计”“非实际结果”让锐度变弱、像免责声明。</td>
+          <td>对比鲜明（“今天 vs 明天”），但略易让观众误以为现有电网完全不管用、全靠抢单 App 替代。</td>
+          <td class="mine-cell">明确肯定分时交易和集中调度在煤电年代的有效性，定位为“在现有框架内激活灵活主体、治住滥竽充数”，调度继续守住 N-1 安全底线。</td>
+        </tr>
+        <tr>
+          <td class="dim">各自亮点与短板</td>
+          <td><strong>亮</strong>：经过三轮冷读审计，数据与论文依据零硬伤。<br><strong>短</strong>：画面密度大、语气偏学术说明书，大众容易走神。</td>
+          <td><strong>亮</strong>：有角色、有情绪对比，“同一个傍晚”抓人。<br><strong>短</strong>：缺少互替品核心定义与表 6 反转，AI 配音机械感明显。</td>
+          <td class="mine-cell"><strong>亮</strong>：叙事一气呵成、因果紧咬、人味足，专门适配 3b1b/Vibe Sci 曲线动画。<br><strong>短</strong>：未单列“多周期与阻塞错峰”支线（避免 4 分钟信息过载）。</td>
+        </tr>
+        <tr>
+          <td class="dim">可吸收复用的部分</td>
+          <td>表 1/表 6 准确数值（+20/+100/+60/+20 与重算 +56/-2.3）及“只核曲线、不拆黑箱”提法已全部吸收进 v4。</td>
+          <td>“傍晚场景”情绪氛围与“储能+工厂挪工序”具体行业角色，可直接作为 v4 中段动画与 B-roll 的视觉素材。</td>
+          <td class="mine-cell">建议作为本次主配音与分镜底稿，用 MotionHarness 承担核心曲线动画，再穿插 B-roll 与课题组老师极简实拍。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div id="stages" class="section-head">
+    <h2>二、六阶段逐段并排对照</h2>
+    <span>点击阶段按钮快速聚焦，勾选可隐藏/显示每段的设计差异点评</span>
+  </div>
+
+  <div class="controls-bar">
+    <div class="pills" id="stage-pills">
+      <button class="pill active" data-stage="all">全部阶段</button>
+      <button class="pill" data-stage="s1">1. 开场痛点</button>
+      <button class="pill" data-stage="s2">2. 两机组算例与根因</button>
+      <button class="pill" data-stage="s3">3. 破题与电力互替品</button>
+      <button class="pill" data-stage="s4">4. 光伏与灵活主体演示</button>
+      <button class="pill" data-stage="s5">5. 重算反转与光伏算账</button>
+      <button class="pill" data-stage="s6">6. 内生安全收尾</button>
+    </div>
+    <label class="toggle-btn">
+      <input type="checkbox" id="toggle-critique" checked>
+      显示设计差异点评
+    </label>
+  </div>
+
+  <div id="stage-cards-container"></div>
+
+  <!-- SECTION 3 -->
+  <div id="fulltext" class="section-head">
+    <h2>三、三版完整全文切换器</h2>
+    <span>三版原文完整保留，支持一键复制直接用于讨论或配音测试</span>
+  </div>
+  <div class="tabs-card">
+    <div class="tabs-header">
+      <div class="tab-btns" id="full-tab-btns">
+        <button class="tab-btn active" data-tab="mine">我的方案 v4（推荐主稿）</button>
+        <button class="tab-btn" data-tab="zhou">周文婧 v3.0（口播全文）</button>
+        <button class="tab-btn" data-tab="chi">池佳泽 v3（情景短剧全文）</button>
+      </div>
+      <div class="tab-actions">
+        <span class="char-count" id="char-count"></span>
+        <button class="copy-btn" id="copy-btn">复制全文</button>
+      </div>
+    </div>
+    <div class="script-body" id="full-script-body"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var FULL_SCRIPTS = {
+    mine: [
+      "你有没有觉得电力系统有件挺拧巴的事？2022 年一季度，国内一边弃风弃光了八十多亿度电，白白浪费；另一边到了用电高峰，好些地方又紧绷得要有序用电。风电和光伏发电本身早就很便宜了，难就难在靠天吃饭，一会儿冲得太猛，一会儿说没就没。而让电网更头疼的，是一类“只管发、不管调”的电厂——平时跟着一起卖电，一到高峰需要快速顶上、或者低谷需要降下来的时候，出力慢半拍，全靠别的灵活机组和备用电源替它擦屁股。",
+      "",
+      "偏偏在现行按小时结算的规则里，这种“慢半拍”不仅没挨罚，有时还能多赚钱。举个最简单的例子：电网里有两台一模一样的发电机，高峰用电 200、低谷用电 100，两家平摊着发，本来相安无事。某天，2 号机突然变慢了，爬坡跟不上，逼着 1 号机在高峰多顶上去、低谷多压下来。按现在“按小时统一出清”的规矩，高峰电价顺势涨了一块，低谷跌了一块。可你想啊，高峰用电量是 200，涨一块用户就多掏 200；低谷用电量只有 100，跌一块用户才省 100。一进一出，整个系统实际多花的发电成本只有 20，用户却平白多掏了 100。多出来的 80 块全进了电厂腰包：1 号多赚 60，连拖后腿的 2 号自己，利润都跟着涨了 20。活干差了，钱反倒多了。",
+      "",
+      "倒不是说现行的分时交易和集中调度不好，这套机制在煤电当家、出力平缓的年代非常管用。可它的账本是把一天切成一个个独立的小时，只认每个小时发了多少度电，没法给“小时之间谁稳住了波动”单独标价。新能源越装越多之后，为了保安全，调度只能把各家参数全收进一张大表里统一算，不少地方甚至干脆一刀切，强制要求新能源配储能。结果很多储能装完却成了摆设；而真正藏在一线的灵活资源——工厂哪道工序能错峰挪一挪、储能怎么充放最不伤电池、水电站怎么兼顾防洪和调峰——企业自己门儿清，却很难塞进调度那张大表里，有劲使不上，反倒让滥竽充数的跟着白沾了光。",
+      "",
+      "怎么在现有框架里，把这些有灵活性的主体真正叫醒？思路其实很像四十多年前的“承包责任制”：你该交多少，提前说好；怎么干，你自己想办法；省下来的、多干出来的，全归你自己。顺着这个思路，上海交大何光宇教授团队提出了一套调节责任制，最核心的概念叫“电力互替品”。",
+      "",
+      "拆开看其实很好懂。去菜场买面粉，张三家的和李四家的没区别，谁便宜买谁的，因为普通商品天生就能互相替代。但电不一样。中午十二点多出来的光伏电，救不了傍晚六点的晚高峰；哪怕在同一小时里，把一台火电的出力硬换成另一家，也可能把前后小时的爬坡计划全扯断。传统分时交易里的“一度电”，其实没法真正互相替代。",
+      "",
+      "既然单看电量没法互替，那就把曲线的形状定成统一标准。全网一天的用电需求是一条有起有伏的曲线，按调节责任制，每个卖电的主体按份额领任务——体量可大可小，但交上来的曲线形状必须和全网一模一样。形状统一了，不管背后是火电、光伏还是储能，在电网眼里，你交出来的这一份电跟别人的完全等价，可以直接顶替。就像海运集装箱，箱子尺寸统一了，里头装什么码头都能随便互换、直接叠在一起。这种按统一曲线形状打包出来的标准电，就是电力互替品。",
+      "",
+      "放到光伏上就一目了然了。光伏一天的发电曲线，是一座中午冲到最高、太阳一落直接归零的山峰，跟全网傍晚走高的用电走势完全错开，靠自己根本交不出合格的电力互替品。凑不齐形状，就去市场上花钱买“调节服务”给自己整形：可以找储能电站，中午存下多余的电、傍晚放出去补缺口；也可以找高耗能工厂，把傍晚的重头工序挪到中午，正好吃掉富余的绿电。这么一买一凑，光伏交进电网的外部曲线就严丝合缝贴上了全网走势——一份看天吃饭的电，被整理成了合格的电力互替品。至于里面找了几家储能、工厂怎么排班，市场不拆黑箱，只认交出来的曲线；真正执行前，调度照旧做一遍 N-1 安全校核，守住电网的物理底线。",
+      "",
+      "现在拿这套规矩回去重算开头那两台发电机，局面就彻底翻过来了。2 号机调节慢、曲线拐角跟不上标准形状，这回没法再滥竽充数，只能花钱向 1 号买调节服务补缺口。账面一翻，2 号从多赚 20 变成微亏，多出力的 1 号靠本事增了收，用户多掏的电费也从 100 降到 56，少了将近一半。",
+      "",
+      "光伏也要花钱买调节，乍听好像多挨了一刀。可算笔大账，消纳和调节成本本来就存在，以前混在大账里看不见、压不低，甚至只能靠强制配储硬摊。现在晒到桌面上明码标价，储能、工厂、水电、灵活火电全都能凭本事进来抢单，竞争会把调节价格越压越低。光伏本来发电就最便宜，再加上越来越便宜的调节，低价优势才算真正落到实处。",
+      "",
+      "每一家把曲线凑成合格的电力互替品，全网把各家的份叠在一起，供需天然就是平的。调度依然是守住底线的把关人，只是不用再一个人扛下全网的起伏；沉睡在工厂、储能和水电站里的灵活性，也能顺理成章地被收益叫醒。当大家为了做好自己的生意，都在主动把曲线管好，电网的安全也就从日常经营里自然长了出来——这就是「以调节责任促内生安全」真正想做的事。"
+    ].join("\n"),
+
+    zhou: [
+      "【镜01｜00:00—00:20｜开场：抛出问题】",
+      "《电力系统自动化》的读者朋友们，大家好，我是【姓名】。今天分享论文《以调节责任促内生安全：新型电力市场范式探索》。这篇文章想聊一个问题：电力平衡这道题，能不能让更多人一起来解？",
+      "",
+      "【镜02｜00:20—00:40｜傍晚切入：办法散在现场】",
+      "傍晚光伏往下掉，用电还在高位。为了稳住平衡，电网调度中心统筹协调；可工厂哪道工序能挪、储能怎么运行更经济、哪些资源能互补，企业自己最清楚。怎么把这些现场办法用起来？",
+      "",
+      "【镜03｜00:40—01:05｜现行困局：激励可能错位】",
+      "现行机制由调度统一算出各方怎么运行，企业办法难进场，还可能激励错位。一个两机组算例里，2号机组调节速度从每小时80降到30兆瓦，系统只多花20美元，用户却多掏100，多出的80成了机组利润。",
+      "",
+      "【镜04｜01:05—01:20｜破题思路：调节责任制】",
+      "怎么掰正激励？承包责任制给了启发：定清任务、自己找办法，干得好就多受益。调节责任制，就是把全网平衡任务明确分给各方。",
+      "",
+      "【镜05｜01:20—01:50｜机制演示（一）：责任分解与“互替电量”】",
+      "看个简化例子。午后和傍晚，系统要100、150兆瓦。甲领四成交40、60，乙领六成交60、90，刚好对上。份额可不同，形状必须统一：甲若交50、50，总量没少，午后多10、傍晚缺10。形状统一，电就像标准集装箱，能单独算账、互相顶替，这就是“互替电量”。",
+      "",
+      "【镜06｜01:50—02:20｜机制演示（二）：调量交易、校核与交付】",
+      "可甲只有光伏，午后发100、傍晚归零，交不够会被重罚并赔系统补缺费。于是甲提前做“调量交易”，找独立储能午后充60、傍晚放60。计划执行前先过调度安全校核和必要调整；跑起来，甲净交40和60，加上乙的60和90，全网正好平衡。",
+      "",
+      "【镜07｜02:20—02:45｜效果回扣：两机组重算对照】",
+      "再回头重算开头那两台机组：2号爬坡变慢、跟不上形状，只能花钱向1号买19兆瓦时调量。结果2号利润不升反降，1号靠多做调节增收，用户多掏的钱也从100美元降到56。谁更能调，谁才多赚。",
+      "",
+      "【镜08｜02:45—03:10｜落地情景一：消纳算明账，光火储转型】",
+      "放到真实市场，它能解决哪些难题？先看发电商怎么算账。过去消纳成本是笔糊涂账；现在谁波动谁付费、谁调节谁收钱，自收自支不用补贴。光伏会主动配储或打捆来降费，缓解负电价；火电也能靠灵活性改造赚调量收入。",
+      "",
+      "【镜09｜03:10—03:35｜落地情景二：只认曲线不拆黑箱，多元主体入市】",
+      "再看多元主体入市。水电顾防洪灌溉，储能算循环寿命，工厂有排班表，内部细节很难塞进统一模型。新机制只核外部曲线，不拆企业黑箱：水电管好水情就能卖调节，储能自主接单，工厂和虚拟电厂挪挪工序就能变现。",
+      "",
+      "【镜10｜03:35—04:00｜落地情景三：多周期衔接与阻塞“错峰”】",
+      "落到全网，还有两个工程场景。时间上，年度到日前逻辑贯通：长周期先锁水库蓄能和厂站检修，临近运行日再滚动调仓，不把矛盾全堆到现货。空间上，线路高峰卡脖子时，用调量引导错峰到空闲时段，不扩建也能盘活通道。",
+      "",
+      "【镜11｜04:00—04:15｜核心收束：内生安全与调度守底线】",
+      "各方为了降成本、抢订单，把灵活性挖出来，安全就从日常经营里长出来，这就是“内生安全”；调度照样靠N减1校核守牢底线。下面请【专家姓名】点评。",
+      "",
+      "【镜12｜04:15—04:40｜专家点评（预留）】",
+      "（采用受邀专家真实发言：约 20 秒核心观点 + 5 秒转场，不代写、不预设结论。）",
+      "",
+      "【镜13｜04:40—04:55｜团队与片尾】",
+      "本研究由【团队全称】完成，原文入口与成果信息见片尾，欢迎交流探讨。"
+    ].join("\n"),
+
+    chi: [
+      "# 《同一个傍晚》短剧版（v3）完整分场剧本",
+      "",
+      "## 第 1 场｜今天",
+      "[1.6s–8.7s] 老周（省调度值班长）：",
+      "喂！3号机组还能再顶多少上来？储能那边现在能放吗？到底谁签过协议？！",
+      "",
+      "[9.0s–22.2s] 讲述人（研究者）【画面定格】：",
+      "这是很多调度员每天傍晚六点的真实写照。全网的实时平衡，沉甸甸地压在少数人的肩上。可如果换一种组织方式，同一个傍晚，会是什么样？",
+      "",
+      "## 第 2 场｜明天",
+      "[22.9s–34.4s] 小林（光伏电站负责人）：",
+      "看天气预报，今天傍晚六点我的光伏会掉40兆瓦。按规则这部分调节归我负责，我先在市场上挂个单，比比谁家服务最划算。",
+      "",
+      "[34.6s–44.4s] 阿杰（储能电站站长）：",
+      "来订单了！25兆瓦我接了！正好中午电价便宜先把电池充满，傍晚准时放电，干一单赚一单！",
+      "",
+      "[44.7s–54.9s] 陈厂长（高耗能工厂厂长）：",
+      "老李，把热处理那道工序往前挪一小时！傍晚腾出15兆瓦接下这单，算下来比平时省钱还多赚一笔，划算！",
+      "",
+      "[55.2s–65.3s] 老周（省调度值班长）：",
+      "各方计划都汇总上来了，安全校核包括N减1全部通过。方案都是他们自己凑好的，我只管从容把住安全这道关。",
+      "",
+      "[65.6s–72.7s] 王阿姨（普通居民）：",
+      "晚高峰开着空调做晚饭稳稳当当的，刚瞅了眼电费单，这个月好像还没涨！",
+      "",
+      "[73.0s–88.1s] 讲述人（研究者）【画面定格】：",
+      "你看，同一个傍晚，没有谁被强迫。光伏自主降本、储能拿到订单、工厂灵活用电创收、用户用上稳电，平衡却在各自做生意中自然补齐了——这就是我们追求的内生安全。",
+      "",
+      "## 第 3 场｜为什么",
+      "[88.7s–95.1s] 阿杰（储能电站站长）：",
+      "道理听着真香，可现实里我电池随时能放，市场里压根没人来跟我买啊！",
+      "",
+      "[95.4s–102.6s] 陈厂长（高耗能工厂厂长）：",
+      "是啊，我挪一道工序也是要成本的，干完活找谁结算、怎么证明我出力了？",
+      "",
+      "[102.9s–118.9s] 讲述人（研究者）【画面定格】：",
+      "更扎心的是，我们论文算例发现：在现有激励错位下，机组调节能力变差，用户多掏了钱，机组利润反倒上涨。问题不在技术，而在规则——系统需要的调节，还没变成企业愿意做的生意。",
+      "",
+      "## 第 4 场｜怎么走",
+      "[119.6s–133.8s] 讲述人（研究者）：",
+      "要走到明天的傍晚，其实只需三步。第一步，定清责任：系统需要怎样的曲线，按比例分到每家，像小林那样清楚自己该扛哪一份，合起来天然就是全局平衡。",
+      "",
+      "[134.1s–149.6s] 讲述人（研究者）：",
+      "第二步，放开交易：自己完不成不用硬扛，直接向储能和工厂买调节服务。光伏竞争中把低价变成真正竞争力，储能和工厂靠本事抢订单，把全社会调节成本卷下来。",
+      "",
+      "[149.9s–164.1s] 讲述人（研究者）【画面定格】：",
+      "第三步，守住底线：所有计划执行前都过老周的N减1安全校核。责任定清、交易放开、底线守住——这套逻辑在年度、月度、日前市场可以反复复用。",
+      "",
+      "## 第 5 场｜一起来",
+      "[164.8s–180.7s] 讲述人（研究者）【画面定格】：",
+      "从理论走向工程试点，我们还需要把责任分配、履约核验、市场力约束和极端保障四件事做扎实。我们期待与电网、发电、储能和工业企业一道，把这个从容的傍晚，早一点变成现实。"
+    ].join("\n")
+  };
+
+  var STAGES = [
+    {
+      id: "s1",
+      title: "阶段 1｜开场与痛点引入",
+      goal: "前 20 秒抓注意力，立住为什么要改的现实痛点",
+      zhou: {
+        text: "【镜01–镜02】\n《电力系统自动化》的读者朋友们，大家好，我是【姓名】。今天分享论文《以调节责任促内生安全：新型电力市场范式探索》。这篇文章想聊一个问题：电力平衡这道题，能不能让更多人一起来解？\n\n傍晚光伏往下掉，用电还在高位。为了稳住平衡，电网调度中心统筹协调；可工厂哪道工序能挪、储能怎么运行更经济、哪些资源能互补，企业自己最清楚。怎么把这些现场办法用起来？",
+        critique: "按期刊固定格式开场，信息准确但前 20 秒偏平淡，缺少强反差钩子。"
+      },
+      chi: {
+        text: "【第 1 场｜今天】\n老周：喂！3号机组还能再顶多少上来？储能那边现在能放吗？到底谁签过协议？！\n\n讲述人：这是很多调度员每天傍晚六点的真实写照。全网的实时平衡，沉甸甸地压在少数人的肩上。可如果换一种组织方式，同一个傍晚，会是什么样？",
+        critique: "戏剧化冲突开场抓人，但直接把矛盾归成“调度打电话找人”，还没点出“滥竽充数白沾光”的制度痛点。"
+      },
+      mine: {
+        text: "你有没有觉得电力系统有件挺拧巴的事？2022 年一季度，国内一边弃风弃光了八十多亿度电，白白浪费；另一边到了用电高峰，好些地方又紧绷得要有序用电。风电和光伏发电本身早就很便宜了，难就难在靠天吃饭，一会儿冲得太猛，一会儿说没就没。而让电网更头疼的，是一类“只管发、不管调”的电厂——平时跟着一起卖电，一到高峰需要快速顶上、或者低谷需要降下来的时候，出力慢半拍，全靠别的灵活机组和备用电源替它擦屁股。",
+        critique: "直接用 80 多亿度弃风弃光 vs 有序用电的真实数据做钩子，顺势引出“只管发、不管调”的电厂，代入感强。"
+      }
+    },
+    {
+      id: "s2",
+      title: "阶段 2｜两机组算例与现行机制根因",
+      goal: "讲清为什么“干活变差反而多赚钱”，且不把现有机制一棍子打死",
+      zhou: {
+        text: "【镜03】\n现行机制由调度统一算出各方怎么运行，企业办法难进场，还可能激励错位。一个两机组算例里，2号机组调节速度从每小时80降到30兆瓦，系统只多花20美元，用户却多掏100，多出的80成了机组利润。",
+        critique: "数字精准，但没交代“为什么系统成本只+20而用户+100”，大同行以外容易卡壳；沿用“美元”也略显生分。"
+      },
+      chi: {
+        text: "【第 3 场｜为什么（后移至中后段）】\n更扎心的是，我们论文算例发现：在现有激励错位下，机组调节能力变差，用户多掏了钱，机组利润反倒上涨。问题不在技术，而在规则——系统需要的调节，还没变成企业愿意做的生意。",
+        critique: "把算例放在第 3 场一笔带过，没有展开两机组与分时统一出清的因果，观众只能记住结论、看不到“怎么算歪的”。"
+      },
+      mine: {
+        text: "偏偏在现行按小时结算的规则里，这种“慢半拍”不仅没挨罚，有时还能多赚钱……电网里有两台一模一样的发电机，高峰用电 200、低谷用电 100……按现在“按小时统一出清”的规矩，高峰电价顺势涨了一块，低谷跌了一块……一进一出，整个系统实际多花的发电成本只有 20，用户却平白多掏了 100。多出来的 80 块全进了电厂腰包：1 号多赚 60，连拖后腿的 2 号自己，利润都跟着涨了 20。\n\n倒不是说现行的分时交易和集中调度不好，这套机制在煤电当家、出力平缓的年代非常管用……可它的账本是把一天切成一个个独立的小时……不少地方甚至干脆一刀切，强制要求新能源配储能。结果很多储能装完却成了摆设……反倒让滥竽充数的跟着白沾了光。",
+        critique: "补全了高峰 200 / 低谷 100 统一出清的账本逻辑，去掉“美元”；同时肯定传统体制历史作用，引出强制配储痛点，分寸更稳。"
+      }
+    },
+    {
+      id: "s3",
+      title: "阶段 3｜破题思路与「电力互替品」定义",
+      goal: "把“调节责任制”和“为什么叫电力互替品”讲成大白话",
+      zhou: {
+        text: "【镜04–镜05】\n怎么掰正激励？承包责任制给了启发：定清任务、自己找办法，干得好就多受益。调节责任制，就是把全网平衡任务明确分给各方。\n\n看个简化例子。午后和傍晚，系统要100、150兆瓦。甲领四成交40、60，乙领六成交60、90，刚好对上。份额可不同，形状必须统一：甲若交50、50，总量没少，午后多10、傍晚缺10。形状统一，电就像标准集装箱，能单独算账、互相顶替，这就是“互替电量”。",
+        critique: "用 100/150、40/60、50/50 反例证明形状必须统一，论文视角严谨，但视频口播连报一组数字，观众容易觉得像在做算术题。"
+      },
+      chi: {
+        text: "【第 4 场｜第一步】\n要走到明天的傍晚，其实只需三步。第一步，定清责任：系统需要怎样的曲线，按比例分到每家，像小林那样清楚自己该扛哪一份，合起来天然就是全局平衡。",
+        critique: "只说了“按比例分曲线”，完全没解释为什么需要形状统一，也没正面讲清“电力互替品”是什么。"
+      },
+      mine: {
+        text: "怎么在现有框架里，把这些有灵活性的主体真正叫醒？思路其实很像四十多年前的“承包责任制”……去菜场买面粉，张三家的和李四家的没区别，谁便宜买谁的，因为普通商品天生就能互相替代。但电不一样。中午十二点多出来的光伏电，救不了傍晚六点的晚高峰；哪怕在同一小时里，把一台火电的出力硬换成另一家，也可能把前后小时的爬坡计划全扯断。传统分时交易里的“一度电”，其实没法真正互相替代。\n\n既然单看电量没法互替，那就把曲线的形状定成统一标准……就像海运集装箱，箱子尺寸统一了，里头装什么码头都能随便互换、直接叠在一起。这种按统一曲线形状打包出来的标准电，就是电力互替品。",
+        critique: "紧贴论文（二）原意：先破“传统一度电不能互替”的认知，再给出统一曲线形状＋集装箱类比，不背数字、零算术感。"
+      }
+    },
+    {
+      id: "s4",
+      title: "阶段 4｜光伏与灵活主体演示（不拆黑箱 + N-1）",
+      goal: "直观展示光伏怎么借助储能/工厂把曲线修成合格互替品",
+      zhou: {
+        text: "【镜06 & 镜09】\n可甲只有光伏，午后发100、傍晚归零，交不够会被重罚并赔系统补缺费。于是甲提前做“调量交易”，找独立储能午后充60、傍晚放60。计划执行前先过调度安全校核和必要调整；跑起来，甲净交40和60，加上乙的60和90，全网正好平衡。\n\n（镜09另设落地情景二：只核外部曲线，不拆企业黑箱，水电、储能、工厂各自接单。）",
+        critique: "把机理算例和行业落地情景拆在两个地方讲，信息很全但偏碎片，观众要记住甲/乙/100/-60/+60 多套符号。"
+      },
+      chi: {
+        text: "【第 2 场｜明天】\n小林（光伏）：傍晚六点我的光伏会掉40兆瓦……我先在市场上挂个单。\n阿杰（储能）：25兆瓦我接了！中午充、傍晚放。\n陈厂长（工厂）：把热处理工序往前挪一小时！傍晚腾出15兆瓦接单。\n老周（调度）：安全校核包括N减1全部通过。",
+        critique: "画面感最强的一段，把 40 MW = 25 + 15 具象成三个人在手机上接单，但偏像“抢单 App”而不是曲线整形。"
+      },
+      mine: {
+        text: "放到光伏上就一目了然了。光伏一天的发电曲线，是一座中午冲到最高、太阳一落直接归零的山峰，跟全网傍晚走高的用电走势完全错开，靠自己根本交不出合格的电力互替品。凑不齐形状，就去市场上花钱买“调节服务”给自己整形：可以找储能电站，中午存下多余的电、傍晚放出去补缺口；也可以找高耗能工厂，把傍晚的重头工序挪到中午，正好吃掉富余的绿电。这么一买一凑，光伏交进电网的外部曲线就严丝合缝贴上了全网走势——一份看天吃饭的电，被整理成了合格的电力互替品。至于里面找了几家储能、工厂怎么排班，市场不拆黑箱，只认交出来的曲线；真正执行前，调度照旧做一遍 N-1 安全校核，守住电网的物理底线。",
+        critique: "把“光伏单峰曲线整形”和“不拆黑箱 + N-1 校核”融进同一段动画流里，并把“电力互替品”再回扣一遍，直观又紧凑。"
+      }
+    },
+    {
+      id: "s5",
+      title: "阶段 5｜重算反转与光伏算大账",
+      goal: "回扣开头两机组治住滥竽充数，并解释为什么光伏掏钱反而不亏",
+      zhou: {
+        text: "【镜07–镜08】\n再回头重算开头那两台机组：2号爬坡变慢、跟不上形状，只能花钱向1号买19兆瓦时调量。结果2号利润不升反降，1号靠多做调节增收，用户多掏的钱也从100美元降到56。谁更能调，谁才多赚。\n\n放到真实市场……过去消纳成本是笔糊涂账；现在谁波动谁付费、谁调节谁收钱，自收自支不用补贴。光伏会主动配储或打捆来降费，缓解负电价。",
+        critique: "有完整回扣和重算数据（56 美元），非常扎实；只是“19 兆瓦时”“自收自支”等偏专业词在快节奏视频里稍重。"
+      },
+      chi: {
+        text: "（本版未包含表 6 两机组重算反转；仅在第 4 场第二步一句话带过“光伏竞争中把低价变成真正竞争力，把全社会调节成本卷下来”。）",
+        critique: "缺少开头问题的闭环回调：第 3 场提了“机组调节变差利润反涨”，但第 4 场没有用新机制重算“怎么把这笔歪账掰正”。"
+      },
+      mine: {
+        text: "现在拿这套规矩回去重算开头那两台发电机，局面就彻底翻过来了。2 号机调节慢、曲线拐角跟不上标准形状，这回没法再滥竽充数，只能花钱向 1 号买调节服务补缺口。账面一翻，2 号从多赚 20 变成微亏，多出力的 1 号靠本事增了收，用户多掏的电费也从 100 降到 56，少了将近一半。\n\n光伏也要花钱买调节，乍听好像多挨了一刀。可算笔大账，消纳和调节成本本来就存在，以前混在大账里看不见、压不低，甚至只能靠强制配储硬摊。现在晒到桌面上明码标价，储能、工厂、水电、灵活火电全都能凭本事进来抢单，竞争会把调节价格越压越低。光伏本来发电就最便宜，再加上越来越便宜的调节，低价优势才算真正落到实处。",
+        critique: "一堂式的“算大账”反转：先用 2 号转亏、用户降到 56 爽感闭环，再帮光伏老板算明白“强制配储硬摊 vs 明码标价卷低调节费”。"
+      }
+    },
+    {
+      id: "s6",
+      title: "阶段 6｜内生安全收尾",
+      goal: "自然点出“内生安全”，不喊口号、给足余味",
+      zhou: {
+        text: "【镜11–镜13】\n各方为了降成本、抢订单，把灵活性挖出来，安全就从日常经营里长出来，这就是“内生安全”；调度照样靠N减1校核守牢底线。下面请【专家姓名】点评。\n\n（接 25 秒专家点评 + 15 秒团队与片尾）",
+        critique: "点题清晰，后半段按期刊要求切入专家点评与团队片尾；对自媒体观众而言略偏正式。"
+      },
+      chi: {
+        text: "【第 5 场｜一起来】\n从理论走向工程试点，我们还需要把责任分配、履约核验、市场力约束和极端保障四件事做扎实。我们期待与电网、发电、储能和工业企业一道，把这个从容的傍晚，早一点变成现实。",
+        critique: "偏项目汇报式的四点倡议收尾，与前面情景剧的轻松语调略有割裂。"
+      },
+      mine: {
+        text: "每一家把曲线凑成合格的电力互替品，全网把各家的份叠在一起，供需天然就是平的。调度依然是守住底线的把关人，只是不用再一个人扛下全网的起伏；沉睡在工厂、储能和水电站里的灵活性，也能顺理成章地被收益叫醒。当大家为了做好自己的生意，都在主动把曲线管好，电网的安全也就从日常经营里自然长了出来——这就是「以调节责任促内生安全」真正想做的事。",
+        critique: "第三次自然回扣“电力互替品”，把“调度守底线 + 灵活性被收益叫醒 + 安全从生意里长出来”顺畅收住，后面直接接老师 15 秒寄语。"
+      }
+    }
+  ];
+
+  // Render Stage Cards
+  var container = document.getElementById("stage-cards-container");
+  STAGES.forEach(function (st) {
+    var card = document.createElement("div");
+    card.className = "stage-card";
+    card.setAttribute("data-stage", st.id);
+
+    var header = document.createElement("div");
+    header.className = "stage-header";
+    header.innerHTML =
+      '<div class="stage-title">' + escapeHtml(st.title) + '</div>' +
+      '<div class="stage-goal">' + escapeHtml(st.goal) + '</div>';
+
+    var grid = document.createElement("div");
+    grid.className = "stage-grid";
+
+    var cols = [
+      { key: "zhou", label: "周文婧 v3.0", data: st.zhou },
+      { key: "chi", label: "池佳泽 v3", data: st.chi },
+      { key: "mine", label: "我的方案 v4", data: st.mine }
+    ];
+
+    cols.forEach(function (c) {
+      var col = document.createElement("div");
+      col.className = "stage-col " + c.key;
+
+      var tag = document.createElement("div");
+      tag.className = "col-tag " + c.key;
+      tag.textContent = c.label;
+
+      var excerpt = document.createElement("div");
+      var isEmpty = c.data.text.indexOf("（本版未包含") === 0;
+      excerpt.className = "excerpt" + (isEmpty ? " empty" : "");
+      excerpt.textContent = c.data.text;
+
+      var critique = document.createElement("div");
+      critique.className = "critique-box";
+      critique.innerHTML = "<strong>设计对比：</strong>" + escapeHtml(c.data.critique);
+
+      col.appendChild(tag);
+      col.appendChild(excerpt);
+      col.appendChild(critique);
+      grid.appendChild(col);
+    });
+
+    card.appendChild(header);
+    card.appendChild(grid);
+    container.appendChild(card);
+  });
+
+  // Filter Pills
+  var pills = document.querySelectorAll("#stage-pills .pill");
+  pills.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      pills.forEach(function (p) { p.classList.remove("active"); });
+      btn.classList.add("active");
+      var target = btn.getAttribute("data-stage");
+      document.querySelectorAll(".stage-card").forEach(function (card) {
+        if (target === "all" || card.getAttribute("data-stage") === target) {
+          card.classList.remove("hidden");
+        } else {
+          card.classList.add("hidden");
+        }
+      });
+    });
+  });
+
+  // Toggle Critique
+  var toggleCrit = document.getElementById("toggle-critique");
+  toggleCrit.addEventListener("change", function () {
+    document.body.classList.toggle("hide-critiques", !toggleCrit.checked);
+  });
+
+  // Full Text Tabs
+  var activeTab = "mine";
+  var bodyEl = document.getElementById("full-script-body");
+  var countEl = document.getElementById("char-count");
+  var copyBtn = document.getElementById("copy-btn");
+
+  function countCjkAndAlnum(str) {
+    var m = str.match(/[\u4e00-\u9fff0-9A-Za-z]/g);
+    return m ? m.length : 0;
+  }
+
+  function renderTab(tabKey) {
+    activeTab = tabKey;
+    var txt = FULL_SCRIPTS[tabKey] || "";
+    bodyEl.textContent = txt;
+    countEl.textContent = "有效字符：" + countCjkAndAlnum(txt) + " 字";
+  }
+
+  document.querySelectorAll("#full-tab-btns .tab-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#full-tab-btns .tab-btn").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      renderTab(btn.getAttribute("data-tab"));
+    });
+  });
+
+  copyBtn.addEventListener("click", function () {
+    var txt = FULL_SCRIPTS[activeTab] || "";
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(onCopied, function () { fallbackCopy(txt); });
+    } else {
+      fallbackCopy(txt);
+    }
+  });
+
+  function fallbackCopy(txt) {
+    var ta = document.createElement("textarea");
+    ta.value = txt;
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onCopied(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function onCopied() {
+    var old = copyBtn.textContent;
+    copyBtn.textContent = "已复制到剪贴板 ✓";
+    setTimeout(function () { copyBtn.textContent = old; }, 1600);
+  }
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  renderTab("mine");
+})();
+</script>
+</body>
+</html>
