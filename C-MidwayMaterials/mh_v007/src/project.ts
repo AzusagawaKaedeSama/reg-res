@@ -1,11 +1,11 @@
 import { defineComposition } from '@motionharness/sdk';
-import { FullFilmV15 } from './FullFilmV15';
+import { FullFilmV17 } from './FullFilmV17';
 import { W, H, FPS } from './lib/tokens_v13';
 import { V12_REEL } from './lib/timeline_full_v13';
 
 export default defineComposition({
   id: 'full_film_v12',
-  component: FullFilmV15,
+  component: FullFilmV17,
   width: W,
   height: H,
   fps: FPS,

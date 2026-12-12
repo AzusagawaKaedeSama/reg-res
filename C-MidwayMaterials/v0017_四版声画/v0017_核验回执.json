@@ -1,0 +1,170 @@
+{
+  "version": "v0017",
+  "completed_at": "2026-12-12T16:36:17.805315+08:00",
+  "parent": "D:/2-视频制作/261029-实验室成果宣传/E-AePrOutput/v0016_第三版审片/v0016_调节责任制_v3审片.mp4",
+  "movie": "D:/2-视频制作/261029-实验室成果宣传/E-AePrOutput/v0017_第四版审片/v0017_调节责任制_v4审片.mp4",
+  "sha256": "96d31977664b7f8a4d4f654843d005e432178c97767619c2854c4c0a06f29a4d",
+  "bytes": 357230898,
+  "comparison": {
+    "changed_vcl_samples": 1500,
+    "verified_unchanged_outside": 30990,
+    "spans": [
+      [
+        1250,
+        1750,
+        21.56,
+        28.94,
+        "rise"
+      ],
+      [
+        29470,
+        30470,
+        493.1,
+        506.7,
+        "balance"
+      ]
+    ],
+    "audio_match": "SHA256=34f4f026d7c01ecbe97b9fbe33fb08e3b09312d98f4310d61f4c953f57e664a3",
+    "movie_sha": "96d31977664b7f8a4d4f654843d005e432178c97767619c2854c4c0a06f29a4d"
+  },
+  "decode": {
+    "checked": 32490,
+    "seconds": 541.5,
+    "black": [],
+    "white": [],
+    "flashes": [],
+    "static_045": [],
+    "vfr": [
+      "VFR:-nan",
+      "VFR:0.000000"
+    ],
+    "streams": [
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1080x1920, 4999 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+      "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 265 kb/s (default)"
+    ]
+  },
+  "layout": [
+    {
+      "test": "ASS glyph advance and simultaneous text bounds in letterboxed 9:16 video",
+      "viewport": [
+        950,
+        1230
+      ],
+      "activeFrames": 1257,
+      "checks": 4213,
+      "high": [],
+      "fontFallbacks": []
+    },
+    {
+      "test": "ASS glyph advance and simultaneous text bounds in letterboxed 9:16 video",
+      "viewport": [
+        1280,
+        1230
+      ],
+      "activeFrames": 1257,
+      "checks": 4213,
+      "high": [],
+      "fontFallbacks": []
+    }
+  ],
+  "http": [
+    "bytes 0-511/357230898",
+    "bytes 178615449-178615960/357230898",
+    "bytes 357230386-357230897/357230898"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "evening_peak_hour0": 18,
+      "evening_peak": 1.009,
+      "noon_min": 0.148,
+      "total": 14.3007,
+      "max_delta": 0.0,
+      "after_peak": 0.696
+    },
+    {
+      "day": 2,
+      "evening_peak_hour0": 17,
+      "evening_peak": 0.805,
+      "noon_min": 0.33,
+      "total": 13.2689,
+      "max_delta": 0.0,
+      "after_peak": 0.626
+    },
+    {
+      "day": 3,
+      "evening_peak_hour0": 19,
+      "evening_peak": 1.054,
+      "noon_min": 0.129,
+      "total": 13.6681,
+      "max_delta": 0.0,
+      "after_peak": 0.683
+    },
+    {
+      "day": 4,
+      "evening_peak_hour0": 18,
+      "evening_peak": 0.871,
+      "noon_min": 0.24,
+      "total": 13.8692,
+      "max_delta": 0.0,
+      "after_peak": 0.649
+    },
+    {
+      "day": 5,
+      "evening_peak_hour0": 20,
+      "evening_peak": 0.697,
+      "noon_min": 0.373,
+      "total": 12.2336,
+      "max_delta": 0.0,
+      "after_peak": 0.575
+    },
+    {
+      "day": 6,
+      "evening_peak_hour0": 17,
+      "evening_peak": 0.853,
+      "noon_min": 0.172,
+      "total": 11.4326,
+      "max_delta": 1.7763568394002505e-15,
+      "after_peak": 0.562
+    },
+    {
+      "day": 7,
+      "evening_peak_hour0": 18,
+      "evening_peak": 1.022,
+      "noon_min": 0.39,
+      "total": 15.5723,
+      "max_delta": 0.0,
+      "after_peak": 0.753
+    },
+    {
+      "day": 8,
+      "evening_peak_hour0": 19,
+      "evening_peak": 0.991,
+      "noon_min": 0.102,
+      "total": 12.9642,
+      "max_delta": 0.0,
+      "after_peak": 0.651
+    },
+    {
+      "day": 9,
+      "evening_peak_hour0": 18,
+      "evening_peak": 0.763,
+      "noon_min": 0.261,
+      "total": 12.264,
+      "max_delta": 0.0,
+      "after_peak": 0.57
+    },
+    {
+      "day": 10,
+      "evening_peak_hour0": 17,
+      "evening_peak": 1.017,
+      "noon_min": 0.155,
+      "total": 14.5027,
+      "max_delta": 0.0,
+      "after_peak": 0.702
+    }
+  ],
+  "data_note": "十个不同的归一化负荷示意日。按小时进行移峰演示，各日总量守恒，未计储能损耗。",
+  "card": "review-de9372d759a47b01",
+  "entry": "D:/2-视频制作/261029-实验室成果宣传/C-MidwayMaterials/mh_v007/src/project.ts"
+}

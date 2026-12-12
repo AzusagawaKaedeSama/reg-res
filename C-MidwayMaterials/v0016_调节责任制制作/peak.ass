@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,Alibaba PuHuiTi 3.0 105 Heavy,48,&H00FFFFFF,&H00FFFFFF,&H300D1515,&H70051515,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 4,0:00:00.33,0:00:07.07,Label,,0,0,0,,{\an4\pos(85,210)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs42\fsp2\1c&HD3D7BC&\fad(350,390)}福建冬季   /   净负荷示意
+Dialogue: 4,0:00:00.58,0:00:07.07,Label,,0,0,0,,{\an4\pos(79,342)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs86\fsp0\1c&HE9F9FF&\fad(440,410)}傍晚，负荷攀升
+Dialogue: 4,0:00:01.03,0:00:07.07,Label,,0,0,0,,{\an4\pos(87,471)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs43\fsp0\1c&HD0ED6A&\fad(380,340)}午间富余
+Dialogue: 4,0:00:01.90,0:00:07.07,Label,,0,0,0,,{\an4\pos(369,471)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs43\fsp0\1c&H74B6FF&\fad(380,340)}傍晚吃紧
+Dialogue: 8,0:00:00.00,0:00:00.37,Label,,0,0,0,,{\an5\pos(540,1510)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs48\fsp0\1c&HE9F9FF&\fad(58,55)\bord1.4\blur1.0\shad2}剩下要靠常规电源兜底的{\1c&HD0ED6A&}净负荷曲线{\1c&HE9F9FF&}
+Dialogue: 8,0:00:00.52,0:00:01.88,Label,,0,0,0,,{\an5\pos(540,1510)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs48\fsp0\1c&HE9F9FF&\fad(58,55)\bord1.4\blur1.0\shad2}就在这几个小时里
+Dialogue: 8,0:00:01.88,0:00:03.60,Label,,0,0,0,,{\an5\pos(540,1510)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs48\fsp0\1c&HE9F9FF&\fad(58,55)\bord1.4\blur1.0\shad2}快速攀升到全天最高点
+Dialogue: 8,0:00:03.95,0:00:06.70,Label,,0,0,0,,{\an5\pos(540,1510)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs48\fsp0\1c&HE9F9FF&\fad(58,55)\bord1.4\blur1.0\shad2}富余和吃紧，在一天之内来回切换
+Dialogue: 8,0:00:07.08,0:00:07.37,Label,,0,0,0,,{\an5\pos(540,1510)\fnAlibaba PuHuiTi 3.0 105 Heavy\fs48\fsp0\1c&HE9F9FF&\fad(58,55)\bord1.4\blur1.0\shad2}发电和用电

@@ -1,0 +1,86 @@
+{
+  "archive": "H-ProjectPackage/v0017_MotionHarness较v2新增素材.zip",
+  "base": "H-ProjectPackage/v2.0_v0015_全素材与工程冻结包_20261212.zip",
+  "extract_to": "C-MidwayMaterials",
+  "sha256": "6e8a9838678743bd491b9a6da6e797e3bc8e613959f8091501b369d01fca2664",
+  "bytes": 130170316,
+  "assets": [
+    {
+      "path": "mh_v007/assets/audio/v0016_master.mp3",
+      "versions": [
+        "v0016",
+        "v0017"
+      ],
+      "bytes": 21662444,
+      "sha256": "ff675e24cddb348158a5db1f3f4f4bfdb18db0ff726031ef30086c3df1315371"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_close.mp4",
+      "versions": [
+        "v0016",
+        "v0017"
+      ],
+      "bytes": 13811242,
+      "sha256": "5bb2a20374b3f1bb179e99eb2b2d996cf192e6ba6091b57036124d895a826d4c"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_lake.mp4",
+      "versions": [
+        "v0016",
+        "v0017"
+      ],
+      "bytes": 6199934,
+      "sha256": "6d0bed8e6ae77753409a72a32c73d4628f3d7c4196981740fbb04efede265bd5"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_peak.mp4",
+      "versions": [
+        "v0016"
+      ],
+      "bytes": 8442815,
+      "sha256": "ece1b4e0c5443fd5499d0bd554de64b4d7bea9b185e384f9e28d08d2713a5304"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_plant.mp4",
+      "versions": [
+        "v0016",
+        "v0017"
+      ],
+      "bytes": 10396012,
+      "sha256": "d826ef102e2286ae81fa250c202f8f4816ffd15754c593634b19cf37cd54fe42"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_price.mp4",
+      "versions": [
+        "v0016",
+        "v0017"
+      ],
+      "bytes": 32510858,
+      "sha256": "fe5b405b3524dae9cd810340c62a5a40f051d0b8876e6698f6a105e7323b3cf2"
+    },
+    {
+      "path": "mh_v007/assets/media/v0016_shift.mp4",
+      "versions": [
+        "v0016"
+      ],
+      "bytes": 17176669,
+      "sha256": "b6ce4aa2a3d439b42205c5c4d3a36f0cbc996ed0170e238a1ebad24ffdb9c2f3"
+    },
+    {
+      "path": "mh_v007/assets/media/v0017_balance.mp4",
+      "versions": [
+        "v0017"
+      ],
+      "bytes": 13114548,
+      "sha256": "81aaacafecb035cc10ef91f177e08e6f3f6d509c7081c1cf164d344feb8e2947"
+    },
+    {
+      "path": "mh_v007/assets/media/v0017_rise.mp4",
+      "versions": [
+        "v0017"
+      ],
+      "bytes": 6854440,
+      "sha256": "36eea7d1699d35a8d0edc1c483b97adf26dc1e8c192ef2e3a2ef0bf03933473d"
+    }
+  ]
+}
